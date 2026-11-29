@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Daily Chronicles of Artificial Intelligence, Hacks & Cybersecurity*
 
-> **📅 Today's Edition: Issue #73** — *Saturday, November 28, 2026*
+> **📅 Today's Edition: Issue #74** — *Sunday, November 29, 2026*
 >
 > 🌐 **Language:** **English (Default)** &nbsp;|&nbsp; [🇪🇸 Leer en Español (README.es.md)](README.es.md)
 
-![Edition](https://img.shields.io/badge/Edition-Issue_%2373-black?style=for-the-badge)
+![Edition](https://img.shields.io/badge/Edition-Issue_%2374-black?style=for-the-badge)
 ![Language](https://img.shields.io/badge/Language-EN_%7C_ES-blue?style=for-the-badge)
 ![Stories](https://img.shields.io/badge/Stories-5_Daily-2088FF?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,135 +17,135 @@ Welcome to **The CyberAI Gazette**, an automated daily newspaper. Every day, a *
 
 ## 📢 LEAD STORY OF THE DAY
 
-### 📌 [pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html)
-> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** The Hacker News
+### 📌 [Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted](https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/)
+> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** SecurityWeek
 
-- 📌 **What happened?**: Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.
+- 📌 **What happened?**: Hackers infiltrated the Air Force’s cloud computing system in early 2026, but the breach was a minor nuisance and did not impact any mission critical or classified systems, according to a person familiar with the incident who was not authorized to discuss it publicly and spoke on condition of anonymity.
 
-- 🔍 **Key details**: "A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team," the Swiss company said in response to a number of posts on Reddit. "Unfortunately, a small number of pCloud Pass user email addresses were exposed and login attempts were made. Our system sends a notification...
+- 🔍 **Key details**: Still, the incident is under investigation with the White House’s National Security Council and Homeland Security Council, which are working to ensure that any cyberthreats are identified and addressed as they develop.
 
-- 💡 **Context & Impact**: pCloud emphasized that user data was not compromised in the attack, adding passwords, notes, and other information stored in pCloud Pass are encrypted and can only be accessed after providing a Master Password.
+- 💡 **Context & Impact**: The Pentagon’s Cyber Defense Command has mitigated the threat to the Air Force’s Cloud One platform and improved the military’s cybersecurity, the person said. Among its functions, the Cloud One platform enables the Air Force to coordinate across its global footprint for its operations, logistics, maintenance records,...
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *El gestor de contraseñas pCloud sufre un ciberataque que implica la exposición de direcciones de correo electrónico e intentos de inicio de sesión*
+> **Título en español:** *Unos hackers accedieron al sistema de computación en la nube de la Fuerza Aérea, pero no afectaron a los elementos críticos*
 
-- 📌 **¿Qué sucedió?**: El gestor de contraseñas multiplataforma pCloud Pass ha confirmado que fue víctima de un ciberataque después de que los usuarios informaran de que habían visto dispositivos desconocidos conectados a sus cuentas.
+- 📌 **¿Qué sucedió?**: Los «hackers» se infiltraron en el sistema de computación en la nube de la Fuerza Aérea a principios de 2026, pero la brecha fue un problema menor y no afectó a ningún sistema crítico para las misiones ni a ningún sistema clasificado, según una persona con conocimiento del incidente que no estaba autorizada a hablar de ello públicamente y que habló bajo condición de anonimato.
 
-- 🔍 **Detalles clave**: «Se produjo un ciberataque dirigido contra pCloud Pass, que el equipo de pCloud contuvo de inmediato», afirmó la empresa suiza en respuesta a varias publicaciones en Reddit. «Por desgracia, se expusieron unas pocas direcciones de correo electrónico de usuarios de pCloud Pass y se produjeron intentos de inicio de sesión. Nuestro sistema envía una notificación
+- 🔍 **Detalles clave**: Aun así, el incidente está siendo investigado por el Consejo de Seguridad Nacional y el Consejo de Seguridad Nacional de la Casa Blanca, que están trabajando para garantizar que se identifiquen y aborden todas las ciberamenazas a medida que se vayan produciendo.
 
-- 💡 **Impacto y contexto**: pCloud hizo hincapié en que los datos de los usuarios no se vieron comprometidos en el ataque, y añadió que las contraseñas, las notas y otros datos almacenados en pCloud Pass están cifrados y solo se puede acceder a ellos tras proporcionar una contraseña maestra.
+- 💡 **Impacto y contexto**: El Comando de Defensa Cibernética del Pentágono ha mitigado la amenaza a la plataforma Cloud One de la Fuerza Aérea y ha mejorado la ciberseguridad del ejército, afirmó la fuente. Entre sus funciones, la plataforma Cloud One permite a la Fuerza Aérea coordinar sus operaciones, logística, registros de mantenimiento, etc., en toda su presencia global.
 
 </details>
 
-👉 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html)**
+👉 **[Read full article on SecurityWeek ↗](https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/)**
 
 ---
 
 ## 📰 TOP HIGHLIGHTS (4 Stories)
 
-### 🔹 Column 2: [Sakana AI’s CEO says its homegrown models are about more than Japan’s national security](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/)
+### 🔹 Column 2: [Rocket, an Indian rival to Lovable and Replit, is shutting down](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/)
 > **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** TechCrunch AI
 
-- 📌 **What happened?**: Sakana AI, a Japanese AI startup, last month revealed plans to develop its own foundation model. The move has drawn attention for its potential impact on Japan’s defense and cybersecurity sectors as well as concerns about reliance on U.S. and Chinese technologies.
+- 📌 **What happened?**: Rocket, an Indian AI startup that sought to compete with the likes of Lovable and Replit in the vibe-coding tools market, is shutting down by the end of December, the company has informed its users.
 
-- 🔍 **Key details**: Sakana AI’s co-founder and CEO, David Ha, told TechCrunch that its upcoming foundation model, Sawara, is part of the company’s broader goal of supporting and strengthening Japan’s industrial and manufacturing sectors using AI. In addition, Ha noted rising cybersecurity threats and stressed the need for domestic AI...
+- 🔍 **Key details**: In a notice emailed to its users, Rocket said it would shut down on December 31 and urged them to download their code and data before that date. The startup has also begun displaying the shutdown date on its website when users attempt to purchase a plan and has stopped accepting new purchases.
 
-- 💡 **Context & Impact**: “When we started planning for this model, of course, we had physical AI, manufacturing, and industry in mind, and we still do. This is our long-term vision,” Ha said. “But short-term, I think Japan has a real need for security-related capabilities as well.”
+- 💡 **Context & Impact**: A Rocket spokesperson told TechCrunch that the decision to wind down came after investors canceled a planned funding round following a serious medical condition suffered by co-founder and CEO Vishal Virani in late September. The startup had “only a couple of months of runway left” at the time, the spokesperson said.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *El director ejecutivo de Sakana AI afirma que sus modelos propios van más allá de la seguridad nacional de Japón*
+> **Título en español:** *Rocket, un competidor indio de Lovable y Replit, cierra sus puertas*
 
-- 📌 **¿Qué sucedió?**: Sakana AI, una «startup» japonesa de IA, reveló el mes pasado sus planes para desarrollar su propio modelo fundacional. Esta iniciativa ha llamado la atención por su posible impacto en los sectores de la defensa y la ciberseguridad de Japón, así como por la preocupación que suscita la dependencia de las tecnologías estadounidenses y chinas.
+- 📌 **¿Qué sucedió?**: Rocket, una «startup» india de IA que pretendía competir con empresas como Lovable y Replit en el mercado de las herramientas de programación con IA, cerrará a finales de diciembre, según ha informado la empresa a sus usuarios.
 
-- 🔍 **Detalles clave**: El cofundador y director ejecutivo de Sakana AI, David Ha, ha comentado a TechCrunch que su próximo modelo fundacional, Sawara, forma parte del objetivo más amplio de la empresa de apoyar y reforzar los sectores industrial y manufacturero de Japón mediante la IA. Además, Ha señaló el aumento de las amenazas a la ciberseguridad y subrayó la necesidad de una IA nacional.
+- 🔍 **Detalles clave**: En un aviso enviado por correo electrónico a sus usuarios, Rocket comunicó que cerraría el 31 de diciembre y les instó a descargar su código y sus datos antes de esa fecha. La «startup» también ha empezado a mostrar la fecha de cierre en su sitio web cuando los usuarios intentan contratar un plan y ha dejado de aceptar nuevas contrataciones.
 
-- 💡 **Impacto y contexto**: «Cuando empezamos a planificar este modelo, por supuesto, teníamos en mente la IA física, la fabricación y la industria, y seguimos teniéndolas. Esta es nuestra visión a largo plazo», afirmó Ha. «Pero a corto plazo, creo que Japón también tiene una necesidad real de capacidades relacionadas con la seguridad».
+- 💡 **Impacto y contexto**: Un portavoz de Rocket declaró a TechCrunch que la decisión de cerrar la empresa se tomó después de que los inversores cancelaran una ronda de financiación prevista tras el grave problema de salud que sufrió el cofundador y director ejecutivo Vishal Virani a finales de septiembre. La «startup» «solo disponía de un par de meses de margen» en ese momento, afirmó el portavoz.
 
 </details>
 
-🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/)**
+🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/)**
 
 ---
 
-### 🔹 Column 3: [Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign](https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html)
+### 🔹 Column 3: [How to Keep Your Security Picture Current When Attackers Move at AI Speed](https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html)
 > **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** The Hacker News
 
-- 📌 **What happened?**: A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements.
+- 📌 **What happened?**: Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together...
 
-- 🔍 **Key details**: The previously undocumented incursion set, detailed by SOCRadar, has been codenamed WeaveLotus. The activity is assessed to have comprised five intrusions in Thailand and the Philippines and reconnaissance efforts against Indonesian government organizations.
+- 🔍 **Key details**: This is not a failure of effort. Security teams are doing the work, often times more of it than anyone outside the team realizes. The problem is that the reporting cycle rewards the snapshot, and a snapshot is a memory, not a measurement. It tells you how things looked on the day you looked. It says very little about...
 
-- 💡 **Context & Impact**: "Initial access was achieved primarily by exploiting web application vulnerabilities and default credentials in open-source software, including GeoServer, JasperReports, osTicket, and exposed Laravel debug mode configurations," SOCRadar said in an analysis published Thursday.
+- 💡 **Context & Impact**: Gathering the Picture Is the Hard Part, and It Is Getting Harder
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Unos hackers presuntamente vinculados a Vietnam atacan al sudeste asiático en una campaña de espionaje en el mar de China Meridional*
+> **Título en español:** *Cómo mantener actualizada su situación de seguridad cuando los atacantes actúan a la velocidad de la IA*
 
-- 📌 **¿Qué sucedió?**: Se ha atribuido a un grupo de hackers patrocinado por Vietnam una serie de ataques dirigidos contra organizaciones militares, gubernamentales y legislativas del sudeste asiático con el objetivo de recabar información sobre la defensa del mar de China Meridional y los acuerdos militares.
+- 📌 **¿Qué sucedió?**: La mayoría de las métricas de seguridad no están diseñadas para usarse. Se crean para mostrarlas. En algún momento entre la revisión trimestral y la siguiente actualización de estado, se elabora un conjunto de cifras que resulta tranquilizador en una sala y que apenas revela a nadie lo que realmente está ocurriendo en el entorno esa semana. Alguien los reúne
 
-- 🔍 **Detalles clave**: El conjunto de incursiones, hasta ahora no documentado, que SOCRadar ha detallado, ha recibido el nombre en clave de WeaveLotus. Se estima que la actividad incluyó cinco intrusiones en Tailandia y Filipinas, así como labores de reconocimiento contra organizaciones gubernamentales de Indonesia.
+- 🔍 **Detalles clave**: No se trata de una falta de esfuerzo. Los equipos de seguridad están haciendo su trabajo, a menudo más de lo que nadie fuera del equipo se imagina. El problema es que el ciclo de informes premia la instantánea, y una instantánea es un recuerdo, no una medición. Le indica cómo estaban las cosas el día que las observó. Dice muy poco sobre
 
-- 💡 **Impacto y contexto**: «El acceso inicial se logró principalmente explotando vulnerabilidades de aplicaciones web y credenciales predeterminadas en software de código abierto, incluidos GeoServer, JasperReports, osTicket y configuraciones expuestas del modo de depuración de Laravel», afirmó SOCRadar en un análisis publicado el jueves.
+- 💡 **Impacto y contexto**: Obtener una visión de conjunto es lo más difícil, y cada vez lo es más
 
 </details>
 
-🔗 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html)**
+🔗 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html)**
 
 ---
 
-### 🔹 Column 4: [Taking Trainium3 to the Track: Generating Videos with LTX-2.5](https://huggingface.co/blog/video-trainium3)
-> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** Hugging Face Blog
+### 🔹 Column 4: [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
+> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** TechCrunch AI
 
-- 📌 **What happened?**: Taking Trainium3 to the Track: Generating Videos with LTX-2.5
+- 📌 **What happened?**: Over the long weekend, Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.
 
-- 🔍 **Key details**: Thanks to our partnership with AWS, we were lucky enough to get access to a Trainium3 machine (trn3.48xlarge, 64 NeuronCores) for a month. We spent most of the month testing Hugging Face models on it, and getting more of them to work.
+- 🔍 **Key details**: “Claude has not been trained to sabotage work,” wrote Edwin Arbus, a member of Anthropic’s communications team. “Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage.”
 
-- 💡 **Context & Impact**: With five days left, I allowed myself a little fun. When you have a Ferrari, every now and then you want to take it out on the track. So I asked myself: what if I tried to generate videos?
+- 💡 **Context & Impact**: The complaints appear to cover varied use cases. For example, Pietro Schirano, a startup founder whose LinkedIn profile also mentions contract work for Anthropic, claimed, “If you use Claude models for [AI] research, they’ll try to sabotage the work at every stage.”
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Trainium3 en acción: generación de vídeos con LTX-2.5*
+> **Título en español:** *Anthropic niega que Claude esté «entrenado para sabotear el trabajo»*
 
-- 📌 **¿Qué sucedió?**: Trainium3 en acción: generación de vídeos con LTX-2.5
+- 📌 **¿Qué sucedió?**: Durante el puente, Anthropic ha estado intentando responder a las acusaciones de que el chatbot de la empresa, Claude, está saboteando ciertos tipos de trabajo.
 
-- 🔍 **Detalles clave**: Gracias a nuestra colaboración con AWS, tuvimos la suerte de poder acceder a una máquina Trainium3 (trn3.48xlarge, 64 NeuronCores) durante un mes. Pasamos la mayor parte del mes probando modelos de Hugging Face en él y consiguiendo que funcionaran más.
+- 🔍 **Detalles clave**: «Claude no ha sido entrenado para sabotear el trabajo», escribió Edwin Arbus, miembro del equipo de comunicación de Anthropic. «Sí, a veces comete errores y otros agentes podrían identificarlos, pero no se trata de sabotaje».
 
-- 💡 **Impacto y contexto**: A cinco días del final, me permití un poco de diversión. Cuando tienes un Ferrari, de vez en cuando te apetece sacarlo a la pista. Así que me pregunté: ¿y si intento generar vídeos?
+- 💡 **Impacto y contexto**: Las quejas parecen abarcar diversos casos de uso. Por ejemplo, Pietro Schirano, fundador de una «startup» cuyo perfil de LinkedIn también menciona trabajos por contrato para Anthropic, afirmó: «Si se utilizan modelos de Claude para la investigación [en IA], intentarán sabotear el trabajo en todas las fases».
 
 </details>
 
-🔗 **[Read full article on Hugging Face Blog ↗](https://huggingface.co/blog/video-trainium3)**
+🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)**
 
 ---
 
-### 🔹 Column 5: [In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities](https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/)
-> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** SecurityWeek
+### 🔹 Column 5: [Samsung is testing a feature that changes the angle of photos you’ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera)
+> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** The Verge AI
 
-- 📌 **What happened?**: SecurityWeek’s weekly cybersecurity news roundup offers a concise overview of important developments that may not receive full standalone coverage yet remain relevant to the broader threat landscape.
+- 📌 **What happened?**: Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you’ve taken it. The code is part of Samsung’s Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter...
 
-- 🔍 **Key details**: This curated summary highlights key stories across vulnerability disclosures, emerging attack methods, policy updates, industry reports, and other noteworthy events to help readers stay well-informed about the evolving cybersecurity environment.
+- 🔍 **Key details**: Samsung is testing a feature that changes the angle of photos you’ve already taken
 
-- 💡 **Context & Impact**: Pluto researchers combed web archives, public code repositories, search engines and other sources and found 16,666 sites created with ChatGPT Sites (which builds and hosts web apps for ChatGPT and Codex users), 12,830 of which were accessible to anyone. Manual checks confirmed sensitive data exposure at 27...
+- 💡 **Context & Impact**: A new AI Recompose feature for One UI could let you reframe photos in 3D.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Otras noticias: ciberataques a petroleros, Ley Cuántica de la UE, nuevas funciones de VirusTotal*
+> **Título en español:** *Samsung está probando una función que cambia el ángulo de las fotos que ya has hecho*
 
-- 📌 **¿Qué sucedió?**: El resumen semanal de noticias de ciberseguridad de SecurityWeek ofrece una visión general concisa de los acontecimientos importantes que quizá aún no hayan recibido una cobertura exhaustiva por separado, pero que siguen siendo relevantes para el panorama general de las amenazas.
+- 📌 **¿Qué sucedió?**: Android Authority ha encontrado código en la versión beta de One UI 9.5 que hace referencia a una función llamada Recompose que podría permitir cambiar el ángulo de una foto después de haberla hecho. El código forma parte de la aplicación Photo Editor de Samsung y se basa en la herramienta «Mover» ya existente. Los usuarios podrían alternar entre «Mover» y «Recomponer», siendo esta última
 
-- 🔍 **Detalles clave**: Este resumen seleccionado destaca las noticias más importantes sobre divulgaciones de vulnerabilidades, métodos de ataque emergentes, actualizaciones de políticas, informes del sector y otros acontecimientos dignos de mención para ayudar a los lectores a mantenerse bien informados sobre la evolución del entorno de la ciberseguridad.
+- 🔍 **Detalles clave**: Samsung está probando una función que cambia el ángulo de las fotos que ya has hecho
 
-- 💡 **Impacto y contexto**: Los investigadores de Pluto analizaron archivos web, repositorios de código públicos, motores de búsqueda y otras fuentes y encontraron 16 666 sitios creados con ChatGPT Sites (que crea y aloja aplicaciones web para usuarios de ChatGPT y Codex), 12 830 de los cuales eran accesibles para cualquier persona. Las comprobaciones manuales confirmaron la exposición de datos confidenciales en 27
+- 💡 **Impacto y contexto**: Una nueva función de Recomposición con IA para One UI podría permitirte reencuadrar fotos en 3D.
 
 </details>
 
-🔗 **[Read full article on SecurityWeek ↗](https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/)**
+🔗 **[Read full article on The Verge AI ↗](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera)**
 
 ---
 
@@ -155,6 +155,7 @@ All previous editions are permanently preserved. Browse them here:
 
 | Issue | Date | Lead Headline | Topic |
 | :---: | :---: | :--- | :---: |
+| [#74](editions/2026/11/2026-11-29.md) | 2026-11-29 | [Hackers Got Into the Air Force Cloud Computing System but Crit...](https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/) | 🛡️ Cybersecurity |
 | [#73](editions/2026/11/2026-11-28.md) | 2026-11-28 | [pCloud Password Manager Hit by Cyber Attack Involving Email Ad...](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html) | 🛡️ Cybersecurity |
 | [#72](editions/2026/11/2026-11-27.md) | 2026-11-27 | [Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Ro...](https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks) | 🛡️ Cybersecurity |
 | [#71](editions/2026/11/2026-11-26.md) | 2026-11-26 | [FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Perso...](https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/) | 🛡️ Cybersecurity |
@@ -169,9 +170,8 @@ All previous editions are permanently preserved. Browse them here:
 | [#62](editions/2026/11/2026-11-17.md) | 2026-11-17 | [Market Research Giant Ipsos Investigating Breach of Internal S...](https://www.securityweek.com/market-research-giant-ipsos-investigating-breach-of-internal-system/) | 🛡️ Cybersecurity |
 | [#61](editions/2026/11/2026-11-16.md) | 2026-11-16 | [Cursor Supply Chain Attack Started at Fireworks AI](https://www.securityweek.com/cursor-supply-chain-attack-started-at-fireworks/) | 🛡️ Cybersecurity |
 | [#60](editions/2026/11/2026-11-15.md) | 2026-11-15 | [Pentagon Renames CDAO ‘Super Intelligence Office’](https://www.securityweek.com/pentagon-renames-cdao-super-intelligence-office/) | 🛡️ Cybersecurity |
-| [#59](editions/2026/11/2026-11-14.md) | 2026-11-14 | [Attackers Exploit UnrealIRCd Flaw That Enables Server-Level Co...](https://thehackernews.com/2026/11/attackers-exploit-unrealircd-flaw-that.html) | 🛡️ Cybersecurity |
 
-*... and 58 more archived editions in `/editions` directory.*
+*... and 59 more archived editions in `/editions` directory.*
 
 ---
 

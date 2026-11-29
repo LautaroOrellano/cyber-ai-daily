@@ -1211,5 +1211,22 @@
       "https://huggingface.co/blog/video-trainium3",
       "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/"
     ]
+  },
+  {
+    "edition": 74,
+    "date": "2026-11-29",
+    "rel_path": "editions/2026/11/2026-11-29.md",
+    "title_en": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+    "title_es": "Unos hackers accedieron al sistema de computación en la nube de la Fuerza Aérea, pero no afectaron a los elementos críticos",
+    "category": "cyber",
+    "source": "SecurityWeek",
+    "lead_link": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+    "story_links": [
+      "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+      "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
+      "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+    ]
   }
 ]
