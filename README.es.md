@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Crónicas Diarias de Inteligencia Artificial, Hackeos y Ciberseguridad*
 
-> **📅 Edición de Hoy: N° 74** — *Domingo, 29 de Noviembre de 2026*
+> **📅 Edición de Hoy: N° 75** — *Lunes, 30 de Noviembre de 2026*
 >
 > 🌐 **Idioma:** **Español** &nbsp;|&nbsp; [🇺🇸 Read in English (README.md)](README.md)
 
-![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_74-black?style=for-the-badge)
+![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_75-black?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/Idioma-Espa%C3%B1ol-yellow?style=for-the-badge)
 ![Noticias](https://img.shields.io/badge/Noticias-5_Diarias-blue?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,70 +17,66 @@ Bienvenido a **The CyberAI Gazette**, tu periódico digital automatizado. Cada d
 
 ## 📢 TITULAR PRINCIPAL (LEAD STORY)
 
-### 📌 [Unos hackers accedieron al sistema de computación en la nube de la Fuerza Aérea, pero no afectaron a los elementos críticos](https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** SecurityWeek &nbsp;|&nbsp; *Original:* `Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted`
+### 📌 [La importancia del código abierto para proteger las cargas de trabajo de IA: aspectos destacados de KubeCon 2026](https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** Dark Reading &nbsp;|&nbsp; *Original:* `The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights`
 
-- 📌 **¿Qué sucedió?**: Los «hackers» se infiltraron en el sistema de computación en la nube de la Fuerza Aérea a principios de 2026, pero la brecha fue un problema menor y no afectó a ningún sistema crítico para las misiones ni a ningún sistema clasificado, según una persona con conocimiento del incidente que no estaba autorizada a hablar de ello públicamente y que habló bajo condición de anonimato.
+- 📌 **¿Qué sucedió?**: Puntos clave para los equipos de seguridad de la comunidad nativa de la nube con nuevas herramientas de código abierto para una adopción segura de la IA agente.
 
-- 🔍 **Detalles clave**: Aun así, el incidente está siendo investigado por el Consejo de Seguridad Nacional y el Consejo de Seguridad Nacional de la Casa Blanca, que están trabajando para garantizar que se identifiquen y aborden todas las ciberamenazas a medida que se vayan produciendo.
+- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
 
-- 💡 **Impacto y contexto**: El Comando de Defensa Cibernética del Pentágono ha mitigado la amenaza a la plataforma Cloud One de la Fuerza Aérea y ha mejorado la ciberseguridad del ejército, afirmó la fuente. Entre sus funciones, la plataforma Cloud One permite a la Fuerza Aérea coordinar sus operaciones, logística, registros de mantenimiento, etc., en toda su presencia global.
-
-👉 **[Ver nota original completa en SecurityWeek (inglés) ↗](https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/)**
+👉 **[Ver nota original completa en Dark Reading (inglés) ↗](https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026)**
 
 ---
 
 ## 📰 COLUMNAS DESTACADAS DEL DÍA (4 Noticias)
 
-### 🔹 Columna 2: [Rocket, un competidor indio de Lovable y Replit, cierra sus puertas](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `Rocket, an Indian rival to Lovable and Replit, is shutting down`
+### 🔹 Columna 2: [OpenAI presenta una contrademanda contra Apple por presunto robo de secretos comerciales](https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `OpenAI countersues Apple for allegedly stealing trade secrets`
 
-- 📌 **¿Qué sucedió?**: Rocket, una «startup» india de IA que pretendía competir con empresas como Lovable y Replit en el mercado de las herramientas de programación con IA, cerrará a finales de diciembre, según ha informado la empresa a sus usuarios.
+- 📌 **¿Qué sucedió?**: Apple demandó a OpenAI por presuntamente robar secretos comerciales hace unos meses, y ahora OpenAI ha respondido alegando que Apple robó información confidencial a través de un antiguo empleado de OpenAI. En la contrademanda presentada en California el viernes, la empresa creadora de ChatGPT también acusó a Apple de obstaculizar la competencia y socavar
 
-- 🔍 **Detalles clave**: En un aviso enviado por correo electrónico a sus usuarios, Rocket comunicó que cerraría el 31 de diciembre y les instó a descargar su código y sus datos antes de esa fecha. La «startup» también ha empezado a mostrar la fecha de cierre en su sitio web cuando los usuarios intentan contratar un plan y ha dejado de aceptar nuevas contrataciones.
+- 🔍 **Detalles clave**: OpenAI presenta una contrademanda contra Apple por presunto robo de secretos comerciales
 
-- 💡 **Impacto y contexto**: Un portavoz de Rocket declaró a TechCrunch que la decisión de cerrar la empresa se tomó después de que los inversores cancelaran una ronda de financiación prevista tras el grave problema de salud que sufrió el cofundador y director ejecutivo Vishal Virani a finales de septiembre. La «startup» «solo disponía de un par de meses de margen» en ese momento, afirmó el portavoz.
+- 💡 **Impacto y contexto**: OpenAI afirma que los empleados de Apple están atrapados en una trampa al estilo del Hotel California.
 
-🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/)**
-
----
-
-### 🔹 Columna 3: [Cómo mantener actualizada su situación de seguridad cuando los atacantes actúan a la velocidad de la IA](https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `How to Keep Your Security Picture Current When Attackers Move at AI Speed`
-
-- 📌 **¿Qué sucedió?**: La mayoría de las métricas de seguridad no están diseñadas para usarse. Se crean para mostrarlas. En algún momento entre la revisión trimestral y la siguiente actualización de estado, se elabora un conjunto de cifras que resulta tranquilizador en una sala y que apenas revela a nadie lo que realmente está ocurriendo en el entorno esa semana. Alguien los reúne
-
-- 🔍 **Detalles clave**: No se trata de una falta de esfuerzo. Los equipos de seguridad están haciendo su trabajo, a menudo más de lo que nadie fuera del equipo se imagina. El problema es que el ciclo de informes premia la instantánea, y una instantánea es un recuerdo, no una medición. Le indica cómo estaban las cosas el día que las observó. Dice muy poco sobre
-
-- 💡 **Impacto y contexto**: Obtener una visión de conjunto es lo más difícil, y cada vez lo es más
-
-🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html)**
+🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit)**
 
 ---
 
-### 🔹 Columna 4: [Anthropic niega que Claude esté «entrenado para sabotear el trabajo»](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `Anthropic denies that Claude is ‘trained to sabotage work’`
+### 🔹 Columna 3: [pCloud afirma que los hackers accedieron a los datos cifrados del gestor de contraseñas](https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** SecurityWeek &nbsp;|&nbsp; *Original:* `pCloud Says Hackers Accessed Encrypted Password Manager Data`
 
-- 📌 **¿Qué sucedió?**: Durante el puente, Anthropic ha estado intentando responder a las acusaciones de que el chatbot de la empresa, Claude, está saboteando ciertos tipos de trabajo.
+- 📌 **¿Qué sucedió?**: El proveedor suizo de almacenamiento en la nube pCloud está notificando a los usuarios de intentos de inicio de sesión no autorizados dirigidos a sus cuentas de pCloud Pass.
 
-- 🔍 **Detalles clave**: «Claude no ha sido entrenado para sabotear el trabajo», escribió Edwin Arbus, miembro del equipo de comunicación de Anthropic. «Sí, a veces comete errores y otros agentes podrían identificarlos, pero no se trata de sabotaje».
+- 🔍 **Detalles clave**: pCloud Pass es un gestor de contraseñas multiplataforma que utiliza el cifrado de conocimiento cero para almacenar las contraseñas, los datos de las tarjetas de crédito y las notas de los usuarios.
 
-- 💡 **Impacto y contexto**: Las quejas parecen abarcar diversos casos de uso. Por ejemplo, Pietro Schirano, fundador de una «startup» cuyo perfil de LinkedIn también menciona trabajos por contrato para Anthropic, afirmó: «Si se utilizan modelos de Claude para la investigación [en IA], intentarán sabotear el trabajo en todas las fases».
+- 💡 **Impacto y contexto**: A finales de la semana pasada, varios usuarios se quejaron en Reddit de haber recibido notificaciones por correo electrónico de pCloud Pass informándoles de que se habían conectado nuevos dispositivos a sus cuentas. Los correos electrónicos mencionaban un dispositivo llamado «pd» y direcciones IP de pCloud.
 
-🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)**
+🔗 **[Ver nota original completa en SecurityWeek (inglés) ↗](https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/)**
 
 ---
 
-### 🔹 Columna 5: [Samsung está probando una función que cambia el ángulo de las fotos que ya has hecho](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `Samsung is testing a feature that changes the angle of photos you’ve already taken`
+### 🔹 Columna 4: [La IA ha ayudado a resolver el problema número 1 de las matemáticas. ¿Y ahora qué?](https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** MIT Technology Review &nbsp;|&nbsp; *Original:* `AI has helped crack the No. 1 problem in math. What now?`
 
-- 📌 **¿Qué sucedió?**: Android Authority ha encontrado código en la versión beta de One UI 9.5 que hace referencia a una función llamada Recompose que podría permitir cambiar el ángulo de una foto después de haberla hecho. El código forma parte de la aplicación Photo Editor de Samsung y se basa en la herramienta «Mover» ya existente. Los usuarios podrían alternar entre «Mover» y «Recomponer», siendo esta última
+- 📌 **¿Qué sucedió?**: Este artículo se publicó originalmente en The Algorithm, nuestro boletín semanal sobre IA. Para ser el primero en recibir artículos como este en tu bandeja de entrada, regístrate aquí. En una conferencia celebrada la semana pasada en las Cámaras del Parlamento del Reino Unido, Timothy Gowers, matemático de la Universidad de Cambridge y ganador de la Medalla Fields...
 
-- 🔍 **Detalles clave**: Samsung está probando una función que cambia el ángulo de las fotos que ya has hecho
+- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
 
-- 💡 **Impacto y contexto**: Una nueva función de Recomposición con IA para One UI podría permitirte reencuadrar fotos en 3D.
+🔗 **[Ver nota original completa en MIT Technology Review (inglés) ↗](https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/)**
 
-🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera)**
+---
+
+### 🔹 Columna 5: [Vulnerabilidad «4HTTP2SHELL» de Cacti explotada en ataques](https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** SecurityWeek &nbsp;|&nbsp; *Original:* `‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks`
+
+- 📌 **¿Qué sucedió?**: Los hackers empezaron a explotar una vulnerabilidad de Cacti de gravedad elevada un día después de que se publicara en línea el código de «prueba de concepto» (PoC) para su explotación.
+
+- 🔍 **Detalles clave**: Cacti es una herramienta de código abierto para monitorizar y representar gráficamente las redes, basada en RRDtool, que permite a las empresas recopilar y hacer un seguimiento de los datos de dispositivos de red como rúteres, servidores, conmutadores y otros.
+
+- 💡 **Impacto y contexto**: Se ha descubierto que Cacti Core versión 1.2.31 es vulnerable a un fallo de inyección SQL de alta gravedad que podría permitir a un atacante autenticado con permisos de «usuario normal» obtener derechos de administrador y ejecutar comandos arbitrarios del sistema operativo. La vulnerabilidad tiene una puntuación CVSS de 8,8, pero aún no tiene identificador CVE.
+
+🔗 **[Ver nota original completa en SecurityWeek (inglés) ↗](https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/)**
 
 ---
 
@@ -90,6 +86,7 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 
 | Edición | Fecha | Titular de Portada (Español) | Tópico |
 | :---: | :---: | :--- | :---: |
+| [#75](editions/2026/11/2026-11-30.md) | 2026-11-30 | [La importancia del código abierto para proteger las carga...](https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026) | 🛡️ Ciberseguridad |
 | [#74](editions/2026/11/2026-11-29.md) | 2026-11-29 | [Unos hackers accedieron al sistema de computación en la n...](https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/) | 🛡️ Ciberseguridad |
 | [#73](editions/2026/11/2026-11-28.md) | 2026-11-28 | [El gestor de contraseñas pCloud sufre un ciberataque que ...](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html) | 🛡️ Ciberseguridad |
 | [#72](editions/2026/11/2026-11-27.md) | 2026-11-27 | [Matters.AI consigue la mayor ronda de financiación pre-se...](https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks) | 🛡️ Ciberseguridad |
@@ -104,9 +101,8 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 | [#63](editions/2026/11/2026-11-18.md) | 2026-11-18 | [VeroSecurity recauda 11 millones de dólares para su plata...](https://www.securityweek.com/verosecurity-raises-11-million-for-ai-security-engineering-platform/) | 🛡️ Ciberseguridad |
 | [#62](editions/2026/11/2026-11-17.md) | 2026-11-17 | [El gigante de los estudios de mercado Ipsos investiga una...](https://www.securityweek.com/market-research-giant-ipsos-investigating-breach-of-internal-system/) | 🛡️ Ciberseguridad |
 | [#61](editions/2026/11/2026-11-16.md) | 2026-11-16 | [Ataque a la cadena de suministro de Cursor iniciado en Fi...](https://www.securityweek.com/cursor-supply-chain-attack-started-at-fireworks/) | 🛡️ Ciberseguridad |
-| [#60](editions/2026/11/2026-11-15.md) | 2026-11-15 | [El Pentágono cambia el nombre de la CDAO por «Oficina de ...](https://www.securityweek.com/pentagon-renames-cdao-super-intelligence-office/) | 🛡️ Ciberseguridad |
 
-*... y 59 ediciones más en la carpeta `/editions`.*
+*... y 60 ediciones más en la carpeta `/editions`.*
 
 ---
 

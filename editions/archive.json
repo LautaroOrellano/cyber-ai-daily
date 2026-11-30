@@ -1228,5 +1228,22 @@
       "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
       "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
     ]
+  },
+  {
+    "edition": 75,
+    "date": "2026-11-30",
+    "rel_path": "editions/2026/11/2026-11-30.md",
+    "title_en": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
+    "title_es": "La importancia del código abierto para proteger las cargas de trabajo de IA: aspectos destacados de KubeCon 2026",
+    "category": "cyber",
+    "source": "Dark Reading",
+    "lead_link": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
+    "story_links": [
+      "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
+      "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+      "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/"
+    ]
   }
 ]
