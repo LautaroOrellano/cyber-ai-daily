@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Daily Chronicles of Artificial Intelligence, Hacks & Cybersecurity*
 
-> **📅 Today's Edition: Issue #75** — *Monday, November 30, 2026*
+> **📅 Today's Edition: Issue #76** — *Wednesday, December 2, 2026*
 >
 > 🌐 **Language:** **English (Default)** &nbsp;|&nbsp; [🇪🇸 Leer en Español (README.es.md)](README.es.md)
 
-![Edition](https://img.shields.io/badge/Edition-Issue_%2375-black?style=for-the-badge)
+![Edition](https://img.shields.io/badge/Edition-Issue_%2376-black?style=for-the-badge)
 ![Language](https://img.shields.io/badge/Language-EN_%7C_ES-blue?style=for-the-badge)
 ![Stories](https://img.shields.io/badge/Stories-5_Daily-2088FF?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,127 +17,131 @@ Welcome to **The CyberAI Gazette**, an automated daily newspaper. Every day, a *
 
 ## 📢 LEAD STORY OF THE DAY
 
-### 📌 [The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights](https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026)
+### 📌 [Canada Spots AI Threats to Government Networks](https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks)
 > **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** Dark Reading
 
-- 📌 **What happened?**: Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.
+- 📌 **What happened?**: Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.
 
 - 🔍 **Key details**: Read the full original coverage in the link below.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *La importancia del código abierto para proteger las cargas de trabajo de IA: aspectos destacados de KubeCon 2026*
+> **Título en español:** *Canada Spots AI Threats to Government Networks*
 
-- 📌 **¿Qué sucedió?**: Puntos clave para los equipos de seguridad de la comunidad nativa de la nube con nuevas herramientas de código abierto para una adopción segura de la IA agente.
+- 📌 **¿Qué sucedió?**: Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.
 
 - 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
 
 </details>
 
-👉 **[Read full article on Dark Reading ↗](https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026)**
+👉 **[Read full article on Dark Reading ↗](https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks)**
 
 ---
 
 ## 📰 TOP HIGHLIGHTS (4 Stories)
 
-### 🔹 Column 2: [OpenAI countersues Apple for allegedly stealing trade secrets](https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit)
+### 🔹 Column 2: [The unfolding Jensen Huang scandal: a timeline](https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/)
+> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** TechCrunch AI
+
+- 📌 **What happened?**: Nvidia co-founder and CEO Jensen Huang has never been as prone to controversy as AI leaders like OpenAI’s Sam Altman or SpaceXAI’s Elon Musk. But the 63-year-old industry kingpin recently admitted that he cheated on his wife of 40 years in affairs that could have ramifications beyond Huang’s personal life and U.S....
+
+- 🔍 **Key details**: U.S. officials believe that one of Huang’s likely romantic interests, Megaspeed executive Alice Huang, is a Chinese spy who has been feeding information back to Beijing. (Alice Huang, a Chinese citizen, is of no relation to Jensen Huang.)
+
+- 💡 **Context & Impact**: Megaspeed is a Singapore-based AI infrastructure company that reportedly purchased $4.8 billion worth of Nvidia chips over the last two years. The U.S. and Singapore have both previously investigated Megaspeed over suspicions that the firm was illegally sharing chips with China. The Justice Department has since taken...
+
+<details>
+<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
+<br>
+> **Título en español:** *The unfolding Jensen Huang scandal: a timeline*
+
+- 📌 **¿Qué sucedió?**: Nvidia co-founder and CEO Jensen Huang has never been as prone to controversy as AI leaders like OpenAI’s Sam Altman or SpaceXAI’s Elon Musk. But the 63-year-old industry kingpin recently admitted that he cheated on his wife of 40 years in affairs that could have ramifications beyond Huang’s personal life and U.S.
+
+- 🔍 **Detalles clave**: U.S. officials believe that one of Huang’s likely romantic interests, Megaspeed executive Alice Huang, is a Chinese spy who has been feeding information back to Beijing. (Alice Huang, a Chinese citizen, is of no relation to Jensen Huang.)
+
+- 💡 **Impacto y contexto**: Megaspeed is a Singapore-based AI infrastructure company that reportedly purchased $4.8 billion worth of Nvidia chips over the last two years. The U.S. and Singapore have both previously investigated Megaspeed over suspicions that the firm was illegally sharing chips with China. The Justice Department has since taken
+
+</details>
+
+🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/)**
+
+---
+
+### 🔹 Column 3: [AI hacking frameworks are speeding up cyberattacks in every corner of the world](https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/)
+> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** CyberScoop
+
+- 📌 **What happened?**: AI hacking frameworks are speeding up cyberattacks in every corner of the world
+
+- 🔍 **Key details**: Governments on both sides of the Atlantic sounded the alarm in the past week on artificial intelligence frameworks that can find software flaws, take advantage of poor system configurations, and breach networks at machine speed.
+
+- 💡 **Context & Impact**: The latest was released Tuesday, as the Cybersecurity and Infrastructure Security Agency published a guide on how organizations can defend against malicious actors who are leveraging the tools.
+
+<details>
+<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
+<br>
+> **Título en español:** *AI hacking frameworks are speeding up cyberattacks in every corner of the world*
+
+- 📌 **¿Qué sucedió?**: AI hacking frameworks are speeding up cyberattacks in every corner of the world
+
+- 🔍 **Detalles clave**: Governments on both sides of the Atlantic sounded the alarm in the past week on artificial intelligence frameworks that can find software flaws, take advantage of poor system configurations, and breach networks at machine speed.
+
+- 💡 **Impacto y contexto**: The latest was released Tuesday, as the Cybersecurity and Infrastructure Security Agency published a guide on how organizations can defend against malicious actors who are leveraging the tools.
+
+</details>
+
+🔗 **[Read full article on CyberScoop ↗](https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/)**
+
+---
+
+### 🔹 Column 4: [You can now use Claude by talking to your Apple Watch](https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/)
+> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** TechCrunch AI
+
+- 📌 **What happened?**: Anthropic has launched a new dedicated Claude app for Apple Watch, allowing users to communicate with the chatbot by simply talking to their device.
+
+- 🔍 **Key details**: Anthropic says that Claude for Apple Watch is now available for all plans, including its free tier. In addition to voice commands, users can adjust a number of settings, including the speed and make of the model animating the chatbot, as well as its language and voice.
+
+- 💡 **Context & Impact**: Meanwhile, the watch’s screen will tell a user whether Claude is listening, thinking, or talking, Anthropic says, and the chatbot is also given access to the user’s reminders, location, and calendar. Users can adjust the app’s access to this information in the watch’s settings.
+
+<details>
+<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
+<br>
+> **Título en español:** *You can now use Claude by talking to your Apple Watch*
+
+- 📌 **¿Qué sucedió?**: Anthropic has launched a new dedicated Claude app for Apple Watch, allowing users to communicate with the chatbot by simply talking to their device.
+
+- 🔍 **Detalles clave**: Anthropic says that Claude for Apple Watch is now available for all plans, including its free tier. In addition to voice commands, users can adjust a number of settings, including the speed and make of the model animating the chatbot, as well as its language and voice.
+
+- 💡 **Impacto y contexto**: Meanwhile, the watch’s screen will tell a user whether Claude is listening, thinking, or talking, Anthropic says, and the chatbot is also given access to the user’s reminders, location, and calendar. Users can adjust the app’s access to this information in the watch’s settings.
+
+</details>
+
+🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/)**
+
+---
+
+### 🔹 Column 5: [Google will allow you to opt out of AI training without losing your search history](https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history)
 > **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** The Verge AI
 
-- 📌 **What happened?**: Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining...
+- 📌 **What happened?**: Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It’s a reversal of a policy change from earlier this year, which required you to switch off the “Search Services History” option to block AI...
 
-- 🔍 **Key details**: OpenAI countersues Apple for allegedly stealing trade secrets
+- 🔍 **Key details**: Google will allow you to opt out of AI training without losing your search history
 
-- 💡 **Context & Impact**: OpenAI claims Apple employees are caught in a Hotel California-style trap.
-
-<details>
-<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
-<br>
-> **Título en español:** *OpenAI presenta una contrademanda contra Apple por presunto robo de secretos comerciales*
-
-- 📌 **¿Qué sucedió?**: Apple demandó a OpenAI por presuntamente robar secretos comerciales hace unos meses, y ahora OpenAI ha respondido alegando que Apple robó información confidencial a través de un antiguo empleado de OpenAI. En la contrademanda presentada en California el viernes, la empresa creadora de ChatGPT también acusó a Apple de obstaculizar la competencia y socavar
-
-- 🔍 **Detalles clave**: OpenAI presenta una contrademanda contra Apple por presunto robo de secretos comerciales
-
-- 💡 **Impacto y contexto**: OpenAI afirma que los empleados de Apple están atrapados en una trampa al estilo del Hotel California.
-
-</details>
-
-🔗 **[Read full article on The Verge AI ↗](https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit)**
-
----
-
-### 🔹 Column 3: [pCloud Says Hackers Accessed Encrypted Password Manager Data](https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/)
-> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** SecurityWeek
-
-- 📌 **What happened?**: Swiss cloud storage provider pCloud is notifying users of unauthorized login attempts targeting their pCloud Pass accounts.
-
-- 🔍 **Key details**: A cross-platform password manager, pCloud Pass relies on zero-knowledge encryption to store users’ passwords, credit card information, and notes.
-
-- 💡 **Context & Impact**: Late last week, multiple users complained on Reddit about receiving email notifications from pCloud Pass that new devices were connected to their accounts. The emails mentioned a device named ‘pd’ and pCloud IP addresses.
+- 💡 **Context & Impact**: The update reverses a policy that required you to turn off your search history to block AI training.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *pCloud afirma que los hackers accedieron a los datos cifrados del gestor de contraseñas*
+> **Título en español:** *Google will allow you to opt out of AI training without losing your search history*
 
-- 📌 **¿Qué sucedió?**: El proveedor suizo de almacenamiento en la nube pCloud está notificando a los usuarios de intentos de inicio de sesión no autorizados dirigidos a sus cuentas de pCloud Pass.
+- 📌 **¿Qué sucedió?**: Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It’s a reversal of a policy change from earlier this year, which required you to switch off the “Search Services History” option to block AI
 
-- 🔍 **Detalles clave**: pCloud Pass es un gestor de contraseñas multiplataforma que utiliza el cifrado de conocimiento cero para almacenar las contraseñas, los datos de las tarjetas de crédito y las notas de los usuarios.
+- 🔍 **Detalles clave**: Google will allow you to opt out of AI training without losing your search history
 
-- 💡 **Impacto y contexto**: A finales de la semana pasada, varios usuarios se quejaron en Reddit de haber recibido notificaciones por correo electrónico de pCloud Pass informándoles de que se habían conectado nuevos dispositivos a sus cuentas. Los correos electrónicos mencionaban un dispositivo llamado «pd» y direcciones IP de pCloud.
-
-</details>
-
-🔗 **[Read full article on SecurityWeek ↗](https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/)**
-
----
-
-### 🔹 Column 4: [AI has helped crack the No. 1 problem in math. What now?](https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/)
-> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** MIT Technology Review
-
-- 📌 **What happened?**: This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields...
-
-- 🔍 **Key details**: Read the full original coverage in the link below.
-
-<details>
-<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
-<br>
-> **Título en español:** *La IA ha ayudado a resolver el problema número 1 de las matemáticas. ¿Y ahora qué?*
-
-- 📌 **¿Qué sucedió?**: Este artículo se publicó originalmente en The Algorithm, nuestro boletín semanal sobre IA. Para ser el primero en recibir artículos como este en tu bandeja de entrada, regístrate aquí. En una conferencia celebrada la semana pasada en las Cámaras del Parlamento del Reino Unido, Timothy Gowers, matemático de la Universidad de Cambridge y ganador de la Medalla Fields...
-
-- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
+- 💡 **Impacto y contexto**: The update reverses a policy that required you to turn off your search history to block AI training.
 
 </details>
 
-🔗 **[Read full article on MIT Technology Review ↗](https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/)**
-
----
-
-### 🔹 Column 5: [‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks](https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/)
-> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** SecurityWeek
-
-- 📌 **What happened?**: Hackers started exploiting a high-severity Cacti vulnerability one day after proof-of-concept (PoC) exploit code was published online.
-
-- 🔍 **Key details**: An open source network monitoring and graphing tool built on RRDtool, Cacti allows enterprises to collect and track data from network devices such as routers, servers, switches, and more.
-
-- 💡 **Context & Impact**: Cacti Core version 1.2.31 was found vulnerable to a high-severity SQL injection bug that could allow an authenticated attacker with ‘Normal User’ permissions to gain administrator rights and arbitrary OS command execution. The flaw has a CVSS score of 8.8, but no CVE identifier yet.
-
-<details>
-<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
-<br>
-> **Título en español:** *Vulnerabilidad «4HTTP2SHELL» de Cacti explotada en ataques*
-
-- 📌 **¿Qué sucedió?**: Los hackers empezaron a explotar una vulnerabilidad de Cacti de gravedad elevada un día después de que se publicara en línea el código de «prueba de concepto» (PoC) para su explotación.
-
-- 🔍 **Detalles clave**: Cacti es una herramienta de código abierto para monitorizar y representar gráficamente las redes, basada en RRDtool, que permite a las empresas recopilar y hacer un seguimiento de los datos de dispositivos de red como rúteres, servidores, conmutadores y otros.
-
-- 💡 **Impacto y contexto**: Se ha descubierto que Cacti Core versión 1.2.31 es vulnerable a un fallo de inyección SQL de alta gravedad que podría permitir a un atacante autenticado con permisos de «usuario normal» obtener derechos de administrador y ejecutar comandos arbitrarios del sistema operativo. La vulnerabilidad tiene una puntuación CVSS de 8,8, pero aún no tiene identificador CVE.
-
-</details>
-
-🔗 **[Read full article on SecurityWeek ↗](https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/)**
+🔗 **[Read full article on The Verge AI ↗](https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history)**
 
 ---
 
@@ -147,6 +151,7 @@ All previous editions are permanently preserved. Browse them here:
 
 | Issue | Date | Lead Headline | Topic |
 | :---: | :---: | :--- | :---: |
+| [#76](editions/2026/12/2026-12-02.md) | 2026-12-02 | [Canada Spots AI Threats to Government Networks](https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks) | 🛡️ Cybersecurity |
 | [#75](editions/2026/11/2026-11-30.md) | 2026-11-30 | [The Importance of Open Source for Securing AI Workloads: KubeC...](https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026) | 🛡️ Cybersecurity |
 | [#74](editions/2026/11/2026-11-29.md) | 2026-11-29 | [Hackers Got Into the Air Force Cloud Computing System but Crit...](https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/) | 🛡️ Cybersecurity |
 | [#73](editions/2026/11/2026-11-28.md) | 2026-11-28 | [pCloud Password Manager Hit by Cyber Attack Involving Email Ad...](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html) | 🛡️ Cybersecurity |
@@ -161,9 +166,8 @@ All previous editions are permanently preserved. Browse them here:
 | [#64](editions/2026/11/2026-11-19.md) | 2026-11-19 | [PHP Fixes 7 Critical Flaws, Including Bugs That Could Allow Re...](https://thehackernews.com/2026/11/php-fixes-7-critical-flaws-including.html) | 🛡️ Cybersecurity |
 | [#63](editions/2026/11/2026-11-18.md) | 2026-11-18 | [VeroSecurity Raises $11 Million for AI Security Engineering Pl...](https://www.securityweek.com/verosecurity-raises-11-million-for-ai-security-engineering-platform/) | 🛡️ Cybersecurity |
 | [#62](editions/2026/11/2026-11-17.md) | 2026-11-17 | [Market Research Giant Ipsos Investigating Breach of Internal S...](https://www.securityweek.com/market-research-giant-ipsos-investigating-breach-of-internal-system/) | 🛡️ Cybersecurity |
-| [#61](editions/2026/11/2026-11-16.md) | 2026-11-16 | [Cursor Supply Chain Attack Started at Fireworks AI](https://www.securityweek.com/cursor-supply-chain-attack-started-at-fireworks/) | 🛡️ Cybersecurity |
 
-*... and 60 more archived editions in `/editions` directory.*
+*... and 61 more archived editions in `/editions` directory.*
 
 ---
 

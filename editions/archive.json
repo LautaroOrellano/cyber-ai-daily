@@ -1245,5 +1245,22 @@
       "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
       "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/"
     ]
+  },
+  {
+    "edition": 76,
+    "date": "2026-12-02",
+    "rel_path": "editions/2026/12/2026-12-02.md",
+    "title_en": "Canada Spots AI Threats to Government Networks",
+    "title_es": "Canada Spots AI Threats to Government Networks",
+    "category": "cyber",
+    "source": "Dark Reading",
+    "lead_link": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+    "story_links": [
+      "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+      "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/",
+      "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+    ]
   }
 ]
