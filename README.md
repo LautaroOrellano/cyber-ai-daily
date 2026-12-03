@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Daily Chronicles of Artificial Intelligence, Hacks & Cybersecurity*
 
-> **📅 Today's Edition: Issue #76** — *Wednesday, December 2, 2026*
+> **📅 Today's Edition: Issue #77** — *Thursday, December 3, 2026*
 >
 > 🌐 **Language:** **English (Default)** &nbsp;|&nbsp; [🇪🇸 Leer en Español (README.es.md)](README.es.md)
 
-![Edition](https://img.shields.io/badge/Edition-Issue_%2376-black?style=for-the-badge)
+![Edition](https://img.shields.io/badge/Edition-Issue_%2377-black?style=for-the-badge)
 ![Language](https://img.shields.io/badge/Language-EN_%7C_ES-blue?style=for-the-badge)
 ![Stories](https://img.shields.io/badge/Stories-5_Daily-2088FF?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,131 +17,135 @@ Welcome to **The CyberAI Gazette**, an automated daily newspaper. Every day, a *
 
 ## 📢 LEAD STORY OF THE DAY
 
-### 📌 [Canada Spots AI Threats to Government Networks](https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks)
-> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** Dark Reading
+### 📌 [NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html)
+> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** The Hacker News
 
-- 📌 **What happened?**: Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.
+- 📌 **What happened?**: The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately.
 
-- 🔍 **Key details**: Read the full original coverage in the link below.
+- 🔍 **Key details**: Frontier AI companies have privately disclosed discoveries that affect the security of some cryptographic systems in use today, the agency said, calling the development "a significant threat to cryptographic systems protecting sensitive information."
+
+- 💡 **Context & Impact**: In a separate statement the same day, the agency, the Office of the National Cyber Director and the Cybersecurity and Infrastructure Security Agency said the recent advances "do not present an immediate and widespread threat to that cryptography."
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Canada Spots AI Threats to Government Networks*
+> **Título en español:** *La NSA insta a una migración poscuántica inmediata tras unos descubrimientos no revelados sobre criptografía con IA*
 
-- 📌 **¿Qué sucedió?**: Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.
+- 📌 **¿Qué sucedió?**: Ayer, la Agencia de Seguridad Nacional de EE. UU. pidió a los propietarios, operadores y proveedores de Sistemas de Seguridad Nacional (NSS) que aceleraran de inmediato su transición a la criptografía poscuántica.
 
-- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
+- 🔍 **Detalles clave**: Las empresas pioneras en IA han revelado de forma privada descubrimientos que afectan a la seguridad de algunos sistemas criptográficos en uso actualmente, según ha afirmado la agencia, que ha calificado este avance de «amenaza importante para los sistemas criptográficos que protegen información sensible».
+
+- 💡 **Impacto y contexto**: En una declaración aparte emitida el mismo día, la agencia, la Oficina del Director Nacional de Ciberseguridad y la Agencia de Seguridad de Infraestructuras y Ciberseguridad afirmaron que los avances recientes «no suponen una amenaza inmediata y generalizada para dicha criptografía».
 
 </details>
 
-👉 **[Read full article on Dark Reading ↗](https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks)**
+👉 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html)**
 
 ---
 
 ## 📰 TOP HIGHLIGHTS (4 Stories)
 
-### 🔹 Column 2: [The unfolding Jensen Huang scandal: a timeline](https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/)
+### 🔹 Column 2: [VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs](https://huggingface.co/blog/qvac/visionpsy2-blog)
+> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** Hugging Face Blog
+
+- 📌 **What happened?**: Today, Tether AI Research is proud to announce VisionPsy2, the next generation of our lightweight, on-device multimodal model family.
+
+- 🔍 **Key details**: Until now, running vision-language models on edge devices meant choosing between poor quality or poor performance. Small models struggle with basic tasks and even 2B–4B parameter models overheat mobile chips, drain battery life, and introduce unacceptable multi-second response delays. VisionPsy2 solves these problems.
+
+- 💡 **Context & Impact**: VisionPsy2 introduces two state-of-the-art models engineered specifically for edge execution: our flagship VisionPsy2-850M and our newly compressed, ultra-compact VisionPsy2-490M. Built upon an extensively enhanced post-training and failure-analysis pipeline, coupled with principled geometric depth and vocabulary...
+
+<details>
+<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
+<br>
+> **Título en español:** *VisionPsy2: Superar la barrera del billón para los VLM integrados en dispositivos*
+
+- 📌 **¿Qué sucedió?**: Hoy, Tether AI Research se enorgullece de presentar VisionPsy2, la próxima generación de nuestra familia de modelos multimodales ligeros integrados en el dispositivo.
+
+- 🔍 **Detalles clave**: Hasta ahora, ejecutar modelos de visión y lenguaje en dispositivos edge implicaba elegir entre una calidad deficiente o un rendimiento deficiente. Los modelos pequeños tienen dificultades con las tareas básicas e incluso los modelos de 2000-4000 millones de parámetros sobrecalientan los chips de los dispositivos móviles, agotan la batería e introducen retrasos inaceptables de varios segundos en las respuestas. VisionPsy2 resuelve estos problemas.
+
+- 💡 **Impacto y contexto**: VisionPsy2 presenta dos modelos de última generación diseñados específicamente para su ejecución en el edge: nuestro modelo estrella, VisionPsy2-850M, y nuestro nuevo VisionPsy2-490M, comprimido y ultracompacto. Desarrollados a partir de un proceso de postentrenamiento y análisis de fallos ampliamente mejorado, junto con una profundidad geométrica y un vocabulario basados en principios.
+
+</details>
+
+🔗 **[Read full article on Hugging Face Blog ↗](https://huggingface.co/blog/qvac/visionpsy2-blog)**
+
+---
+
+### 🔹 Column 3: [Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html)
+> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** The Hacker News
+
+- 📌 **What happened?**: JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents.
+
+- 🔍 **Key details**: The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0.
+
+- 💡 **Context & Impact**: "If exploited, this vulnerability may allow an unauthenticated attacker who can reach a TeamCity server over HTTP(S) to impersonate an existing authorized build agent," JetBrains said in an alert. "An attacker could intercept builds, access build secrets, and tamper with build results and artifacts."
+
+<details>
+<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
+<br>
+> **Título en español:** *Un fallo crítico de JetBrains TeamCity permite a los atacantes secuestrar agentes de compilación sin autenticación*
+
+- 📌 **¿Qué sucedió?**: El miércoles, JetBrains reveló una vulnerabilidad de seguridad crítica que afecta a las versiones locales de TeamCity y que podría explotarse para eludir la autenticación y hacerse con el control de los agentes de compilación autorizados.
+
+- 🔍 **Detalles clave**: La vulnerabilidad, identificada como CVE-2026-136858, tiene una puntuación CVSS de 9,1 sobre un máximo de 10,0.
+
+- 💡 **Impacto y contexto**: «Si se explota, esta vulnerabilidad puede permitir que un atacante no autenticado que pueda acceder a un servidor TeamCity a través de HTTP(S) se haga pasar por un agente de compilación autorizado existente», afirmó JetBrains en una alerta. «Un atacante podría interceptar compilaciones, acceder a los secretos de las compilaciones y manipular los resultados y los artefactos de las compilaciones».
+
+</details>
+
+🔗 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html)**
+
+---
+
+### 🔹 Column 4: [OpenAI reverses Cursor cutoff after new deal with SpaceX](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/)
 > **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** TechCrunch AI
 
-- 📌 **What happened?**: Nvidia co-founder and CEO Jensen Huang has never been as prone to controversy as AI leaders like OpenAI’s Sam Altman or SpaceXAI’s Elon Musk. But the 63-year-old industry kingpin recently admitted that he cheated on his wife of 40 years in affairs that could have ramifications beyond Huang’s personal life and U.S....
+- 📌 **What happened?**: In August, OpenAI brazenly declared it would cut off Cursor’s access to its models starting November 12 because SpaceX had bought the AI coding product. OpenAI and Elon Musk, SpaceX’s CEO, had spent the early part of 2026 duking it out in court, with much mudslinging and acrimony on both sides.
 
-- 🔍 **Key details**: U.S. officials believe that one of Huang’s likely romantic interests, Megaspeed executive Alice Huang, is a Chinese spy who has been feeding information back to Beijing. (Alice Huang, a Chinese citizen, is of no relation to Jensen Huang.)
+- 🔍 **Key details**: When November 12 arrived, OpenAI said it would extend the cut-off date. Then Wednesday, OpenAI said it had changed its mind altogether, announcing, “We’ve reached a new agreement with SpaceX that keeps OpenAI models available in Grok Build (formerly Cursor) and will expand access to Astra models to more developers and...
 
-- 💡 **Context & Impact**: Megaspeed is a Singapore-based AI infrastructure company that reportedly purchased $4.8 billion worth of Nvidia chips over the last two years. The U.S. and Singapore have both previously investigated Megaspeed over suspicions that the firm was illegally sharing chips with China. The Justice Department has since taken...
+- 💡 **Context & Impact**: Despite the long and rocky history between the leaders of these two companies — Musk co-founded OpenAI, left, and later sued and lost — OpenAI may not want to ignore a super popular coding product as it seeks to grow revenue ahead of its IPO.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *The unfolding Jensen Huang scandal: a timeline*
+> **Título en español:** *OpenAI revoca la desconexión de Cursor tras un nuevo acuerdo con SpaceX*
 
-- 📌 **¿Qué sucedió?**: Nvidia co-founder and CEO Jensen Huang has never been as prone to controversy as AI leaders like OpenAI’s Sam Altman or SpaceXAI’s Elon Musk. But the 63-year-old industry kingpin recently admitted that he cheated on his wife of 40 years in affairs that could have ramifications beyond Huang’s personal life and U.S.
+- 📌 **¿Qué sucedió?**: En agosto, OpenAI declaró descaradamente que iba a cortar el acceso de Cursor a sus modelos a partir del 12 de noviembre porque SpaceX había comprado el producto de programación con IA. OpenAI y Elon Musk, director ejecutivo de SpaceX, habían pasado los primeros meses de 2026 enfrentándose en los tribunales, con muchos ataques personales y mucha acritud por ambas partes.
 
-- 🔍 **Detalles clave**: U.S. officials believe that one of Huang’s likely romantic interests, Megaspeed executive Alice Huang, is a Chinese spy who has been feeding information back to Beijing. (Alice Huang, a Chinese citizen, is of no relation to Jensen Huang.)
+- 🔍 **Detalles clave**: Cuando llegó el 12 de noviembre, OpenAI dijo que ampliaría la fecha límite. Luego, el miércoles, OpenAI afirmó que había cambiado de opinión por completo y anunció: «Hemos llegado a un nuevo acuerdo con SpaceX que mantiene los modelos de OpenAI disponibles en Grok Build (anteriormente Cursor) y ampliará el acceso a los modelos de Astra a más desarrolladores e
 
-- 💡 **Impacto y contexto**: Megaspeed is a Singapore-based AI infrastructure company that reportedly purchased $4.8 billion worth of Nvidia chips over the last two years. The U.S. and Singapore have both previously investigated Megaspeed over suspicions that the firm was illegally sharing chips with China. The Justice Department has since taken
+- 💡 **Impacto y contexto**: A pesar de la larga y conflictiva historia entre los líderes de estas dos empresas —Musk cofundó OpenAI, se marchó y, posteriormente, presentó una demanda que perdió—, es posible que OpenAI no quiera ignorar un producto de programación tan popular mientras trata de aumentar sus ingresos antes de su salida a bolsa.
 
 </details>
 
-🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/)**
+🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/)**
 
 ---
 
-### 🔹 Column 3: [AI hacking frameworks are speeding up cyberattacks in every corner of the world](https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/)
-> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** CyberScoop
+### 🔹 Column 5: [Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems](https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html)
+> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** The Hacker News
 
-- 📌 **What happened?**: AI hacking frameworks are speeding up cyberattacks in every corner of the world
+- 📌 **What happened?**: A pro-Iranian group has been linked to a "sustained campaign" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K.
 
-- 🔍 **Key details**: Governments on both sides of the Atlantic sounded the alarm in the past week on artificial intelligence frameworks that can find software flaws, take advantage of poor system configurations, and breach networks at machine speed.
+- 🔍 **Key details**: The activity has been attributed to a temporary state-backed threat cluster Palo Alto Networks Unit 42 tracks as TGR-STA-1128, which is also known as Bauxite, Cyber Av3ngers, GreenJuliett, Hydro Kitten, Shahid Kaveh Group, and UNC5691. The hacking group has a history of targeting critical infrastructure organizations...
 
-- 💡 **Context & Impact**: The latest was released Tuesday, as the Cybersecurity and Infrastructure Security Agency published a guide on how organizations can defend against malicious actors who are leveraging the tools.
-
-<details>
-<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
-<br>
-> **Título en español:** *AI hacking frameworks are speeding up cyberattacks in every corner of the world*
-
-- 📌 **¿Qué sucedió?**: AI hacking frameworks are speeding up cyberattacks in every corner of the world
-
-- 🔍 **Detalles clave**: Governments on both sides of the Atlantic sounded the alarm in the past week on artificial intelligence frameworks that can find software flaws, take advantage of poor system configurations, and breach networks at machine speed.
-
-- 💡 **Impacto y contexto**: The latest was released Tuesday, as the Cybersecurity and Infrastructure Security Agency published a guide on how organizations can defend against malicious actors who are leveraging the tools.
-
-</details>
-
-🔗 **[Read full article on CyberScoop ↗](https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/)**
-
----
-
-### 🔹 Column 4: [You can now use Claude by talking to your Apple Watch](https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/)
-> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** TechCrunch AI
-
-- 📌 **What happened?**: Anthropic has launched a new dedicated Claude app for Apple Watch, allowing users to communicate with the chatbot by simply talking to their device.
-
-- 🔍 **Key details**: Anthropic says that Claude for Apple Watch is now available for all plans, including its free tier. In addition to voice commands, users can adjust a number of settings, including the speed and make of the model animating the chatbot, as well as its language and voice.
-
-- 💡 **Context & Impact**: Meanwhile, the watch’s screen will tell a user whether Claude is listening, thinking, or talking, Anthropic says, and the chatbot is also given access to the user’s reminders, location, and calendar. Users can adjust the app’s access to this information in the watch’s settings.
+- 💡 **Context & Impact**: "Unlike earlier TGR-STA-1128 operations, recent threat activity marks a significant escalation from late-2023 opportunistic attacks that posted splash-screen defacements of OT systems with an ideological message," the cybersecurity company said.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *You can now use Claude by talking to your Apple Watch*
+> **Título en español:** *Los «hackers» vinculados a Irán intensifican su campaña contra los sistemas de agua y energía de EE. UU. y el Reino Unido*
 
-- 📌 **¿Qué sucedió?**: Anthropic has launched a new dedicated Claude app for Apple Watch, allowing users to communicate with the chatbot by simply talking to their device.
+- 📌 **¿Qué sucedió?**: Se ha relacionado a un grupo proiraní con una «campaña sostenida» dirigida a sistemas de control industrial (ICS) expuestos a Internet que abarca organizaciones de agua, aguas residuales y energía en EE. UU. y Reino Unido.
 
-- 🔍 **Detalles clave**: Anthropic says that Claude for Apple Watch is now available for all plans, including its free tier. In addition to voice commands, users can adjust a number of settings, including the speed and make of the model animating the chatbot, as well as its language and voice.
+- 🔍 **Detalles clave**: La actividad se ha atribuido a un grupo de amenazas temporal respaldado por un Estado que la Unidad 42 de Palo Alto Networks identifica como TGR-STA-1128, también conocido como Bauxite, Cyber Av3ngers, GreenJuliett, Hydro Kitten, Shahid Kaveh Group y UNC5691. El grupo de hackers tiene un historial de ataques a organizaciones de infraestructuras críticas.
 
-- 💡 **Impacto y contexto**: Meanwhile, the watch’s screen will tell a user whether Claude is listening, thinking, or talking, Anthropic says, and the chatbot is also given access to the user’s reminders, location, and calendar. Users can adjust the app’s access to this information in the watch’s settings.
-
-</details>
-
-🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/)**
-
----
-
-### 🔹 Column 5: [Google will allow you to opt out of AI training without losing your search history](https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history)
-> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** The Verge AI
-
-- 📌 **What happened?**: Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It’s a reversal of a policy change from earlier this year, which required you to switch off the “Search Services History” option to block AI...
-
-- 🔍 **Key details**: Google will allow you to opt out of AI training without losing your search history
-
-- 💡 **Context & Impact**: The update reverses a policy that required you to turn off your search history to block AI training.
-
-<details>
-<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
-<br>
-> **Título en español:** *Google will allow you to opt out of AI training without losing your search history*
-
-- 📌 **¿Qué sucedió?**: Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It’s a reversal of a policy change from earlier this year, which required you to switch off the “Search Services History” option to block AI
-
-- 🔍 **Detalles clave**: Google will allow you to opt out of AI training without losing your search history
-
-- 💡 **Impacto y contexto**: The update reverses a policy that required you to turn off your search history to block AI training.
+- 💡 **Impacto y contexto**: «A diferencia de las operaciones anteriores de TGR-STA-1128, la actividad reciente de las amenazas supone una escalada significativa con respecto a los ataques oportunistas de finales de 2023, que consistían en la alteración de las pantallas de bienvenida de los sistemas de TO con un mensaje ideológico», afirmó la empresa de ciberseguridad.
 
 </details>
 
-🔗 **[Read full article on The Verge AI ↗](https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history)**
+🔗 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html)**
 
 ---
 
@@ -151,6 +155,7 @@ All previous editions are permanently preserved. Browse them here:
 
 | Issue | Date | Lead Headline | Topic |
 | :---: | :---: | :--- | :---: |
+| [#77](editions/2026/12/2026-12-03.md) | 2026-12-03 | [NSA Urges Immediate Post-Quantum Migration After Undisclosed A...](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html) | 🛡️ Cybersecurity |
 | [#76](editions/2026/12/2026-12-02.md) | 2026-12-02 | [Canada Spots AI Threats to Government Networks](https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks) | 🛡️ Cybersecurity |
 | [#75](editions/2026/11/2026-11-30.md) | 2026-11-30 | [The Importance of Open Source for Securing AI Workloads: KubeC...](https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026) | 🛡️ Cybersecurity |
 | [#74](editions/2026/11/2026-11-29.md) | 2026-11-29 | [Hackers Got Into the Air Force Cloud Computing System but Crit...](https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/) | 🛡️ Cybersecurity |
@@ -165,9 +170,8 @@ All previous editions are permanently preserved. Browse them here:
 | [#65](editions/2026/11/2026-11-20.md) | 2026-11-20 | [In Other News: Norwegian Energy Firm Cyberattacks, Supercomput...](https://www.securityweek.com/in-other-news-norwegian-energy-firm-cyberattacks-supercomputer-hack-new-nightmare-eclipse-exploit/) | 🛡️ Cybersecurity |
 | [#64](editions/2026/11/2026-11-19.md) | 2026-11-19 | [PHP Fixes 7 Critical Flaws, Including Bugs That Could Allow Re...](https://thehackernews.com/2026/11/php-fixes-7-critical-flaws-including.html) | 🛡️ Cybersecurity |
 | [#63](editions/2026/11/2026-11-18.md) | 2026-11-18 | [VeroSecurity Raises $11 Million for AI Security Engineering Pl...](https://www.securityweek.com/verosecurity-raises-11-million-for-ai-security-engineering-platform/) | 🛡️ Cybersecurity |
-| [#62](editions/2026/11/2026-11-17.md) | 2026-11-17 | [Market Research Giant Ipsos Investigating Breach of Internal S...](https://www.securityweek.com/market-research-giant-ipsos-investigating-breach-of-internal-system/) | 🛡️ Cybersecurity |
 
-*... and 61 more archived editions in `/editions` directory.*
+*... and 62 more archived editions in `/editions` directory.*
 
 ---
 

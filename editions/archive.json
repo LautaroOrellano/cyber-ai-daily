@@ -1262,5 +1262,22 @@
       "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
       "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
     ]
+  },
+  {
+    "edition": 77,
+    "date": "2026-12-03",
+    "rel_path": "editions/2026/12/2026-12-03.md",
+    "title_en": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+    "title_es": "La NSA insta a una migración poscuántica inmediata tras unos descubrimientos no revelados sobre criptografía con IA",
+    "category": "cyber",
+    "source": "The Hacker News",
+    "lead_link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+    "story_links": [
+      "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+      "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+      "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html"
+    ]
   }
 ]
