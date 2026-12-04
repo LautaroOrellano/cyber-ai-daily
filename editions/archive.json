@@ -1279,5 +1279,22 @@
       "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
       "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html"
     ]
+  },
+  {
+    "edition": 78,
+    "date": "2026-12-04",
+    "rel_path": "editions/2026/12/2026-12-04.md",
+    "title_en": "Who's Responsible for the AI Agents Running in Your Network?",
+    "title_es": "¿Quién es responsable de los agentes de IA que funcionan en su red?",
+    "category": "cyber",
+    "source": "Dark Reading",
+    "lead_link": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+    "story_links": [
+      "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+      "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security/",
+      "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/"
+    ]
   }
 ]

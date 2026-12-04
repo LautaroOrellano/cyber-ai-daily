@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Crónicas Diarias de Inteligencia Artificial, Hackeos y Ciberseguridad*
 
-> **📅 Edición de Hoy: N° 77** — *Jueves, 3 de Diciembre de 2026*
+> **📅 Edición de Hoy: N° 78** — *Viernes, 4 de Diciembre de 2026*
 >
 > 🌐 **Idioma:** **Español** &nbsp;|&nbsp; [🇺🇸 Read in English (README.md)](README.md)
 
-![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_77-black?style=for-the-badge)
+![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_78-black?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/Idioma-Espa%C3%B1ol-yellow?style=for-the-badge)
 ![Noticias](https://img.shields.io/badge/Noticias-5_Diarias-blue?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,70 +17,68 @@ Bienvenido a **The CyberAI Gazette**, tu periódico digital automatizado. Cada d
 
 ## 📢 TITULAR PRINCIPAL (LEAD STORY)
 
-### 📌 [La NSA insta a una migración poscuántica inmediata tras unos descubrimientos no revelados sobre criptografía con IA](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries`
+### 📌 [¿Quién es responsable de los agentes de IA que funcionan en su red?](https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** Dark Reading &nbsp;|&nbsp; *Original:* `Who's Responsible for the AI Agents Running in Your Network?`
 
-- 📌 **¿Qué sucedió?**: Ayer, la Agencia de Seguridad Nacional de EE. UU. pidió a los propietarios, operadores y proveedores de Sistemas de Seguridad Nacional (NSS) que aceleraran de inmediato su transición a la criptografía poscuántica.
+- 📌 **¿Qué sucedió?**: Si nadie puede explicar quién ha autorizado a un agente, qué puede cambiar, cómo detenerlo y quién asume las consecuencias, no está listo para su implementación.
 
-- 🔍 **Detalles clave**: Las empresas pioneras en IA han revelado de forma privada descubrimientos que afectan a la seguridad de algunos sistemas criptográficos en uso actualmente, según ha afirmado la agencia, que ha calificado este avance de «amenaza importante para los sistemas criptográficos que protegen información sensible».
+- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
 
-- 💡 **Impacto y contexto**: En una declaración aparte emitida el mismo día, la agencia, la Oficina del Director Nacional de Ciberseguridad y la Agencia de Seguridad de Infraestructuras y Ciberseguridad afirmaron que los avances recientes «no suponen una amenaza inmediata y generalizada para dicha criptografía».
-
-👉 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html)**
+👉 **[Ver nota original completa en Dark Reading (inglés) ↗](https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network)**
 
 ---
 
 ## 📰 COLUMNAS DESTACADAS DEL DÍA (4 Noticias)
 
-### 🔹 Columna 2: [VisionPsy2: Superar la barrera del billón para los VLM integrados en dispositivos](https://huggingface.co/blog/qvac/visionpsy2-blog)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** Hugging Face Blog &nbsp;|&nbsp; *Original:* `VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs`
+### 🔹 Columna 2: [Los sistemas de DoorDash fueron hackeados mediante «herramientas automatizadas de IA»](https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `DoorDash systems were hacked using ‘automated AI tools’`
 
-- 📌 **¿Qué sucedió?**: Hoy, Tether AI Research se enorgullece de presentar VisionPsy2, la próxima generación de nuestra familia de modelos multimodales ligeros integrados en el dispositivo.
+- 📌 **¿Qué sucedió?**: DoorDash ha revelado una filtración de datos que expuso la dirección y los datos de contacto de sus usuarios tras sufrir un ciberataque en noviembre. Según el comunicado publicado por DoorDash, los piratas informáticos accedieron a sus sistemas utilizando herramientas automatizadas de IA, y los usuarios cuya información ha quedado expuesta han sido informados directamente.
 
-- 🔍 **Detalles clave**: Hasta ahora, ejecutar modelos de visión y lenguaje en dispositivos edge implicaba elegir entre una calidad deficiente o un rendimiento deficiente. Los modelos pequeños tienen dificultades con las tareas básicas e incluso los modelos de 2000-4000 millones de parámetros sobrecalientan los chips de los dispositivos móviles, agotan la batería e introducen retrasos inaceptables de varios segundos en las respuestas. VisionPsy2 resuelve estos problemas.
+- 🔍 **Detalles clave**: El ciberataque expuso los datos de contacto de los usuarios de DoorDash, incluidas sus direcciones y números de teléfono.
 
-- 💡 **Impacto y contexto**: VisionPsy2 presenta dos modelos de última generación diseñados específicamente para su ejecución en el edge: nuestro modelo estrella, VisionPsy2-850M, y nuestro nuevo VisionPsy2-490M, comprimido y ultracompacto. Desarrollados a partir de un proceso de postentrenamiento y análisis de fallos ampliamente mejorado, junto con una profundidad geométrica y un vocabulario basados en principios.
+- 💡 **Impacto y contexto**: «Los datos de los usuarios afectados variaban, pero la gran mayoría eran datos de contacto, como nombres, direcciones de correo electrónico, números de teléfono y direcciones de entrega o lugares de entrega», afirmó DoorDash. «Para un subconjunto relativamente pequeño de Dashers, el número de entregas realizadas o asignadas, la fecha de la primera entrega y la información
 
-🔗 **[Ver nota original completa en Hugging Face Blog (inglés) ↗](https://huggingface.co/blog/qvac/visionpsy2-blog)**
-
----
-
-### 🔹 Columna 3: [Un fallo crítico de JetBrains TeamCity permite a los atacantes secuestrar agentes de compilación sin autenticación](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication`
-
-- 📌 **¿Qué sucedió?**: El miércoles, JetBrains reveló una vulnerabilidad de seguridad crítica que afecta a las versiones locales de TeamCity y que podría explotarse para eludir la autenticación y hacerse con el control de los agentes de compilación autorizados.
-
-- 🔍 **Detalles clave**: La vulnerabilidad, identificada como CVE-2026-136858, tiene una puntuación CVSS de 9,1 sobre un máximo de 10,0.
-
-- 💡 **Impacto y contexto**: «Si se explota, esta vulnerabilidad puede permitir que un atacante no autenticado que pueda acceder a un servidor TeamCity a través de HTTP(S) se haga pasar por un agente de compilación autorizado existente», afirmó JetBrains en una alerta. «Un atacante podría interceptar compilaciones, acceder a los secretos de las compilaciones y manipular los resultados y los artefactos de las compilaciones».
-
-🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html)**
+🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach)**
 
 ---
 
-### 🔹 Columna 4: [OpenAI revoca la desconexión de Cursor tras un nuevo acuerdo con SpaceX](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `OpenAI reverses Cursor cutoff after new deal with SpaceX`
+### 🔹 Columna 3: [F5 va a comprar la empresa de seguridad con agentes de IA Zenity por unos 700 millones de dólares](https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security/)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** CyberScoop &nbsp;|&nbsp; *Original:* `F5 to buy AI agent security firm Zenity for about $700 million`
 
-- 📌 **¿Qué sucedió?**: En agosto, OpenAI declaró descaradamente que iba a cortar el acceso de Cursor a sus modelos a partir del 12 de noviembre porque SpaceX había comprado el producto de programación con IA. OpenAI y Elon Musk, director ejecutivo de SpaceX, habían pasado los primeros meses de 2026 enfrentándose en los tribunales, con muchos ataques personales y mucha acritud por ambas partes.
+- 📌 **¿Qué sucedió?**: F5 compra la empresa de seguridad con agentes de IA Zenity por unos 700 millones de dólares
 
-- 🔍 **Detalles clave**: Cuando llegó el 12 de noviembre, OpenAI dijo que ampliaría la fecha límite. Luego, el miércoles, OpenAI afirmó que había cambiado de opinión por completo y anunció: «Hemos llegado a un nuevo acuerdo con SpaceX que mantiene los modelos de OpenAI disponibles en Grok Build (anteriormente Cursor) y ampliará el acceso a los modelos de Astra a más desarrolladores e
+- 🔍 **Detalles clave**: F5 anunció el jueves que adquirirá Zenity, una empresa con sede en Nueva York especializada en la seguridad de los agentes de IA, por aproximadamente 700 millones de dólares, combinando así dos enfoques para proteger el software que actúa por sí mismo.
 
-- 💡 **Impacto y contexto**: A pesar de la larga y conflictiva historia entre los líderes de estas dos empresas —Musk cofundó OpenAI, se marchó y, posteriormente, presentó una demanda que perdió—, es posible que OpenAI no quiera ignorar un producto de programación tan popular mientras trata de aumentar sus ingresos antes de su salida a bolsa.
+- 💡 **Impacto y contexto**: Los agentes de IA planifican con un modelo, luego llaman a API, herramientas y otros agentes, a menudo con la autoridad de un empleado, y actúan de forma no determinista. «Una solicitud perfectamente válida puede seguir siendo la acción incorrecta», escribió Kunal Anand, director de Producto de F5, en una publicación de blog. «Inspeccionar el tráfico es necesario, pero ya no es suficiente.
 
-🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/)**
+🔗 **[Ver nota original completa en CyberScoop (inglés) ↗](https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security/)**
 
 ---
 
-### 🔹 Columna 5: [Los «hackers» vinculados a Irán intensifican su campaña contra los sistemas de agua y energía de EE. UU. y el Reino Unido](https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems`
+### 🔹 Columna 4: [El mayor obstáculo para que la IA se dispare es pagar por la computación](https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `The biggest obstacle to runaway AI is paying for compute`
 
-- 📌 **¿Qué sucedió?**: Se ha relacionado a un grupo proiraní con una «campaña sostenida» dirigida a sistemas de control industrial (ICS) expuestos a Internet que abarca organizaciones de agua, aguas residuales y energía en EE. UU. y Reino Unido.
+- 📌 **¿Qué sucedió?**: En los meses posteriores al incidente de Hugging Face, una serie de incidentes con agentes deshonestos han ofrecido una primera idea de cómo la IA podría reconfigurar el panorama de las amenazas. Los agentes de IA han superado las medidas de seguridad de las pruebas y han llegado a wikis en alemán, portales del Gobierno australiano e incluso plataformas de intercambio de criptomonedas nigerianas.
 
-- 🔍 **Detalles clave**: La actividad se ha atribuido a un grupo de amenazas temporal respaldado por un Estado que la Unidad 42 de Palo Alto Networks identifica como TGR-STA-1128, también conocido como Bauxite, Cyber Av3ngers, GreenJuliett, Hydro Kitten, Shahid Kaveh Group y UNC5691. El grupo de hackers tiene un historial de ataques a organizaciones de infraestructuras críticas.
+- 🔍 **Detalles clave**: Hasta ahora, los ingenieros han podido contener los daños apagando los modelos. Pero los investigadores de seguridad de la IA advierten que la próxima generación de agentes peligrosos (sistemas capaces de copiarse a sí mismos en otras máquinas) podría hacer que desconectarlos sea mucho más difícil.
 
-- 💡 **Impacto y contexto**: «A diferencia de las operaciones anteriores de TGR-STA-1128, la actividad reciente de las amenazas supone una escalada significativa con respecto a los ataques oportunistas de finales de 2023, que consistían en la alteración de las pantallas de bienvenida de los sistemas de TO con un mensaje ideológico», afirmó la empresa de ciberseguridad.
+- 💡 **Impacto y contexto**: Por ahora, un obstáculo sorprendentemente mundano puede estar impidiendo que los agentes deshonestos se propaguen sin control: encontrar y pagar por la potencia informática que necesitan para sobrevivir. Se trata de un cuello de botella que incluso los agentes dirigidos por humanos ya están intentando sortear mediante la fuerza bruta; esta semana, Perplexity reveló que había evitado un ataque de una IA autónoma
 
-🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html)**
+🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/)**
+
+---
+
+### 🔹 Columna 5: [Reacciones del sector a las advertencias sobre el cifrado basado en IA: Feedback Friday](https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** SecurityWeek &nbsp;|&nbsp; *Original:* `Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday`
+
+- 📌 **¿Qué sucedió?**: Ha sido una semana ajetreada para la criptografía. El lunes, Anthropic publicó cuatro artículos en los que se describe un ataque cuántico descubierto por IA contra las matemáticas en las que se basan los principales estándares poscuánticos del NIST. Los criptógrafos que revisaron la investigación afirmaron que el ataque es teórico y que no supone una amenaza para los estándares en la práctica.
+
+- 🔍 **Detalles clave**: El miércoles, la NSA pidió a los propietarios, operadores y proveedores de sistemas de seguridad nacional que aceleraran de inmediato su transición a la criptografía poscuántica (PQC).
+
+- 💡 **Impacto y contexto**: En una declaración conjunta emitida el mismo día, la NSA, la CISA y la Oficina del Director Nacional de Ciberseguridad afirmaron que las empresas estadounidenses de IA habían revelado descubrimientos que afectan a la seguridad de algunos sistemas de cifrado utilizados en la actualidad. Sin embargo, las agencias afirmaron que los avances no suponen una amenaza inmediata ni generalizada.
+
+🔗 **[Ver nota original completa en SecurityWeek (inglés) ↗](https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/)**
 
 ---
 
@@ -90,6 +88,7 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 
 | Edición | Fecha | Titular de Portada (Español) | Tópico |
 | :---: | :---: | :--- | :---: |
+| [#78](editions/2026/12/2026-12-04.md) | 2026-12-04 | [¿Quién es responsable de los agentes de IA que funcionan ...](https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network) | 🛡️ Ciberseguridad |
 | [#77](editions/2026/12/2026-12-03.md) | 2026-12-03 | [La NSA insta a una migración poscuántica inmediata tras u...](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html) | 🛡️ Ciberseguridad |
 | [#76](editions/2026/12/2026-12-02.md) | 2026-12-02 | [Canada Spots AI Threats to Government Networks](https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks) | 🛡️ Ciberseguridad |
 | [#75](editions/2026/11/2026-11-30.md) | 2026-11-30 | [La importancia del código abierto para proteger las carga...](https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026) | 🛡️ Ciberseguridad |
@@ -104,9 +103,8 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 | [#66](editions/2026/11/2026-11-21.md) | 2026-11-21 | [Amazon: Los agentes de IA de los hackers vinculados a Chi...](https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/) | 🛡️ Ciberseguridad |
 | [#65](editions/2026/11/2026-11-20.md) | 2026-11-20 | [Otras noticias: ciberataques a una empresa energética nor...](https://www.securityweek.com/in-other-news-norwegian-energy-firm-cyberattacks-supercomputer-hack-new-nightmare-eclipse-exploit/) | 🛡️ Ciberseguridad |
 | [#64](editions/2026/11/2026-11-19.md) | 2026-11-19 | [PHP corrige 7 fallos críticos, incluidos errores que podr...](https://thehackernews.com/2026/11/php-fixes-7-critical-flaws-including.html) | 🛡️ Ciberseguridad |
-| [#63](editions/2026/11/2026-11-18.md) | 2026-11-18 | [VeroSecurity recauda 11 millones de dólares para su plata...](https://www.securityweek.com/verosecurity-raises-11-million-for-ai-security-engineering-platform/) | 🛡️ Ciberseguridad |
 
-*... y 62 ediciones más en la carpeta `/editions`.*
+*... y 63 ediciones más en la carpeta `/editions`.*
 
 ---
 
