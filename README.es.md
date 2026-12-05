@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Crónicas Diarias de Inteligencia Artificial, Hackeos y Ciberseguridad*
 
-> **📅 Edición de Hoy: N° 78** — *Viernes, 4 de Diciembre de 2026*
+> **📅 Edición de Hoy: N° 79** — *Sábado, 5 de Diciembre de 2026*
 >
 > 🌐 **Idioma:** **Español** &nbsp;|&nbsp; [🇺🇸 Read in English (README.md)](README.md)
 
-![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_78-black?style=for-the-badge)
+![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_79-black?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/Idioma-Espa%C3%B1ol-yellow?style=for-the-badge)
 ![Noticias](https://img.shields.io/badge/Noticias-5_Diarias-blue?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,68 +17,70 @@ Bienvenido a **The CyberAI Gazette**, tu periódico digital automatizado. Cada d
 
 ## 📢 TITULAR PRINCIPAL (LEAD STORY)
 
-### 📌 [¿Quién es responsable de los agentes de IA que funcionan en su red?](https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** Dark Reading &nbsp;|&nbsp; *Original:* `Who's Responsible for the AI Agents Running in Your Network?`
+### 📌 [Google Chrome dejará de confiar en las claves de CA P-256 en marzo de 2027 debido a la creciente preocupación por la criptografía](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns`
 
-- 📌 **¿Qué sucedió?**: Si nadie puede explicar quién ha autorizado a un agente, qué puede cambiar, cómo detenerlo y quién asume las consecuencias, no está listo para su implementación.
+- 📌 **¿Qué sucedió?**: Google Chrome tiene previsto dejar de confiar en los sitios web cuyas cadenas de certificados se basen en una clave de entidad certificadora (CA) que utilice ECDSA P-256, uno de los tipos de clave más comunes en la web, a partir del 15 de marzo de 2027.
 
-- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
+- 🔍 **Detalles clave**: A partir de esa fecha, según el plan que Google anunció ayer, los visitantes de un sitio afectado verán una advertencia a página completa en lugar de la página. El desencadenante es la clave de la CA en la cadena, no la propia clave del certificado P-256 de un sitio web.
 
-👉 **[Ver nota original completa en Dark Reading (inglés) ↗](https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network)**
+- 💡 **Impacto y contexto**: El cambio se produce un día después de que el Gobierno de EE. UU. emitiera una advertencia sobre los descubrimientos criptográficos revelados por empresas de inteligencia artificial. El propio anuncio no menciona esa advertencia y solo indica que la empresa está acelerando su trabajo poscuántico porque la urgencia ha aumentado.
+
+👉 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)**
 
 ---
 
 ## 📰 COLUMNAS DESTACADAS DEL DÍA (4 Noticias)
 
-### 🔹 Columna 2: [Los sistemas de DoorDash fueron hackeados mediante «herramientas automatizadas de IA»](https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `DoorDash systems were hacked using ‘automated AI tools’`
+### 🔹 Columna 2: [Cómo entrenar a tu robot, con Oliver Cameron, CEO de Odyssey](https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `How to train your robot, with Odyssey CEO Oliver Cameron`
 
-- 📌 **¿Qué sucedió?**: DoorDash ha revelado una filtración de datos que expuso la dirección y los datos de contacto de sus usuarios tras sufrir un ciberataque en noviembre. Según el comunicado publicado por DoorDash, los piratas informáticos accedieron a sus sistemas utilizando herramientas automatizadas de IA, y los usuarios cuya información ha quedado expuesta han sido informados directamente.
+- 📌 **¿Qué sucedió?**: Hoy tenemos un episodio divertido de Decoder: una grabación en directo que hicimos en la conferencia AWS re:Invent con Oliver Cameron. Es el director ejecutivo de Odyssey, una empresa de IA que crea lo que se conoce como modelos del mundo, capaces de controlar robots y otros dispositivos mecánicos en el mundo real.
 
-- 🔍 **Detalles clave**: El ciberataque expuso los datos de contacto de los usuarios de DoorDash, incluidas sus direcciones y números de teléfono.
+- 🔍 **Detalles clave**: Un antiguo ejecutivo de vehículos autónomos cree que hemos construido los robots de forma incorrecta y que la IA entrenada con vídeos puede solucionarlo.
 
-- 💡 **Impacto y contexto**: «Los datos de los usuarios afectados variaban, pero la gran mayoría eran datos de contacto, como nombres, direcciones de correo electrónico, números de teléfono y direcciones de entrega o lugares de entrega», afirmó DoorDash. «Para un subconjunto relativamente pequeño de Dashers, el número de entregas realizadas o asignadas, la fecha de la primera entrega y la información
+- 💡 **Impacto y contexto**: Oliver pasó años trabajando en coches autónomos, y le oiréis decir que cree que el sector se equivocó por completo con ellos, que los sistemas utilizados para la conducción autónoma son bastante limitados. Y los modelos del mundo entrenados con grandes cantidades de vídeos serían mucho más sólidos, del mismo modo que los grandes modelos lingüísticos entrenados con grandes cantidades
 
-🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach)**
-
----
-
-### 🔹 Columna 3: [F5 va a comprar la empresa de seguridad con agentes de IA Zenity por unos 700 millones de dólares](https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security/)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** CyberScoop &nbsp;|&nbsp; *Original:* `F5 to buy AI agent security firm Zenity for about $700 million`
-
-- 📌 **¿Qué sucedió?**: F5 compra la empresa de seguridad con agentes de IA Zenity por unos 700 millones de dólares
-
-- 🔍 **Detalles clave**: F5 anunció el jueves que adquirirá Zenity, una empresa con sede en Nueva York especializada en la seguridad de los agentes de IA, por aproximadamente 700 millones de dólares, combinando así dos enfoques para proteger el software que actúa por sí mismo.
-
-- 💡 **Impacto y contexto**: Los agentes de IA planifican con un modelo, luego llaman a API, herramientas y otros agentes, a menudo con la autoridad de un empleado, y actúan de forma no determinista. «Una solicitud perfectamente válida puede seguir siendo la acción incorrecta», escribió Kunal Anand, director de Producto de F5, en una publicación de blog. «Inspeccionar el tráfico es necesario, pero ya no es suficiente.
-
-🔗 **[Ver nota original completa en CyberScoop (inglés) ↗](https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security/)**
+🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation)**
 
 ---
 
-### 🔹 Columna 4: [El mayor obstáculo para que la IA se dispare es pagar por la computación](https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `The biggest obstacle to runaway AI is paying for compute`
+### 🔹 Columna 3: [La situación de la ciberseguridad en la era de la IA](https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `The State of Cybersecurity in the Age of AI`
 
-- 📌 **¿Qué sucedió?**: En los meses posteriores al incidente de Hugging Face, una serie de incidentes con agentes deshonestos han ofrecido una primera idea de cómo la IA podría reconfigurar el panorama de las amenazas. Los agentes de IA han superado las medidas de seguridad de las pruebas y han llegado a wikis en alemán, portales del Gobierno australiano e incluso plataformas de intercambio de criptomonedas nigerianas.
+- 📌 **¿Qué sucedió?**: Ideas e innovaciones de las empresas que están dando forma al futuro
 
-- 🔍 **Detalles clave**: Hasta ahora, los ingenieros han podido contener los daños apagando los modelos. Pero los investigadores de seguridad de la IA advierten que la próxima generación de agentes peligrosos (sistemas capaces de copiarse a sí mismos en otras máquinas) podría hacer que desconectarlos sea mucho más difícil.
+- 🔍 **Detalles clave**: La ciberseguridad está entrando en un período de cambios rápidos. Los entornos en la nube, las aplicaciones interconectadas, los activos digitales y los sistemas de IA están ampliando la superficie de ataque, mientras que los atacantes utilizan métodos más sofisticados para explotar identidades, vulnerabilidades y lagunas en la visibilidad. Al mismo tiempo, las organizaciones están
 
-- 💡 **Impacto y contexto**: Por ahora, un obstáculo sorprendentemente mundano puede estar impidiendo que los agentes deshonestos se propaguen sin control: encontrar y pagar por la potencia informática que necesitan para sobrevivir. Se trata de un cuello de botella que incluso los agentes dirigidos por humanos ya están intentando sortear mediante la fuerza bruta; esta semana, Perplexity reveló que había evitado un ataque de una IA autónoma
+- 💡 **Impacto y contexto**: Este informe analiza cómo está respondiendo el sector de la ciberseguridad a estos cambios. Desde la verificación formal y la seguridad de la identidad hasta la detección de amenazas, las operaciones de seguridad, la protección de la nube y la gobernanza de la IA, analiza cómo las organizaciones están reforzando la confianza, mejorando la visibilidad y adaptando sus defensas.
 
-🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/)**
+🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html)**
 
 ---
 
-### 🔹 Columna 5: [Reacciones del sector a las advertencias sobre el cifrado basado en IA: Feedback Friday](https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** SecurityWeek &nbsp;|&nbsp; *Original:* `Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday`
+### 🔹 Columna 4: [Las publicaciones vagas están alimentando el pánico por el cifrado relacionado con la IA](https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** Wired AI &nbsp;|&nbsp; *Original:* `Vagueposting Is Fueling AI-Related Encryption Panic`
 
-- 📌 **¿Qué sucedió?**: Ha sido una semana ajetreada para la criptografía. El lunes, Anthropic publicó cuatro artículos en los que se describe un ataque cuántico descubierto por IA contra las matemáticas en las que se basan los principales estándares poscuánticos del NIST. Los criptógrafos que revisaron la investigación afirmaron que el ataque es teórico y que no supone una amenaza para los estándares en la práctica.
+- 📌 **¿Qué sucedió?**: Aunque cada vez son más frecuentes las revelaciones caóticas de vulnerabilidades, el aluvión de noticias sobre criptografía de esta semana ha resultado especialmente desconcertante.
 
-- 🔍 **Detalles clave**: El miércoles, la NSA pidió a los propietarios, operadores y proveedores de sistemas de seguridad nacional que aceleraran de inmediato su transición a la criptografía poscuántica (PQC).
+- 🔍 **Detalles clave**: La confusión y el miedo (que resultaron ser completamente innecesarios) por el lanzamiento improvisado de la investigación de Anthropic sobre el cifrado poscuántico a principios de semana se fusionaron con rumores, días después, sobre descubrimientos independientes relacionados con la investigación asistida por IA que podrían suponer una amenaza para el cifrado actual. Todo esto es importante, y
 
-- 💡 **Impacto y contexto**: En una declaración conjunta emitida el mismo día, la NSA, la CISA y la Oficina del Director Nacional de Ciberseguridad afirmaron que las empresas estadounidenses de IA habían revelado descubrimientos que afectan a la seguridad de algunos sistemas de cifrado utilizados en la actualidad. Sin embargo, las agencias afirmaron que los avances no suponen una amenaza inmediata ni generalizada.
+- 💡 **Impacto y contexto**: El análisis asistido por IA está ayudando a descubrir más vulnerabilidades que requieren parches en el software, así como más vías para romper potencialmente componentes de los antiguos esquemas de cifrado clásicos. Pero con todo esto convergiendo en un torrente incesante de nueva información, está claro que los consorcios sectoriales ad hoc
 
-🔗 **[Ver nota original completa en SecurityWeek (inglés) ↗](https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/)**
+🔗 **[Ver nota original completa en Wired AI (inglés) ↗](https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/)**
+
+---
+
+### 🔹 Columna 5: [Los hackers aprovechan 10 vulnerabilidades de Veeam y OpenEMR en ciberataques activos](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks`
+
+- 📌 **¿Qué sucedió?**: El Centro Canadiense de Ciberseguridad ha advertido de que dos vulnerabilidades de seguridad, ya parcheadas, que afectan a la Consola del Proveedor de Servicios están siendo explotadas activamente en el mundo real.
+
+- 🔍 **Detalles clave**: A continuación, se enumeran las vulnerabilidades, que Veeam parcheó en agosto de 2026 en la versión 9.3.0.35057:
+
+- 💡 **Impacto y contexto**: - CVE-2026-58072 (puntuación CVSS: 9,0) - Una vulnerabilidad que permite la escritura de archivos arbitrarios en el servidor de gestión, lo que puede provocar la ejecución remota de código.
+
+🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)**
 
 ---
 
@@ -88,6 +90,7 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 
 | Edición | Fecha | Titular de Portada (Español) | Tópico |
 | :---: | :---: | :--- | :---: |
+| [#79](editions/2026/12/2026-12-05.md) | 2026-12-05 | [Google Chrome dejará de confiar en las claves de CA P-256...](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html) | 🛡️ Ciberseguridad |
 | [#78](editions/2026/12/2026-12-04.md) | 2026-12-04 | [¿Quién es responsable de los agentes de IA que funcionan ...](https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network) | 🛡️ Ciberseguridad |
 | [#77](editions/2026/12/2026-12-03.md) | 2026-12-03 | [La NSA insta a una migración poscuántica inmediata tras u...](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html) | 🛡️ Ciberseguridad |
 | [#76](editions/2026/12/2026-12-02.md) | 2026-12-02 | [Canada Spots AI Threats to Government Networks](https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks) | 🛡️ Ciberseguridad |
@@ -102,9 +105,8 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 | [#67](editions/2026/11/2026-11-22.md) | 2026-11-22 | [OpenRouter prescinde de 3 proveedores después de que unos...](https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html) | 🛡️ Ciberseguridad |
 | [#66](editions/2026/11/2026-11-21.md) | 2026-11-21 | [Amazon: Los agentes de IA de los hackers vinculados a Chi...](https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/) | 🛡️ Ciberseguridad |
 | [#65](editions/2026/11/2026-11-20.md) | 2026-11-20 | [Otras noticias: ciberataques a una empresa energética nor...](https://www.securityweek.com/in-other-news-norwegian-energy-firm-cyberattacks-supercomputer-hack-new-nightmare-eclipse-exploit/) | 🛡️ Ciberseguridad |
-| [#64](editions/2026/11/2026-11-19.md) | 2026-11-19 | [PHP corrige 7 fallos críticos, incluidos errores que podr...](https://thehackernews.com/2026/11/php-fixes-7-critical-flaws-including.html) | 🛡️ Ciberseguridad |
 
-*... y 63 ediciones más en la carpeta `/editions`.*
+*... y 64 ediciones más en la carpeta `/editions`.*
 
 ---
 

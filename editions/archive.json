@@ -1296,5 +1296,22 @@
       "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
       "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/"
     ]
+  },
+  {
+    "edition": 79,
+    "date": "2026-12-05",
+    "rel_path": "editions/2026/12/2026-12-05.md",
+    "title_en": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+    "title_es": "Google Chrome dejará de confiar en las claves de CA P-256 en marzo de 2027 debido a la creciente preocupación por la criptografía",
+    "category": "cyber",
+    "source": "The Hacker News",
+    "lead_link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+    "story_links": [
+      "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+    ]
   }
 ]
