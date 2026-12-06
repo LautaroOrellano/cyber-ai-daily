@@ -1313,5 +1313,22 @@
       "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
       "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
     ]
+  },
+  {
+    "edition": 80,
+    "date": "2026-12-06",
+    "rel_path": "editions/2026/12/2026-12-06.md",
+    "title_en": "OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’",
+    "title_es": "OpenAI y Anthropic afirman que su investigación sobre criptografía no pública no supone ninguna «amenaza inmediata para el público»",
+    "category": "cyber",
+    "source": "CyberScoop",
+    "lead_link": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/",
+    "story_links": [
+      "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/",
+      "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    ]
   }
 ]

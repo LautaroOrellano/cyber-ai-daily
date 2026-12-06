@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Crónicas Diarias de Inteligencia Artificial, Hackeos y Ciberseguridad*
 
-> **📅 Edición de Hoy: N° 79** — *Sábado, 5 de Diciembre de 2026*
+> **📅 Edición de Hoy: N° 80** — *Domingo, 6 de Diciembre de 2026*
 >
 > 🌐 **Idioma:** **Español** &nbsp;|&nbsp; [🇺🇸 Read in English (README.md)](README.md)
 
-![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_79-black?style=for-the-badge)
+![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_80-black?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/Idioma-Espa%C3%B1ol-yellow?style=for-the-badge)
 ![Noticias](https://img.shields.io/badge/Noticias-5_Diarias-blue?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,70 +17,70 @@ Bienvenido a **The CyberAI Gazette**, tu periódico digital automatizado. Cada d
 
 ## 📢 TITULAR PRINCIPAL (LEAD STORY)
 
-### 📌 [Google Chrome dejará de confiar en las claves de CA P-256 en marzo de 2027 debido a la creciente preocupación por la criptografía](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns`
+### 📌 [OpenAI y Anthropic afirman que su investigación sobre criptografía no pública no supone ninguna «amenaza inmediata para el público»](https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** CyberScoop &nbsp;|&nbsp; *Original:* `OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’`
 
-- 📌 **¿Qué sucedió?**: Google Chrome tiene previsto dejar de confiar en los sitios web cuyas cadenas de certificados se basen en una clave de entidad certificadora (CA) que utilice ECDSA P-256, uno de los tipos de clave más comunes en la web, a partir del 15 de marzo de 2027.
+- 📌 **¿Qué sucedió?**: OpenAI y Anthropic afirman que su investigación sobre criptografía no pública no supone ninguna «amenaza inmediata para el público»
 
-- 🔍 **Detalles clave**: A partir de esa fecha, según el plan que Google anunció ayer, los visitantes de un sitio afectado verán una advertencia a página completa en lugar de la página. El desencadenante es la clave de la CA en la cadena, no la propia clave del certificado P-256 de un sitio web.
+- 🔍 **Detalles clave**: Tras una semana de intensas especulaciones y rumores en Internet, OpenAI y Anthropic se unieron para ofrecer más detalles sobre su investigación en materia de criptografía, subrayando que los hallazgos no suponen «una amenaza inmediata» para el cifrado ni para el público en general.
 
-- 💡 **Impacto y contexto**: El cambio se produce un día después de que el Gobierno de EE. UU. emitiera una advertencia sobre los descubrimientos criptográficos revelados por empresas de inteligencia artificial. El propio anuncio no menciona esa advertencia y solo indica que la empresa está acelerando su trabajo poscuántico porque la urgencia ha aumentado.
+- 💡 **Impacto y contexto**: En un comunicado conjunto publicado el sábado, las empresas afirmaron que ambas descubrieron de forma independiente las vulnerabilidades y las comunicaron al Gobierno federal, añadiendo que los hallazgos no están a punto de romper los estándares de cifrado actuales y que no afectarán a los estándares criptográficos poscuánticos.
 
-👉 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)**
+👉 **[Ver nota original completa en CyberScoop (inglés) ↗](https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/)**
 
 ---
 
 ## 📰 COLUMNAS DESTACADAS DEL DÍA (4 Noticias)
 
-### 🔹 Columna 2: [Cómo entrenar a tu robot, con Oliver Cameron, CEO de Odyssey](https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `How to train your robot, with Odyssey CEO Oliver Cameron`
+### 🔹 Columna 2: [Tidal está creando un refugio seguro frente a la música mediocre generada por IA](https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** Wired AI &nbsp;|&nbsp; *Original:* `Tidal Is Building a Safe Haven From AI Music Slop`
 
-- 📌 **¿Qué sucedió?**: Hoy tenemos un episodio divertido de Decoder: una grabación en directo que hicimos en la conferencia AWS re:Invent con Oliver Cameron. Es el director ejecutivo de Odyssey, una empresa de IA que crea lo que se conoce como modelos del mundo, capaces de controlar robots y otros dispositivos mecánicos en el mundo real.
+- 📌 **¿Qué sucedió?**: Me pasó a mí: accidentalmente escuché música generada por IA. En una carrera reciente, dejé que el algoritmo de YouTube Music eligiera las canciones hasta que un tema bailable llegó a mis oídos con una repetición extraña; sonaba un poco raro. Cuando vi la portada al estilo de ChatGPT, se confirmaron mis sospechas: sin darme cuenta, estaba disfrutando de una bazofia generada por IA.
 
-- 🔍 **Detalles clave**: Un antiguo ejecutivo de vehículos autónomos cree que hemos construido los robots de forma incorrecta y que la IA entrenada con vídeos puede solucionarlo.
+- 🔍 **Detalles clave**: No soy el único que ha vivido esta experiencia, ya que la música generada por IA se ha ido infiltrando cada vez más en todos los servicios de «streaming». Ya sea un ritmo dancehall sintético o una sátira exagerada, como «Make Love to My Shitter» de BannedVinylCollection, puedes encontrarte con música generada por IA a través de aplicaciones de «streaming» sin tener que buscarla.
 
-- 💡 **Impacto y contexto**: Oliver pasó años trabajando en coches autónomos, y le oiréis decir que cree que el sector se equivocó por completo con ellos, que los sistemas utilizados para la conducción autónoma son bastante limitados. Y los modelos del mundo entrenados con grandes cantidades de vídeos serían mucho más sólidos, del mismo modo que los grandes modelos lingüísticos entrenados con grandes cantidades
+- 💡 **Impacto y contexto**: Tidal ya está harta. A partir del 9 de diciembre, Tidal eliminará todas las canciones que la plataforma considere que probablemente estén generadas al 100 % por IA. Se estima que se eliminarán 29 millones de canciones del servicio de «streaming». El proceso es técnicamente complejo y tardará un par de semanas en completarse. Tidal espera que eliminarlas pueda
 
-🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation)**
-
----
-
-### 🔹 Columna 3: [La situación de la ciberseguridad en la era de la IA](https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `The State of Cybersecurity in the Age of AI`
-
-- 📌 **¿Qué sucedió?**: Ideas e innovaciones de las empresas que están dando forma al futuro
-
-- 🔍 **Detalles clave**: La ciberseguridad está entrando en un período de cambios rápidos. Los entornos en la nube, las aplicaciones interconectadas, los activos digitales y los sistemas de IA están ampliando la superficie de ataque, mientras que los atacantes utilizan métodos más sofisticados para explotar identidades, vulnerabilidades y lagunas en la visibilidad. Al mismo tiempo, las organizaciones están
-
-- 💡 **Impacto y contexto**: Este informe analiza cómo está respondiendo el sector de la ciberseguridad a estos cambios. Desde la verificación formal y la seguridad de la identidad hasta la detección de amenazas, las operaciones de seguridad, la protección de la nube y la gobernanza de la IA, analiza cómo las organizaciones están reforzando la confianza, mejorando la visibilidad y adaptando sus defensas.
-
-🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html)**
+🔗 **[Ver nota original completa en Wired AI (inglés) ↗](https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/)**
 
 ---
 
-### 🔹 Columna 4: [Las publicaciones vagas están alimentando el pánico por el cifrado relacionado con la IA](https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** Wired AI &nbsp;|&nbsp; *Original:* `Vagueposting Is Fueling AI-Related Encryption Panic`
+### 🔹 Columna 3: [OpenAI y Anthropic confirman las vulnerabilidades de la criptografía de Internet detectadas durante las pruebas de los modelos de IA](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing`
 
-- 📌 **¿Qué sucedió?**: Aunque cada vez son más frecuentes las revelaciones caóticas de vulnerabilidades, el aluvión de noticias sobre criptografía de esta semana ha resultado especialmente desconcertante.
+- 📌 **¿Qué sucedió?**: Investigadores de OpenAI y Anthropic descubrieron por separado las vulnerabilidades criptográficas que subyacen a la advertencia emitida esta semana por el Gobierno de EE. UU., según han comunicado hoy ambas empresas. Las vulnerabilidades, descubiertas en los últimos meses durante las pruebas de modelos de IA aún no lanzados, se encuentran en parte de la criptografía en la que se basa Internet.
 
-- 🔍 **Detalles clave**: La confusión y el miedo (que resultaron ser completamente innecesarios) por el lanzamiento improvisado de la investigación de Anthropic sobre el cifrado poscuántico a principios de semana se fusionaron con rumores, días después, sobre descubrimientos independientes relacionados con la investigación asistida por IA que podrían suponer una amenaza para el cifrado actual. Todo esto es importante, y
+- 🔍 **Detalles clave**: «Las vulnerabilidades radican en las matemáticas subyacentes y siempre han existido», afirmaron las empresas. Según el comunicado, los hallazgos no afectan a los estándares poscuánticos del NIST y no suponen ninguna amenaza inmediata para la población. Esos estándares son los sustitutos resistentes a la computación cuántica que el Gobierno de EE. UU. está instando a adoptar.
 
-- 💡 **Impacto y contexto**: El análisis asistido por IA está ayudando a descubrir más vulnerabilidades que requieren parches en el software, así como más vías para romper potencialmente componentes de los antiguos esquemas de cifrado clásicos. Pero con todo esto convergiendo en un torrente incesante de nueva información, está claro que los consorcios sectoriales ad hoc
+- 💡 **Impacto y contexto**: Ambas empresas van a migrar sus sistemas a la criptografía poscuántica en el primer semestre de 2027, años antes de lo previsto, y los sistemas críticos completarán la transición en primer lugar.
 
-🔗 **[Ver nota original completa en Wired AI (inglés) ↗](https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/)**
+🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html)**
 
 ---
 
-### 🔹 Columna 5: [Los hackers aprovechan 10 vulnerabilidades de Veeam y OpenEMR en ciberataques activos](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks`
+### 🔹 Columna 4: [Un espacio artístico de Brooklyn se enfrenta a críticas tras celebrar la fiesta navideña de Palantir](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `Brooklyn art space faces backlash after hosting Palantir holiday party`
 
-- 📌 **¿Qué sucedió?**: El Centro Canadiense de Ciberseguridad ha advertido de que dos vulnerabilidades de seguridad, ya parcheadas, que afectan a la Consola del Proveedor de Servicios están siendo explotadas activamente en el mundo real.
+- 📌 **¿Qué sucedió?**: Pioneer Works, un centro artístico sin ánimo de lucro situado en Red Hook, Brooklyn, se enfrenta a una fuerte reacción adversa y se ha visto obligado a disculparse tras haber organizado la fiesta navideña de Palantir. Decenas de artistas, incluidos residentes como DJ Haram, se han manifestado en contra de Pioneer Works. Y se vio obligado a cancelar su festival de artes literarias Press Play.
 
-- 🔍 **Detalles clave**: A continuación, se enumeran las vulnerabilidades, que Veeam parcheó en agosto de 2026 en la versión 9.3.0.35057:
+- 🔍 **Detalles clave**: Un espacio artístico de Brooklyn se enfrenta a críticas tras celebrar la fiesta navideña de Palantir
 
-- 💡 **Impacto y contexto**: - CVE-2026-58072 (puntuación CVSS: 9,0) - Una vulnerabilidad que permite la escritura de archivos arbitrarios en el servidor de gestión, lo que puede provocar la ejecución remota de código.
+- 💡 **Impacto y contexto**: Pioneer Works se disculpó por haber acogido a Palantir, «cuya misión no está en consonancia con la nuestra».
 
-🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)**
+🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party)**
+
+---
+
+### 🔹 Columna 5: [OpenAI y Anthropic afirman que las nuevas vulnerabilidades criptográficas «no suponen una amenaza inmediata»](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’`
+
+- 📌 **¿Qué sucedió?**: OpenAI y Anthropic acaban de publicar un comunicado conjunto en el que hablan de una investigación reciente sobre criptografía que, al parecer, ha hecho saltar las alarmas en los organismos federales de seguridad.
+
+- 🔍 **Detalles clave**: A principios de esta semana, la Agencia de Seguridad Nacional publicó un comunicado junto con otras agencias de seguridad en el que se hacía referencia a los «recientes avances en la superinteligencia» (el término preferido de la administración Trump para referirse a la inteligencia artificial), que «no suponen una amenaza inmediata y generalizada» para la criptografía existente.
+
+- 💡 **Impacto y contexto**: Pero, a pesar de la ausencia de una amenaza inmediata, parecía que existían ciertas inquietudes sobre la eficacia del cifrado a largo plazo, ya que las agencias afirmaron que «corresponde al sector y al Gobierno trabajar conjuntamente para modernizar con rapidez nuestra infraestructura digital y nuestras capacidades de ciberseguridad».
+
+🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)**
 
 ---
 
@@ -90,6 +90,7 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 
 | Edición | Fecha | Titular de Portada (Español) | Tópico |
 | :---: | :---: | :--- | :---: |
+| [#80](editions/2026/12/2026-12-06.md) | 2026-12-06 | [OpenAI y Anthropic afirman que su investigación sobre cri...](https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/) | 🛡️ Ciberseguridad |
 | [#79](editions/2026/12/2026-12-05.md) | 2026-12-05 | [Google Chrome dejará de confiar en las claves de CA P-256...](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html) | 🛡️ Ciberseguridad |
 | [#78](editions/2026/12/2026-12-04.md) | 2026-12-04 | [¿Quién es responsable de los agentes de IA que funcionan ...](https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network) | 🛡️ Ciberseguridad |
 | [#77](editions/2026/12/2026-12-03.md) | 2026-12-03 | [La NSA insta a una migración poscuántica inmediata tras u...](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html) | 🛡️ Ciberseguridad |
@@ -104,9 +105,8 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 | [#68](editions/2026/11/2026-11-23.md) | 2026-11-23 | [Tras el alias: cómo un investigador desenmascaró a los au...](https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors) | 🛡️ Ciberseguridad |
 | [#67](editions/2026/11/2026-11-22.md) | 2026-11-22 | [OpenRouter prescinde de 3 proveedores después de que unos...](https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html) | 🛡️ Ciberseguridad |
 | [#66](editions/2026/11/2026-11-21.md) | 2026-11-21 | [Amazon: Los agentes de IA de los hackers vinculados a Chi...](https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/) | 🛡️ Ciberseguridad |
-| [#65](editions/2026/11/2026-11-20.md) | 2026-11-20 | [Otras noticias: ciberataques a una empresa energética nor...](https://www.securityweek.com/in-other-news-norwegian-energy-firm-cyberattacks-supercomputer-hack-new-nightmare-eclipse-exploit/) | 🛡️ Ciberseguridad |
 
-*... y 64 ediciones más en la carpeta `/editions`.*
+*... y 65 ediciones más en la carpeta `/editions`.*
 
 ---
 
