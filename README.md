@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Daily Chronicles of Artificial Intelligence, Hacks & Cybersecurity*
 
-> **📅 Today's Edition: Issue #80** — *Sunday, December 6, 2026*
+> **📅 Today's Edition: Issue #81** — *Monday, December 7, 2026*
 >
 > 🌐 **Language:** **English (Default)** &nbsp;|&nbsp; [🇪🇸 Leer en Español (README.es.md)](README.es.md)
 
-![Edition](https://img.shields.io/badge/Edition-Issue_%2380-black?style=for-the-badge)
+![Edition](https://img.shields.io/badge/Edition-Issue_%2381-black?style=for-the-badge)
 ![Language](https://img.shields.io/badge/Language-EN_%7C_ES-blue?style=for-the-badge)
 ![Stories](https://img.shields.io/badge/Stories-5_Daily-2088FF?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,135 +17,127 @@ Welcome to **The CyberAI Gazette**, an automated daily newspaper. Every day, a *
 
 ## 📢 LEAD STORY OF THE DAY
 
-### 📌 [OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’](https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/)
-> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** CyberScoop
+### 📌 [Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk](https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk)
+> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** Dark Reading
 
-- 📌 **What happened?**: OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’
+- 📌 **What happened?**: Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.
 
-- 🔍 **Key details**: Following a week of intense speculation and online rumors, OpenAI and Anthropic joined together to provide further details about their cryptography research, stressing that the findings don’t present “an immediate threat” to encryption or the broader public.
-
-- 💡 **Context & Impact**: In a joint statement released Saturday, the companies said they both independently discovered the flaws and reported them to the federal government, adding that the findings do not aren’t on the cusp of breaking encryption standards today and will not affect post-quantum cryptographic standards.
+- 🔍 **Key details**: Read the full original coverage in the link below.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *OpenAI y Anthropic afirman que su investigación sobre criptografía no pública no supone ninguna «amenaza inmediata para el público»*
+> **Título en español:** *Las revisiones de accesos son una farsa de cumplimiento normativo; esto es lo que realmente reduce el riesgo*
 
-- 📌 **¿Qué sucedió?**: OpenAI y Anthropic afirman que su investigación sobre criptografía no pública no supone ninguna «amenaza inmediata para el público»
+- 📌 **¿Qué sucedió?**: La mayoría de las revisiones de accesos actuales se centran en el cumplimiento normativo en lugar de en la eficacia. Esto es lo que debería hacer en su lugar.
 
-- 🔍 **Detalles clave**: Tras una semana de intensas especulaciones y rumores en Internet, OpenAI y Anthropic se unieron para ofrecer más detalles sobre su investigación en materia de criptografía, subrayando que los hallazgos no suponen «una amenaza inmediata» para el cifrado ni para el público en general.
-
-- 💡 **Impacto y contexto**: En un comunicado conjunto publicado el sábado, las empresas afirmaron que ambas descubrieron de forma independiente las vulnerabilidades y las comunicaron al Gobierno federal, añadiendo que los hallazgos no están a punto de romper los estándares de cifrado actuales y que no afectarán a los estándares criptográficos poscuánticos.
+- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
 
 </details>
 
-👉 **[Read full article on CyberScoop ↗](https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/)**
+👉 **[Read full article on Dark Reading ↗](https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk)**
 
 ---
 
 ## 📰 TOP HIGHLIGHTS (4 Stories)
 
-### 🔹 Column 2: [Tidal Is Building a Safe Haven From AI Music Slop](https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/)
-> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** Wired AI
+### 🔹 Column 2: [AI’s cryptography scare exposed a communication problem that isn’t going away](https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/)
+> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** MIT Technology Review
 
-- 📌 **What happened?**: It happened to me—I accidentally listened to AI music. On a recent run, I let the YouTube Music algorithm pick songs until a dance track hit my ears with uncanny repetition; it sounded just a bit off. When I looked at the ChatGPT-style cover art, it confirmed my suspicions: I was unwittingly jamming out to AI slop.
+- 📌 **What happened?**: This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely...
 
-- 🔍 **Key details**: I’m not alone in this experience, as AI music has increasingly infiltrated every streaming service. Whether it’s a synthetic dancehall beat or an over-the-top satire, like BannedVinylCollection’s “Make Love to My Shitter,” you can encounter AI music through streaming apps without ever seeking it out.
-
-- 💡 **Context & Impact**: Tidal is over it. Starting December 9, Tidal will remove every song the platform deems likely 100-percent AI-generated. An estimated 29 million tracks will be scrubbed from the streaming service. The process is technically challenging and will take a couple of weeks to complete. Tidal hopes banishing them might...
+- 🔍 **Key details**: Read the full original coverage in the link below.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Tidal está creando un refugio seguro frente a la música mediocre generada por IA*
+> **Título en español:** *El susto de la criptografía de la IA puso de manifiesto un problema de comunicación que no va a desaparecer*
 
-- 📌 **¿Qué sucedió?**: Me pasó a mí: accidentalmente escuché música generada por IA. En una carrera reciente, dejé que el algoritmo de YouTube Music eligiera las canciones hasta que un tema bailable llegó a mis oídos con una repetición extraña; sonaba un poco raro. Cuando vi la portada al estilo de ChatGPT, se confirmaron mis sospechas: sin darme cuenta, estaba disfrutando de una bazofia generada por IA.
+- 📌 **¿Qué sucedió?**: Este artículo se publicó originalmente en The Algorithm, nuestro boletín semanal sobre IA. Para ser el primero en recibir artículos como este en tu bandeja de entrada, regístrate aquí. La criptografía, que oculta datos confidenciales como información bancaria y secretos de Estado mediante cálculos matemáticos extremadamente complejos, es algo que rara vez...
 
-- 🔍 **Detalles clave**: No soy el único que ha vivido esta experiencia, ya que la música generada por IA se ha ido infiltrando cada vez más en todos los servicios de «streaming». Ya sea un ritmo dancehall sintético o una sátira exagerada, como «Make Love to My Shitter» de BannedVinylCollection, puedes encontrarte con música generada por IA a través de aplicaciones de «streaming» sin tener que buscarla.
-
-- 💡 **Impacto y contexto**: Tidal ya está harta. A partir del 9 de diciembre, Tidal eliminará todas las canciones que la plataforma considere que probablemente estén generadas al 100 % por IA. Se estima que se eliminarán 29 millones de canciones del servicio de «streaming». El proceso es técnicamente complejo y tardará un par de semanas en completarse. Tidal espera que eliminarlas pueda
+- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
 
 </details>
 
-🔗 **[Read full article on Wired AI ↗](https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/)**
+🔗 **[Read full article on MIT Technology Review ↗](https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/)**
 
 ---
 
-### 🔹 Column 3: [OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html)
+### 🔹 Column 3: [AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets](https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html)
 > **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** The Hacker News
 
-- 📌 **What happened?**: Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on.
+- 📌 **What happened?**: An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack "faster and more technically complex than the last."
 
-- 🔍 **Key details**: "The weaknesses are in the underlying mathematics and have always existed," the companies said. According to the statement, the findings leave NIST's post-quantum standards untouched and pose no immediate threat to the public. Those standards are the quantum-resistant replacements the U.S. government is urging...
+- 🔍 **Key details**: According to CrowdStrike Counter Adversary Operations (CAO), the "human guided agentic attack" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution widely used in enterprise environments.
 
-- 💡 **Context & Impact**: Both companies are moving their systems to post-quantum cryptography in the first half of 2027, years earlier than planned, with critical systems completing the transition first.
+- 💡 **Context & Impact**: "The threat actor adapted to each environment in real time and executed at machine speed," the cybersecurity company said in a technical report published today.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *OpenAI y Anthropic confirman las vulnerabilidades de la criptografía de Internet detectadas durante las pruebas de los modelos de IA*
+> **Título en español:** *Un hacker asistido por IA vulnera los servidores CAS de Apereo y roba unos 9000 secretos de MFA*
 
-- 📌 **¿Qué sucedió?**: Investigadores de OpenAI y Anthropic descubrieron por separado las vulnerabilidades criptográficas que subyacen a la advertencia emitida esta semana por el Gobierno de EE. UU., según han comunicado hoy ambas empresas. Las vulnerabilidades, descubiertas en los últimos meses durante las pruebas de modelos de IA aún no lanzados, se encuentran en parte de la criptografía en la que se basa Internet.
+- 📌 **¿Qué sucedió?**: Se ha observado que un actor de amenazas desconocido está aprovechando un flujo de trabajo asistido por un modelo de lenguaje grande (LLM) para atacar a tres entidades diferentes, y cada ataque es «más rápido y técnicamente más complejo que el anterior».
 
-- 🔍 **Detalles clave**: «Las vulnerabilidades radican en las matemáticas subyacentes y siempre han existido», afirmaron las empresas. Según el comunicado, los hallazgos no afectan a los estándares poscuánticos del NIST y no suponen ninguna amenaza inmediata para la población. Esos estándares son los sustitutos resistentes a la computación cuántica que el Gobierno de EE. UU. está instando a adoptar.
+- 🔍 **Detalles clave**: Según CrowdStrike Counter Adversary Operations (CAO), el «ataque agente guiado por humanos» tuvo lugar entre el 4 y el 9 de octubre de 2026 e implicó que el atacante comprometiera el Servicio de Autenticación Central (CAS) de Apereo, una solución de inicio de sesión único (SSO) de código abierto ampliamente utilizada en entornos empresariales.
 
-- 💡 **Impacto y contexto**: Ambas empresas van a migrar sus sistemas a la criptografía poscuántica en el primer semestre de 2027, años antes de lo previsto, y los sistemas críticos completarán la transición en primer lugar.
+- 💡 **Impacto y contexto**: «El actor de la amenaza se adaptó a cada entorno en tiempo real y actuó a la velocidad de una máquina», afirmó la empresa de ciberseguridad en un informe técnico publicado hoy.
 
 </details>
 
-🔗 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html)**
+🔗 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html)**
 
 ---
 
-### 🔹 Column 4: [Brooklyn art space faces backlash after hosting Palantir holiday party](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party)
+### 🔹 Column 4: [Nvidia, Microsoft, and OpenAI team up to connect AI agents](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect)
 > **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** The Verge AI
 
-- 📌 **What happened?**: Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir’s holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts...
+- 📌 **What happened?**: OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing “Interoperable Context” standards that will allow them to share skills, plugins, and...
 
-- 🔍 **Key details**: Brooklyn art space faces backlash after hosting Palantir holiday party
+- 🔍 **Key details**: Their ‘Interoperable Context’ plan includes adopting existing AI interoperability standards and developing new ones if necessary.
 
-- 💡 **Context & Impact**: Pioneer Works apologized for hosting Palantir ‘whose mission is misaligned with ours.’
+- 💡 **Context & Impact**: Moving forward, we, the companies building agents and context systems, commit to expanding support for standards that enable interoperable context. Where standards already exist, we will adopt and extend them. Where they don’t, we will develop them together as AI evolves.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Un espacio artístico de Brooklyn se enfrenta a críticas tras celebrar la fiesta navideña de Palantir*
+> **Título en español:** *Nvidia, Microsoft y OpenAI se unen para conectar agentes de IA*
 
-- 📌 **¿Qué sucedió?**: Pioneer Works, un centro artístico sin ánimo de lucro situado en Red Hook, Brooklyn, se enfrenta a una fuerte reacción adversa y se ha visto obligado a disculparse tras haber organizado la fiesta navideña de Palantir. Decenas de artistas, incluidos residentes como DJ Haram, se han manifestado en contra de Pioneer Works. Y se vio obligado a cancelar su festival de artes literarias Press Play.
+- 📌 **¿Qué sucedió?**: OpenAI, Nvidia, Microsoft y Notion están respaldando una nueva iniciativa cuyo objetivo es conectar agentes de IA en todas las plataformas, tal y como informó anteriormente Bloomberg. En un comunicado emitido el lunes, las empresas se comprometen a adoptar estándares de «contexto interoperable», tanto nuevos como ya existentes, que les permitirán compartir competencias, complementos y
 
-- 🔍 **Detalles clave**: Un espacio artístico de Brooklyn se enfrenta a críticas tras celebrar la fiesta navideña de Palantir
+- 🔍 **Detalles clave**: Su plan de «Contexto interoperable» incluye la adopción de las normas de interoperabilidad de la IA existentes y el desarrollo de otras nuevas si es necesario.
 
-- 💡 **Impacto y contexto**: Pioneer Works se disculpó por haber acogido a Palantir, «cuya misión no está en consonancia con la nuestra».
+- 💡 **Impacto y contexto**: De cara al futuro, nosotros, las empresas que creamos agentes y sistemas de contexto, nos comprometemos a ampliar el apoyo a los estándares que permiten un contexto interoperable. Cuando ya existan normas, las adoptaremos y las ampliaremos. Cuando no existan, los desarrollaremos juntos a medida que evolucione la IA.
 
 </details>
 
-🔗 **[Read full article on The Verge AI ↗](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party)**
+🔗 **[Read full article on The Verge AI ↗](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect)**
 
 ---
 
-### 🔹 Column 5: [OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
-> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** TechCrunch AI
+### 🔹 Column 5: [⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More](https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html)
+> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** The Hacker News
 
-- 📌 **What happened?**: OpenAI and Anthropic just released a joint statement discussing recent cryptography research that apparently set off alarms at federal security agencies.
+- 📌 **What happened?**: How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news.
 
-- 🔍 **Key details**: Earlier this week, the National Security Agency released a statement with other security agencies referencing “recent advancements in Super Intelligence” (the Trump administration’s preferred term for artificial intelligence) that “do not present an immediate and widespread threat” to existing cryptography.
+- 🔍 **Key details**: What's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get work done can turn against us through an automatic update. And while attackers are getting better at putting AI to work, researchers are using it to find weaknesses in the very things we've spent...
 
-- 💡 **Context & Impact**: But despite the lack of immediate threat, it seemed that there were concerns about the long-term effectiveness of encryption, with the agencies saying it’s become “incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities.”
+- 💡 **Context & Impact**: Some of the problems below are already being exploited. Others are still being understood. A few might change what we consider safe in the first place. Here's what happened.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *OpenAI y Anthropic afirman que las nuevas vulnerabilidades criptográficas «no suponen una amenaza inmediata»*
+> **Título en español:** *⚡ Resumen: vulnerabilidad de día cero en Exchange, kits de «exploits» para iPhone, ataques impulsados por IA, servidores MCP falsos y mucho más*
 
-- 📌 **¿Qué sucedió?**: OpenAI y Anthropic acaban de publicar un comunicado conjunto en el que hablan de una investigación reciente sobre criptografía que, al parecer, ha hecho saltar las alarmas en los organismos federales de seguridad.
+- 📌 **¿Qué sucedió?**: ¿Cuántas cosas pueden salir mal cuando estás haciendo todo lo que debes? Leer el correo electrónico del trabajo, instalar una herramienta con buenas reseñas, visitar un sitio web conocido o pagar una suscripción a un periódico. Todas ellas son actividades bastante aburridas. Todas ellas aparecen en las noticias de seguridad de esta semana.
 
-- 🔍 **Detalles clave**: A principios de esta semana, la Agencia de Seguridad Nacional publicó un comunicado junto con otras agencias de seguridad en el que se hacía referencia a los «recientes avances en la superinteligencia» (el término preferido de la administración Trump para referirse a la inteligencia artificial), que «no suponen una amenaza inmediata y generalizada» para la criptografía existente.
+- 🔍 **Detalles clave**: Vale la pena prestar atención a lo poco que necesitan algunos de estos ataques de la víctima. Incluso el software que utilizamos para trabajar puede volverse en nuestra contra mediante una actualización automática. Y, aunque los atacantes están mejorando a la hora de poner la IA en funcionamiento, los investigadores la están utilizando para encontrar puntos débiles en aquello en lo que hemos invertido
 
-- 💡 **Impacto y contexto**: Pero, a pesar de la ausencia de una amenaza inmediata, parecía que existían ciertas inquietudes sobre la eficacia del cifrado a largo plazo, ya que las agencias afirmaron que «corresponde al sector y al Gobierno trabajar conjuntamente para modernizar con rapidez nuestra infraestructura digital y nuestras capacidades de ciberseguridad».
+- 💡 **Impacto y contexto**: Algunos de los problemas que se indican a continuación ya se están explotando. Otros aún se están analizando. Algunos podrían cambiar lo que consideramos seguro en primer lugar. Esto es lo que sucedió.
 
 </details>
 
-🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)**
+🔗 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html)**
 
 ---
 
@@ -155,6 +147,7 @@ All previous editions are permanently preserved. Browse them here:
 
 | Issue | Date | Lead Headline | Topic |
 | :---: | :---: | :--- | :---: |
+| [#81](editions/2026/12/2026-12-07.md) | 2026-12-07 | [Access Reviews Are Compliance Theater; Here's What Actually Re...](https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk) | 🛡️ Cybersecurity |
 | [#80](editions/2026/12/2026-12-06.md) | 2026-12-06 | [OpenAI, Anthropic say their nonpublic cryptography research pr...](https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/) | 🛡️ Cybersecurity |
 | [#79](editions/2026/12/2026-12-05.md) | 2026-12-05 | [Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Gro...](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html) | 🛡️ Cybersecurity |
 | [#78](editions/2026/12/2026-12-04.md) | 2026-12-04 | [Who's Responsible for the AI Agents Running in Your Network?](https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network) | 🛡️ Cybersecurity |
@@ -169,9 +162,8 @@ All previous editions are permanently preserved. Browse them here:
 | [#69](editions/2026/11/2026-11-24.md) | 2026-11-24 | [Patel mum on FBI crime info database hack, citing ongoing inve...](https://cyberscoop.com/kash-patel-fbi-ncic-database-hack/) | 🛡️ Cybersecurity |
 | [#68](editions/2026/11/2026-11-23.md) | 2026-11-23 | [Behind the Alias: How One Researcher Unmasked a Decade of Rans...](https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors) | 🛡️ Cybersecurity |
 | [#67](editions/2026/11/2026-11-22.md) | 2026-11-22 | [OpenRouter Drops 3 Providers After Researchers Catch Months of...](https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html) | 🛡️ Cybersecurity |
-| [#66](editions/2026/11/2026-11-21.md) | 2026-11-21 | [Amazon: China-Linked Hackers’ AI Agents Exploited Medical Soft...](https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/) | 🛡️ Cybersecurity |
 
-*... and 65 more archived editions in `/editions` directory.*
+*... and 66 more archived editions in `/editions` directory.*
 
 ---
 

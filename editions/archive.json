@@ -1330,5 +1330,22 @@
       "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
       "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
     ]
+  },
+  {
+    "edition": 81,
+    "date": "2026-12-07",
+    "rel_path": "editions/2026/12/2026-12-07.md",
+    "title_en": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
+    "title_es": "Las revisiones de accesos son una farsa de cumplimiento normativo; esto es lo que realmente reduce el riesgo",
+    "category": "cyber",
+    "source": "Dark Reading",
+    "lead_link": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
+    "story_links": [
+      "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
+      "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
+    ]
   }
 ]
