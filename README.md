@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Daily Chronicles of Artificial Intelligence, Hacks & Cybersecurity*
 
-> **📅 Today's Edition: Issue #81** — *Monday, December 7, 2026*
+> **📅 Today's Edition: Issue #82** — *Tuesday, December 8, 2026*
 >
 > 🌐 **Language:** **English (Default)** &nbsp;|&nbsp; [🇪🇸 Leer en Español (README.es.md)](README.es.md)
 
-![Edition](https://img.shields.io/badge/Edition-Issue_%2381-black?style=for-the-badge)
+![Edition](https://img.shields.io/badge/Edition-Issue_%2382-black?style=for-the-badge)
 ![Language](https://img.shields.io/badge/Language-EN_%7C_ES-blue?style=for-the-badge)
 ![Stories](https://img.shields.io/badge/Stories-5_Daily-2088FF?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,127 +17,131 @@ Welcome to **The CyberAI Gazette**, an automated daily newspaper. Every day, a *
 
 ## 📢 LEAD STORY OF THE DAY
 
-### 📌 [Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk](https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk)
+### 📌 [Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond](https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast)
 > **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** Dark Reading
 
-- 📌 **What happened?**: Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.
+- 📌 **What happened?**: Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.
 
 - 🔍 **Key details**: Read the full original coverage in the link below.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Las revisiones de accesos son una farsa de cumplimiento normativo; esto es lo que realmente reduce el riesgo*
+> **Título en español:** *Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond*
 
-- 📌 **¿Qué sucedió?**: La mayoría de las revisiones de accesos actuales se centran en el cumplimiento normativo en lugar de en la eficacia. Esto es lo que debería hacer en su lugar.
+- 📌 **¿Qué sucedió?**: Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.
 
 - 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
 
 </details>
 
-👉 **[Read full article on Dark Reading ↗](https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk)**
+👉 **[Read full article on Dark Reading ↗](https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast)**
 
 ---
 
 ## 📰 TOP HIGHLIGHTS (4 Stories)
 
-### 🔹 Column 2: [AI’s cryptography scare exposed a communication problem that isn’t going away](https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/)
-> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** MIT Technology Review
-
-- 📌 **What happened?**: This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely...
-
-- 🔍 **Key details**: Read the full original coverage in the link below.
-
-<details>
-<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
-<br>
-> **Título en español:** *El susto de la criptografía de la IA puso de manifiesto un problema de comunicación que no va a desaparecer*
-
-- 📌 **¿Qué sucedió?**: Este artículo se publicó originalmente en The Algorithm, nuestro boletín semanal sobre IA. Para ser el primero en recibir artículos como este en tu bandeja de entrada, regístrate aquí. La criptografía, que oculta datos confidenciales como información bancaria y secretos de Estado mediante cálculos matemáticos extremadamente complejos, es algo que rara vez...
-
-- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
-
-</details>
-
-🔗 **[Read full article on MIT Technology Review ↗](https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/)**
-
----
-
-### 🔹 Column 3: [AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets](https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html)
-> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** The Hacker News
-
-- 📌 **What happened?**: An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack "faster and more technically complex than the last."
-
-- 🔍 **Key details**: According to CrowdStrike Counter Adversary Operations (CAO), the "human guided agentic attack" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution widely used in enterprise environments.
-
-- 💡 **Context & Impact**: "The threat actor adapted to each environment in real time and executed at machine speed," the cybersecurity company said in a technical report published today.
-
-<details>
-<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
-<br>
-> **Título en español:** *Un hacker asistido por IA vulnera los servidores CAS de Apereo y roba unos 9000 secretos de MFA*
-
-- 📌 **¿Qué sucedió?**: Se ha observado que un actor de amenazas desconocido está aprovechando un flujo de trabajo asistido por un modelo de lenguaje grande (LLM) para atacar a tres entidades diferentes, y cada ataque es «más rápido y técnicamente más complejo que el anterior».
-
-- 🔍 **Detalles clave**: Según CrowdStrike Counter Adversary Operations (CAO), el «ataque agente guiado por humanos» tuvo lugar entre el 4 y el 9 de octubre de 2026 e implicó que el atacante comprometiera el Servicio de Autenticación Central (CAS) de Apereo, una solución de inicio de sesión único (SSO) de código abierto ampliamente utilizada en entornos empresariales.
-
-- 💡 **Impacto y contexto**: «El actor de la amenaza se adaptó a cada entorno en tiempo real y actuó a la velocidad de una máquina», afirmó la empresa de ciberseguridad en un informe técnico publicado hoy.
-
-</details>
-
-🔗 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html)**
-
----
-
-### 🔹 Column 4: [Nvidia, Microsoft, and OpenAI team up to connect AI agents](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect)
+### 🔹 Column 2: [Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it](https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety)
 > **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** The Verge AI
 
-- 📌 **What happened?**: OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing “Interoperable Context” standards that will allow them to share skills, plugins, and...
+- 📌 **What happened?**: Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: “Humanity has lost control, collectively, over the AI we have created.” The response, he said, should be swift legislative action as Congress’ balance of power shifts.
 
-- 🔍 **Key details**: Their ‘Interoperable Context’ plan includes adopting existing AI interoperability standards and developing new ones if necessary.
+- 🔍 **Key details**: Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it
 
-- 💡 **Context & Impact**: Moving forward, we, the companies building agents and context systems, commit to expanding support for standards that enable interoperable context. Where standards already exist, we will adopt and extend them. Where they don’t, we will develop them together as AI evolves.
+- 💡 **Context & Impact**: The company’s president is hopeful the new Congress will act.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Nvidia, Microsoft y OpenAI se unen para conectar agentes de IA*
+> **Título en español:** *Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it*
 
-- 📌 **¿Qué sucedió?**: OpenAI, Nvidia, Microsoft y Notion están respaldando una nueva iniciativa cuyo objetivo es conectar agentes de IA en todas las plataformas, tal y como informó anteriormente Bloomberg. En un comunicado emitido el lunes, las empresas se comprometen a adoptar estándares de «contexto interoperable», tanto nuevos como ya existentes, que les permitirán compartir competencias, complementos y
+- 📌 **¿Qué sucedió?**: Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: “Humanity has lost control, collectively, over the AI we have created.” The response, he said, should be swift legislative action as Congress’ balance of power shifts.
 
-- 🔍 **Detalles clave**: Su plan de «Contexto interoperable» incluye la adopción de las normas de interoperabilidad de la IA existentes y el desarrollo de otras nuevas si es necesario.
+- 🔍 **Detalles clave**: Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it
 
-- 💡 **Impacto y contexto**: De cara al futuro, nosotros, las empresas que creamos agentes y sistemas de contexto, nos comprometemos a ampliar el apoyo a los estándares que permiten un contexto interoperable. Cuando ya existan normas, las adoptaremos y las ampliaremos. Cuando no existan, los desarrollaremos juntos a medida que evolucione la IA.
+- 💡 **Impacto y contexto**: The company’s president is hopeful the new Congress will act.
 
 </details>
 
-🔗 **[Read full article on The Verge AI ↗](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect)**
+🔗 **[Read full article on The Verge AI ↗](https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety)**
 
 ---
 
-### 🔹 Column 5: [⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More](https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html)
-> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** The Hacker News
+### 🔹 Column 3: [Former cyber chiefs and CISOs rally behind Kirsten Davies ahead of confirmation vote](https://cyberscoop.com/kirsten-davies-national-cyber-director-nomination-endorsement/)
+> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** CyberScoop
 
-- 📌 **What happened?**: How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news.
+- 📌 **What happened?**: Former cyber chiefs and CISOs rally behind Kirsten Davies ahead of confirmation vote
 
-- 🔍 **Key details**: What's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get work done can turn against us through an automatic update. And while attackers are getting better at putting AI to work, researchers are using it to find weaknesses in the very things we've spent...
+- 🔍 **Key details**: Former national cyber director Chris Inglis, current and former industry chief information security officers, and other cybersecurity industry officials wrote to the leaders of the Senate Homeland Security and Governmental Affairs Committee Tuesday in support of Kirsten Davies to become the new national cyber director.
 
-- 💡 **Context & Impact**: Some of the problems below are already being exploited. Others are still being understood. A few might change what we consider safe in the first place. Here's what happened.
+- 💡 **Context & Impact**: A nomination hearing before the panel for Davies, the current chief information officer at the Defense Department, is set for Thursday, with a vote scheduled the following day.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *⚡ Resumen: vulnerabilidad de día cero en Exchange, kits de «exploits» para iPhone, ataques impulsados por IA, servidores MCP falsos y mucho más*
+> **Título en español:** *Former cyber chiefs and CISOs rally behind Kirsten Davies ahead of confirmation vote*
 
-- 📌 **¿Qué sucedió?**: ¿Cuántas cosas pueden salir mal cuando estás haciendo todo lo que debes? Leer el correo electrónico del trabajo, instalar una herramienta con buenas reseñas, visitar un sitio web conocido o pagar una suscripción a un periódico. Todas ellas son actividades bastante aburridas. Todas ellas aparecen en las noticias de seguridad de esta semana.
+- 📌 **¿Qué sucedió?**: Former cyber chiefs and CISOs rally behind Kirsten Davies ahead of confirmation vote
 
-- 🔍 **Detalles clave**: Vale la pena prestar atención a lo poco que necesitan algunos de estos ataques de la víctima. Incluso el software que utilizamos para trabajar puede volverse en nuestra contra mediante una actualización automática. Y, aunque los atacantes están mejorando a la hora de poner la IA en funcionamiento, los investigadores la están utilizando para encontrar puntos débiles en aquello en lo que hemos invertido
+- 🔍 **Detalles clave**: Former national cyber director Chris Inglis, current and former industry chief information security officers, and other cybersecurity industry officials wrote to the leaders of the Senate Homeland Security and Governmental Affairs Committee Tuesday in support of Kirsten Davies to become the new national cyber director.
 
-- 💡 **Impacto y contexto**: Algunos de los problemas que se indican a continuación ya se están explotando. Otros aún se están analizando. Algunos podrían cambiar lo que consideramos seguro en primer lugar. Esto es lo que sucedió.
+- 💡 **Impacto y contexto**: A nomination hearing before the panel for Davies, the current chief information officer at the Defense Department, is set for Thursday, with a vote scheduled the following day.
 
 </details>
 
-🔗 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html)**
+🔗 **[Read full article on CyberScoop ↗](https://cyberscoop.com/kirsten-davies-national-cyber-director-nomination-endorsement/)**
+
+---
+
+### 🔹 Column 4: [Quiver debuts a newsreader that uses AI to organize articles by topic](https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/)
+> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** TechCrunch AI
+
+- 📌 **What happened?**: There are a number of ways to keep up with news, blogs, podcasts, and more, but dedicated news junkies still often turn to RSS readers to build their own information universe around the sites, writers, and creators that matter most to them. A new app called Quiver aims to modernize that experience by bringing...
+
+- 🔍 **Key details**: Like other newsreaders, Quiver is designed to let you track any content online that offers an RSS feed, which many news publications and blogs still do. RSS is also used to distribute podcasts on the open web, which makes them accessible through RSS apps as well.
+
+- 💡 **Context & Impact**: In addition, the new tool lets you follow content from other sources where you may keep up with topics of interest, including YouTube or Vimeo videos and posts on social networks like Mastodon or Bluesky.
+
+<details>
+<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
+<br>
+> **Título en español:** *Quiver debuts a newsreader that uses AI to organize articles by topic*
+
+- 📌 **¿Qué sucedió?**: There are a number of ways to keep up with news, blogs, podcasts, and more, but dedicated news junkies still often turn to RSS readers to build their own information universe around the sites, writers, and creators that matter most to them. A new app called Quiver aims to modernize that experience by bringing
+
+- 🔍 **Detalles clave**: Like other newsreaders, Quiver is designed to let you track any content online that offers an RSS feed, which many news publications and blogs still do. RSS is also used to distribute podcasts on the open web, which makes them accessible through RSS apps as well.
+
+- 💡 **Impacto y contexto**: In addition, the new tool lets you follow content from other sources where you may keep up with topics of interest, including YouTube or Vimeo videos and posts on social networks like Mastodon or Bluesky.
+
+</details>
+
+🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/)**
+
+---
+
+### 🔹 Column 5: [Canva launches Cora, a new AI assistant, after layoffs and slowing growth](https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/)
+> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** TechCrunch AI
+
+- 📌 **What happened?**: Canva today released a new AI assistant, called Cora, that works across the platform’s features to create designs, which Canva says will sharply reduce its AI costs. The launch comes after the design software company laid off 22% of its staff and cut its growth projection for the year as AI upends the software...
+
+- 🔍 **Key details**: Cora can build posters, websites, spreadsheets, presentations, and charts. That may sound familiar. An April revamp of Canva’s AI assistant let it use various tools to complete tasks and pull in information from connected apps like Slack, Gmail, Google Calendar, and Drive. The company said that release drove up AI...
+
+- 💡 **Context & Impact**: In recent months, the company has released its own image generation and design editing models. Cora runs on those, along with a model Canva introduced last year to understand and create editable designs. Canva said this approach will reduce costs by 90% and make design generations generating designs cheaper than with...
+
+<details>
+<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
+<br>
+> **Título en español:** *Canva launches Cora, a new AI assistant, after layoffs and slowing growth*
+
+- 📌 **¿Qué sucedió?**: Canva today released a new AI assistant, called Cora, that works across the platform’s features to create designs, which Canva says will sharply reduce its AI costs. The launch comes after the design software company laid off 22% of its staff and cut its growth projection for the year as AI upends the software
+
+- 🔍 **Detalles clave**: Cora can build posters, websites, spreadsheets, presentations, and charts. That may sound familiar. An April revamp of Canva’s AI assistant let it use various tools to complete tasks and pull in information from connected apps like Slack, Gmail, Google Calendar, and Drive. The company said that release drove up AI
+
+- 💡 **Impacto y contexto**: In recent months, the company has released its own image generation and design editing models. Cora runs on those, along with a model Canva introduced last year to understand and create editable designs. Canva said this approach will reduce costs by 90% and make design generations generating designs cheaper than with
+
+</details>
+
+🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/)**
 
 ---
 
@@ -147,6 +151,7 @@ All previous editions are permanently preserved. Browse them here:
 
 | Issue | Date | Lead Headline | Topic |
 | :---: | :---: | :--- | :---: |
+| [#82](editions/2026/12/2026-12-08.md) | 2026-12-08 | [Ready, Set, Remediate! Lessons From the Outlook Outage &amp; B...](https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast) | 🛡️ Cybersecurity |
 | [#81](editions/2026/12/2026-12-07.md) | 2026-12-07 | [Access Reviews Are Compliance Theater; Here's What Actually Re...](https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk) | 🛡️ Cybersecurity |
 | [#80](editions/2026/12/2026-12-06.md) | 2026-12-06 | [OpenAI, Anthropic say their nonpublic cryptography research pr...](https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/) | 🛡️ Cybersecurity |
 | [#79](editions/2026/12/2026-12-05.md) | 2026-12-05 | [Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Gro...](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html) | 🛡️ Cybersecurity |
@@ -161,9 +166,8 @@ All previous editions are permanently preserved. Browse them here:
 | [#70](editions/2026/11/2026-11-25.md) | 2026-11-25 | [Attackers Target .NET Developers With Poisoned Job Assessments](https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments) | 🛡️ Cybersecurity |
 | [#69](editions/2026/11/2026-11-24.md) | 2026-11-24 | [Patel mum on FBI crime info database hack, citing ongoing inve...](https://cyberscoop.com/kash-patel-fbi-ncic-database-hack/) | 🛡️ Cybersecurity |
 | [#68](editions/2026/11/2026-11-23.md) | 2026-11-23 | [Behind the Alias: How One Researcher Unmasked a Decade of Rans...](https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors) | 🛡️ Cybersecurity |
-| [#67](editions/2026/11/2026-11-22.md) | 2026-11-22 | [OpenRouter Drops 3 Providers After Researchers Catch Months of...](https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html) | 🛡️ Cybersecurity |
 
-*... and 66 more archived editions in `/editions` directory.*
+*... and 67 more archived editions in `/editions` directory.*
 
 ---
 

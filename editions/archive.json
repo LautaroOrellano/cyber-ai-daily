@@ -1347,5 +1347,22 @@
       "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
       "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
     ]
+  },
+  {
+    "edition": 82,
+    "date": "2026-12-08",
+    "rel_path": "editions/2026/12/2026-12-08.md",
+    "title_en": "Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond",
+    "title_es": "Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond",
+    "category": "cyber",
+    "source": "Dark Reading",
+    "lead_link": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
+    "story_links": [
+      "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
+      "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "https://cyberscoop.com/kirsten-davies-national-cyber-director-nomination-endorsement/",
+      "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+    ]
   }
 ]
