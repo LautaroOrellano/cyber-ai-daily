@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Daily Chronicles of Artificial Intelligence, Hacks & Cybersecurity*
 
-> **📅 Today's Edition: Issue #82** — *Tuesday, December 8, 2026*
+> **📅 Today's Edition: Issue #83** — *Wednesday, December 9, 2026*
 >
 > 🌐 **Language:** **English (Default)** &nbsp;|&nbsp; [🇪🇸 Leer en Español (README.es.md)](README.es.md)
 
-![Edition](https://img.shields.io/badge/Edition-Issue_%2382-black?style=for-the-badge)
+![Edition](https://img.shields.io/badge/Edition-Issue_%2383-black?style=for-the-badge)
 ![Language](https://img.shields.io/badge/Language-EN_%7C_ES-blue?style=for-the-badge)
 ![Stories](https://img.shields.io/badge/Stories-5_Daily-2088FF?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,131 +17,135 @@ Welcome to **The CyberAI Gazette**, an automated daily newspaper. Every day, a *
 
 ## 📢 LEAD STORY OF THE DAY
 
-### 📌 [Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond](https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast)
-> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** Dark Reading
+### 📌 [NemesIIS is living up to its name: Hackers are scanning servers for latest Microsoft vulnerability](https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/)
+> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** CyberScoop
 
-- 📌 **What happened?**: Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.
+- 📌 **What happened?**: NemesIIS is living up to its name: Hackers are scanning servers for latest Microsoft vulnerability
 
-- 🔍 **Key details**: Read the full original coverage in the link below.
+- 🔍 **Key details**: Security researchers said Wednesday that attackers began exploiting a critical, newly patched vulnerability in Microsoft’s ASP.NET software within hours of its disclosure, reaching hundreds of servers before many administrators had a chance to install the patch.
+
+- 💡 **Context & Impact**: The flaw, tracked as CVE-2026-142748 and dubbed “NemesIIS,” carries a 9.8 on the CVSS scale. Microsoft and the security firm Searchlight Cyber disclosed it Tuesday as part of the company’s December security updates. It allows an unauthenticated attacker to run code on a server with a single crafted web request, no...
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond*
+> **Título en español:** *NemesIIS hace honor a su nombre: los hackers están escaneando servidores en busca de la última vulnerabilidad de Microsoft*
 
-- 📌 **¿Qué sucedió?**: Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.
+- 📌 **¿Qué sucedió?**: NemesIIS hace honor a su nombre: los hackers están escaneando servidores en busca de la última vulnerabilidad de Microsoft
 
-- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
+- 🔍 **Detalles clave**: Investigadores de seguridad afirmaron el miércoles que los atacantes empezaron a explotar una vulnerabilidad crítica, recientemente parcheada, en el software ASP.NET de Microsoft pocas horas después de su divulgación, llegando a cientos de servidores antes de que muchos administradores tuvieran ocasión de instalar el parche.
+
+- 💡 **Impacto y contexto**: La vulnerabilidad, registrada como CVE-2026-142748 y denominada «NemesIIS», tiene una puntuación de 9,8 en la escala CVSS. Microsoft y la empresa de seguridad Searchlight Cyber la revelaron el martes como parte de las actualizaciones de seguridad de diciembre de la compañía. Permite que un atacante no autenticado ejecute código en un servidor con una sola solicitud web especialmente diseñada, sin
 
 </details>
 
-👉 **[Read full article on Dark Reading ↗](https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast)**
+👉 **[Read full article on CyberScoop ↗](https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/)**
 
 ---
 
 ## 📰 TOP HIGHLIGHTS (4 Stories)
 
-### 🔹 Column 2: [Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it](https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety)
-> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** The Verge AI
+### 🔹 Column 2: [World Mechanics launches with $30 million to peer inside the AI that powers robots](https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/)
+> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** TechCrunch AI
 
-- 📌 **What happened?**: Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: “Humanity has lost control, collectively, over the AI we have created.” The response, he said, should be swift legislative action as Congress’ balance of power shifts.
+- 📌 **What happened?**: Understanding what goes on inside a deep learning model remains a challenge. It gets more interesting when the fundamental building blocks of that model aren’t text.
 
-- 🔍 **Key details**: Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it
+- 🔍 **Key details**: As engineers work to put generative AI models in control of robots, they are finding new challenges in verifying that those machines will behave as intended. As the old world of deterministic algorithms gives way to end-to-end neural networks, it’s difficult to be sure that everything is working properly.
 
-- 💡 **Context & Impact**: The company’s president is hopeful the new Congress will act.
+- 💡 **Context & Impact**: One approach is simulation. The startup Safeworld, drawing on its founders’ experience with autonomous vehicles, is working to build the safety case for gen AI robots by digitally testing as many edge cases as it can. But that still leaves the possibility that people don’t totally understand what a model is reacting...
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it*
+> **Título en español:** *World Mechanics se lanza con 30 millones de dólares para analizar el funcionamiento de la IA que impulsa a los robots*
 
-- 📌 **¿Qué sucedió?**: Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: “Humanity has lost control, collectively, over the AI we have created.” The response, he said, should be swift legislative action as Congress’ balance of power shifts.
+- 📌 **¿Qué sucedió?**: Comprender lo que ocurre dentro de un modelo de aprendizaje profundo sigue siendo un reto. Se vuelve más interesante cuando los elementos básicos de ese modelo no son texto.
 
-- 🔍 **Detalles clave**: Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it
+- 🔍 **Detalles clave**: A medida que los ingenieros trabajan para poner los modelos de IA generativa al mando de los robots, se van encontrando con nuevos desafíos a la hora de verificar que esas máquinas se comportarán como se espera. A medida que el antiguo mundo de los algoritmos deterministas da paso a las redes neuronales de extremo a extremo, es difícil estar seguros de que todo funcione correctamente.
 
-- 💡 **Impacto y contexto**: The company’s president is hopeful the new Congress will act.
+- 💡 **Impacto y contexto**: Un enfoque es la simulación. La startup Safeworld, basándose en la experiencia de sus fundadores con los vehículos autónomos, está trabajando para elaborar el argumento de seguridad de los robots de IA generativa probando digitalmente tantos casos límite como sea posible. Pero eso sigue dejando abierta la posibilidad de que las personas no entiendan del todo cómo está reaccionando un modelo
 
 </details>
 
-🔗 **[Read full article on The Verge AI ↗](https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety)**
+🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/)**
 
 ---
 
-### 🔹 Column 3: [Former cyber chiefs and CISOs rally behind Kirsten Davies ahead of confirmation vote](https://cyberscoop.com/kirsten-davies-national-cyber-director-nomination-endorsement/)
+### 🔹 Column 3: [Congress races to act on CISA 2015 extension, defense cyber provisions, surveillance powers](https://cyberscoop.com/fisa-section-702-reauthorization-congress-jay-clayton-trump/)
 > **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** CyberScoop
 
-- 📌 **What happened?**: Former cyber chiefs and CISOs rally behind Kirsten Davies ahead of confirmation vote
+- 📌 **What happened?**: Congress races to act on CISA 2015 extension, defense cyber provisions, surveillance powers
 
-- 🔍 **Key details**: Former national cyber director Chris Inglis, current and former industry chief information security officers, and other cybersecurity industry officials wrote to the leaders of the Senate Homeland Security and Governmental Affairs Committee Tuesday in support of Kirsten Davies to become the new national cyber director.
+- 🔍 **Key details**: The two chief legislative priorities for Congress during its current lame-duck session address important cyber policy matters: Extension of an expiring cybersecurity threat data sharing law, renewal of expired surveillance authorities and an array of defense-related cyber provisions.
 
-- 💡 **Context & Impact**: A nomination hearing before the panel for Davies, the current chief information officer at the Defense Department, is set for Thursday, with a vote scheduled the following day.
+- 💡 **Context & Impact**: But with the House and Senate taking different tacks to those two priorities — lawmakers late Tuesday unveiled the texts for the House continuing resolution (CR) to keep the government going, and two competing versions of the fiscal 2027 National Defense Authorization Act (NDAA) — the methods by which each chamber is...
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Former cyber chiefs and CISOs rally behind Kirsten Davies ahead of confirmation vote*
+> **Título en español:** *El Congreso se apresura a tomar medidas sobre la prórroga de la CISA 2015, las disposiciones de ciberdefensa y las competencias de vigilancia*
 
-- 📌 **¿Qué sucedió?**: Former cyber chiefs and CISOs rally behind Kirsten Davies ahead of confirmation vote
+- 📌 **¿Qué sucedió?**: El Congreso se apresura a tomar medidas sobre la prórroga de la CISA 2015, las disposiciones de ciberdefensa y las competencias de vigilancia
 
-- 🔍 **Detalles clave**: Former national cyber director Chris Inglis, current and former industry chief information security officers, and other cybersecurity industry officials wrote to the leaders of the Senate Homeland Security and Governmental Affairs Committee Tuesday in support of Kirsten Davies to become the new national cyber director.
+- 🔍 **Detalles clave**: Las dos principales prioridades legislativas del Congreso durante su actual sesión de «pato cojo» abordan importantes cuestiones de política cibernética: la prórroga de una ley sobre el intercambio de datos relativos a las amenazas a la ciberseguridad que está a punto de expirar, la renovación de las competencias de vigilancia expiradas y una serie de disposiciones cibernéticas relacionadas con la defensa.
 
-- 💡 **Impacto y contexto**: A nomination hearing before the panel for Davies, the current chief information officer at the Defense Department, is set for Thursday, with a vote scheduled the following day.
+- 💡 **Impacto y contexto**: Pero con la Cámara de Representantes y el Senado adoptando enfoques diferentes respecto a esas dos prioridades —los legisladores presentaron el martes por la tarde los textos de la resolución de continuación (CR) de la Cámara de Representantes para mantener el funcionamiento del Gobierno, así como dos versiones contrapuestas de la Ley de Autorización de Defensa Nacional (NDAA) para el año fiscal 2027— los métodos mediante los cuales cada cámara está
 
 </details>
 
-🔗 **[Read full article on CyberScoop ↗](https://cyberscoop.com/kirsten-davies-national-cyber-director-nomination-endorsement/)**
+🔗 **[Read full article on CyberScoop ↗](https://cyberscoop.com/fisa-section-702-reauthorization-congress-jay-clayton-trump/)**
 
 ---
 
-### 🔹 Column 4: [Quiver debuts a newsreader that uses AI to organize articles by topic](https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/)
-> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** TechCrunch AI
+### 🔹 Column 4: [OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use](https://www.wired.com/story/openai-power-users-water-and-energy-use/)
+> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** Wired AI
 
-- 📌 **What happened?**: There are a number of ways to keep up with news, blogs, podcasts, and more, but dedicated news junkies still often turn to RSS readers to build their own information universe around the sites, writers, and creators that matter most to them. A new app called Quiver aims to modernize that experience by bringing...
+- 📌 **What happened?**: OpenAI released its most detailed report on its water use to date on Wednesday, publishing water, energy use, and emissions figures for a range of query types.
 
-- 🔍 **Key details**: Like other newsreaders, Quiver is designed to let you track any content online that offers an RSS feed, which many news publications and blogs still do. RSS is also used to distribute podcasts on the open web, which makes them accessible through RSS apps as well.
+- 🔍 **Key details**: If you’re a light AI user, your simple ChatGPT queries use an estimated fraction of a teaspoon of water, the company’s analysis shows, and release a tiny amount of carbon emissions. But a small percentage of power users are running queries that use substantially more resources—so much so that they’re driving up the...
 
-- 💡 **Context & Impact**: In addition, the new tool lets you follow content from other sources where you may keep up with topics of interest, including YouTube or Vimeo videos and posts on social networks like Mastodon or Bluesky.
+- 💡 **Context & Impact**: Fears about AI’s water use have helped fuel the national pushback against data centers, which use water both onsite to cool equipment and offsite to generate power. Public estimates on water use for AI queries have varied, due in part to private companies’ lack of transparency.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Quiver debuts a newsreader that uses AI to organize articles by topic*
+> **Título en español:** *Los usuarios avanzados de OpenAI están provocando un consumo masivo de agua y energía*
 
-- 📌 **¿Qué sucedió?**: There are a number of ways to keep up with news, blogs, podcasts, and more, but dedicated news junkies still often turn to RSS readers to build their own information universe around the sites, writers, and creators that matter most to them. A new app called Quiver aims to modernize that experience by bringing
+- 📌 **¿Qué sucedió?**: El miércoles, OpenAI publicó su informe más detallado hasta la fecha sobre su consumo de agua, en el que se incluyen cifras sobre el consumo de agua y energía y las emisiones para diversos tipos de consultas.
 
-- 🔍 **Detalles clave**: Like other newsreaders, Quiver is designed to let you track any content online that offers an RSS feed, which many news publications and blogs still do. RSS is also used to distribute podcasts on the open web, which makes them accessible through RSS apps as well.
+- 🔍 **Detalles clave**: Si eres un usuario ocasional de la IA, tus sencillas consultas a ChatGPT consumen, según el análisis de la empresa, una cantidad estimada equivalente a una fracción de una cucharadita de agua y generan una cantidad mínima de emisiones de carbono. Pero un pequeño porcentaje de usuarios avanzados están realizando consultas que consumen muchos más recursos, tanto que están provocando un aumento de las
 
-- 💡 **Impacto y contexto**: In addition, the new tool lets you follow content from other sources where you may keep up with topics of interest, including YouTube or Vimeo videos and posts on social networks like Mastodon or Bluesky.
+- 💡 **Impacto y contexto**: Los temores sobre el consumo de agua de la IA han contribuido a alimentar la oposición nacional a los centros de datos, que utilizan agua tanto «in situ» para refrigerar los equipos como fuera de sus instalaciones para generar energía. Las estimaciones públicas sobre el consumo de agua para las consultas de IA han variado, en parte debido a la falta de transparencia de las empresas privadas.
 
 </details>
 
-🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/)**
+🔗 **[Read full article on Wired AI ↗](https://www.wired.com/story/openai-power-users-water-and-energy-use/)**
 
 ---
 
-### 🔹 Column 5: [Canva launches Cora, a new AI assistant, after layoffs and slowing growth](https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/)
+### 🔹 Column 5: [Senator Hawley introduces a data center moratorium bill, the first from a Republican](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/)
 > **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** TechCrunch AI
 
-- 📌 **What happened?**: Canva today released a new AI assistant, called Cora, that works across the platform’s features to create designs, which Canva says will sharply reduce its AI costs. The launch comes after the design software company laid off 22% of its staff and cut its growth projection for the year as AI upends the software...
+- 📌 **What happened?**: Big-tech hawk Senator Josh Hawley (R-MO) has introduced the Moratorium on AI Data Centers Act on Wednesday, taking a stance that diverges from many of his Republican colleagues.
 
-- 🔍 **Key details**: Cora can build posters, websites, spreadsheets, presentations, and charts. That may sound familiar. An April revamp of Canva’s AI assistant let it use various tools to complete tasks and pull in information from connected apps like Slack, Gmail, Google Calendar, and Drive. The company said that release drove up AI...
+- 🔍 **Key details**: “We have seen a massive buildout of AI data centers in communities across the nation. Yet American families bear the burden of high utility bills,” Hawley said in a press release. “We need a federal AI data center moratorium until Congress passes a bill of rights giving taxpayers guarantees of no rate increases.”
 
-- 💡 **Context & Impact**: In recent months, the company has released its own image generation and design editing models. Cora runs on those, along with a model Canva introduced last year to understand and create editable designs. Canva said this approach will reduce costs by 90% and make design generations generating designs cheaper than with...
+- 💡 **Context & Impact**: The bill would impose a one-year moratorium on data center construction, including upgrades to existing data centers, unless the data center can meet five requirements. These requirements include a guarantee that the data center will cover all utility costs, disclose financial incentives, and provide opportunities for...
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Canva launches Cora, a new AI assistant, after layoffs and slowing growth*
+> **Título en español:** *El senador Hawley presenta un proyecto de ley de moratoria para los centros de datos, el primero de un republicano*
 
-- 📌 **¿Qué sucedió?**: Canva today released a new AI assistant, called Cora, that works across the platform’s features to create designs, which Canva says will sharply reduce its AI costs. The launch comes after the design software company laid off 22% of its staff and cut its growth projection for the year as AI upends the software
+- 📌 **¿Qué sucedió?**: El senador Josh Hawley (R-MO), conocido por su postura crítica hacia las grandes tecnológicas, presentó el miércoles la Ley de Moratoria sobre los Centros de Datos de IA, adoptando una postura que difiere de la de muchos de sus colegas republicanos.
 
-- 🔍 **Detalles clave**: Cora can build posters, websites, spreadsheets, presentations, and charts. That may sound familiar. An April revamp of Canva’s AI assistant let it use various tools to complete tasks and pull in information from connected apps like Slack, Gmail, Google Calendar, and Drive. The company said that release drove up AI
+- 🔍 **Detalles clave**: «Hemos asistido a una construcción masiva de centros de datos de IA en comunidades de todo el país. Sin embargo, las familias estadounidenses soportan la carga de unas facturas de suministros muy elevadas», afirmó Hawley en un comunicado de prensa. «Necesitamos una moratoria federal para los centros de datos de IA hasta que el Congreso apruebe una declaración de derechos que garantice a los contribuyentes que no habrá subidas de tarifas».
 
-- 💡 **Impacto y contexto**: In recent months, the company has released its own image generation and design editing models. Cora runs on those, along with a model Canva introduced last year to understand and create editable designs. Canva said this approach will reduce costs by 90% and make design generations generating designs cheaper than with
+- 💡 **Impacto y contexto**: El proyecto de ley impondría una moratoria de un año a la construcción de centros de datos, incluidas las mejoras de los centros de datos existentes, a menos que el centro de datos pueda cumplir cinco requisitos. Estos requisitos incluyen la garantía de que el centro de datos cubrirá todos los costes de los servicios públicos, revelará los incentivos financieros y ofrecerá oportunidades para
 
 </details>
 
-🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/)**
+🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/)**
 
 ---
 
@@ -151,6 +155,7 @@ All previous editions are permanently preserved. Browse them here:
 
 | Issue | Date | Lead Headline | Topic |
 | :---: | :---: | :--- | :---: |
+| [#83](editions/2026/12/2026-12-09.md) | 2026-12-09 | [NemesIIS is living up to its name: Hackers are scanning server...](https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/) | 🛡️ Cybersecurity |
 | [#82](editions/2026/12/2026-12-08.md) | 2026-12-08 | [Ready, Set, Remediate! Lessons From the Outlook Outage &amp; B...](https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast) | 🛡️ Cybersecurity |
 | [#81](editions/2026/12/2026-12-07.md) | 2026-12-07 | [Access Reviews Are Compliance Theater; Here's What Actually Re...](https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk) | 🛡️ Cybersecurity |
 | [#80](editions/2026/12/2026-12-06.md) | 2026-12-06 | [OpenAI, Anthropic say their nonpublic cryptography research pr...](https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/) | 🛡️ Cybersecurity |
@@ -165,9 +170,8 @@ All previous editions are permanently preserved. Browse them here:
 | [#71](editions/2026/11/2026-11-26.md) | 2026-11-26 | [FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Perso...](https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/) | 🛡️ Cybersecurity |
 | [#70](editions/2026/11/2026-11-25.md) | 2026-11-25 | [Attackers Target .NET Developers With Poisoned Job Assessments](https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments) | 🛡️ Cybersecurity |
 | [#69](editions/2026/11/2026-11-24.md) | 2026-11-24 | [Patel mum on FBI crime info database hack, citing ongoing inve...](https://cyberscoop.com/kash-patel-fbi-ncic-database-hack/) | 🛡️ Cybersecurity |
-| [#68](editions/2026/11/2026-11-23.md) | 2026-11-23 | [Behind the Alias: How One Researcher Unmasked a Decade of Rans...](https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors) | 🛡️ Cybersecurity |
 
-*... and 67 more archived editions in `/editions` directory.*
+*... and 68 more archived editions in `/editions` directory.*
 
 ---
 

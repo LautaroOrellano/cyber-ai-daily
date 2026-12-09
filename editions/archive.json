@@ -1364,5 +1364,22 @@
       "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
       "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
     ]
+  },
+  {
+    "edition": 83,
+    "date": "2026-12-09",
+    "rel_path": "editions/2026/12/2026-12-09.md",
+    "title_en": "NemesIIS is living up to its name: Hackers are scanning servers for latest Microsoft vulnerability",
+    "title_es": "NemesIIS hace honor a su nombre: los hackers están escaneando servidores en busca de la última vulnerabilidad de Microsoft",
+    "category": "cyber",
+    "source": "CyberScoop",
+    "lead_link": "https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/",
+    "story_links": [
+      "https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/",
+      "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
+      "https://cyberscoop.com/fisa-section-702-reauthorization-congress-jay-clayton-trump/",
+      "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+      "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+    ]
   }
 ]
