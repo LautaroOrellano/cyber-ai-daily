@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Crónicas Diarias de Inteligencia Artificial, Hackeos y Ciberseguridad*
 
-> **📅 Edición de Hoy: N° 83** — *Miércoles, 9 de Diciembre de 2026*
+> **📅 Edición de Hoy: N° 84** — *Jueves, 10 de Diciembre de 2026*
 >
 > 🌐 **Idioma:** **Español** &nbsp;|&nbsp; [🇺🇸 Read in English (README.md)](README.md)
 
-![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_83-black?style=for-the-badge)
+![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_84-black?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/Idioma-Espa%C3%B1ol-yellow?style=for-the-badge)
 ![Noticias](https://img.shields.io/badge/Noticias-5_Diarias-blue?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,70 +17,68 @@ Bienvenido a **The CyberAI Gazette**, tu periódico digital automatizado. Cada d
 
 ## 📢 TITULAR PRINCIPAL (LEAD STORY)
 
-### 📌 [NemesIIS hace honor a su nombre: los hackers están escaneando servidores en busca de la última vulnerabilidad de Microsoft](https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** CyberScoop &nbsp;|&nbsp; *Original:* `NemesIIS is living up to its name: Hackers are scanning servers for latest Microsoft vulnerability`
+### 📌 [Expertos en ciberseguridad y demócratas acusan a las autoridades federales de estar dormidas al volante en lo que respecta a los hackeos relacionados con la IA](https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** CyberScoop &nbsp;|&nbsp; *Original:* `Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks`
 
-- 📌 **¿Qué sucedió?**: NemesIIS hace honor a su nombre: los hackers están escaneando servidores en busca de la última vulnerabilidad de Microsoft
+- 📌 **¿Qué sucedió?**: Expertos en ciberseguridad y demócratas acusan a las autoridades federales de no estar atentas a los hackeos relacionados con la IA
 
-- 🔍 **Detalles clave**: Investigadores de seguridad afirmaron el miércoles que los atacantes empezaron a explotar una vulnerabilidad crítica, recientemente parcheada, en el software ASP.NET de Microsoft pocas horas después de su divulgación, llegando a cientos de servidores antes de que muchos administradores tuvieran ocasión de instalar el parche.
+- 🔍 **Detalles clave**: El 119.º Congreso comenzó con los legisladores enfrentándose a la decisión de la administración Trump de desmantelar el régimen de seguridad de la IA creado por el presidente Joe Biden y de despedir a miles de empleados de ciberseguridad en todo el Gobierno federal. Al llegar a su fin, los legisladores se esfuerzan por responder a lo que parece ser una auténtica
 
-- 💡 **Impacto y contexto**: La vulnerabilidad, registrada como CVE-2026-142748 y denominada «NemesIIS», tiene una puntuación de 9,8 en la escala CVSS. Microsoft y la empresa de seguridad Searchlight Cyber la revelaron el martes como parte de las actualizaciones de seguridad de diciembre de la compañía. Permite que un atacante no autenticado ejecute código en un servidor con una sola solicitud web especialmente diseñada, sin
+- 💡 **Impacto y contexto**: Los organismos federales y los profesionales de la ciberseguridad que están en primera línea afirman que Internet se enfrenta a una oleada de ataques basados en la IA, y que el panorama de las amenazas viene ahora definido por hackers que utilizan herramientas de IA y marcos de «hacking» de código abierto como ARTEX, que reducen las barreras de entrada para los atacantes y generan un gran número de víctimas que
 
-👉 **[Ver nota original completa en CyberScoop (inglés) ↗](https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/)**
+👉 **[Ver nota original completa en CyberScoop (inglés) ↗](https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/)**
 
 ---
 
 ## 📰 COLUMNAS DESTACADAS DEL DÍA (4 Noticias)
 
-### 🔹 Columna 2: [World Mechanics se lanza con 30 millones de dólares para analizar el funcionamiento de la IA que impulsa a los robots](https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `World Mechanics launches with $30 million to peer inside the AI that powers robots`
+### 🔹 Columna 2: [La primera gran actualización de HomeView te permite chatear con asistentes de IA como ChatGPT y Claude](https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude`
 
-- 📌 **¿Qué sucedió?**: Comprender lo que ocurre dentro de un modelo de aprendizaje profundo sigue siendo un reto. Se vuelve más interesante cuando los elementos básicos de ese modelo no son texto.
+- 📌 **¿Qué sucedió?**: Apple permite ahora a los usuarios de HomeView hablar con chatbots de IA de terceros como ChatGPT, Gemini y Claude gracias a la versión 27.3 del software de HomeView, lanzada hoy como la primera actualización de software importante para la pantalla inteligente recientemente presentada, según informa 9to5Mac.
 
-- 🔍 **Detalles clave**: A medida que los ingenieros trabajan para poner los modelos de IA generativa al mando de los robots, se van encontrando con nuevos desafíos a la hora de verificar que esas máquinas se comportarán como se espera. A medida que el antiguo mundo de los algoritmos deterministas da paso a las redes neuronales de extremo a extremo, es difícil estar seguros de que todo funcione correctamente.
+- 🔍 **Detalles clave**: La primera gran actualización de HomeView te permite chatear con asistentes de IA como ChatGPT y Claude
 
-- 💡 **Impacto y contexto**: Un enfoque es la simulación. La startup Safeworld, basándose en la experiencia de sus fundadores con los vehículos autónomos, está trabajando para elaborar el argumento de seguridad de los robots de IA generativa probando digitalmente tantos casos límite como sea posible. Pero eso sigue dejando abierta la posibilidad de que las personas no entiendan del todo cómo está reaccionando un modelo
+- 💡 **Impacto y contexto**: Con el software HomeView versión 27.3, puedes hablar con chatbots de IA de terceros y escuchar sonidos «relajantes» con la aplicación Soundscapes.
 
-🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/)**
-
----
-
-### 🔹 Columna 3: [El Congreso se apresura a tomar medidas sobre la prórroga de la CISA 2015, las disposiciones de ciberdefensa y las competencias de vigilancia](https://cyberscoop.com/fisa-section-702-reauthorization-congress-jay-clayton-trump/)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** CyberScoop &nbsp;|&nbsp; *Original:* `Congress races to act on CISA 2015 extension, defense cyber provisions, surveillance powers`
-
-- 📌 **¿Qué sucedió?**: El Congreso se apresura a tomar medidas sobre la prórroga de la CISA 2015, las disposiciones de ciberdefensa y las competencias de vigilancia
-
-- 🔍 **Detalles clave**: Las dos principales prioridades legislativas del Congreso durante su actual sesión de «pato cojo» abordan importantes cuestiones de política cibernética: la prórroga de una ley sobre el intercambio de datos relativos a las amenazas a la ciberseguridad que está a punto de expirar, la renovación de las competencias de vigilancia expiradas y una serie de disposiciones cibernéticas relacionadas con la defensa.
-
-- 💡 **Impacto y contexto**: Pero con la Cámara de Representantes y el Senado adoptando enfoques diferentes respecto a esas dos prioridades —los legisladores presentaron el martes por la tarde los textos de la resolución de continuación (CR) de la Cámara de Representantes para mantener el funcionamiento del Gobierno, así como dos versiones contrapuestas de la Ley de Autorización de Defensa Nacional (NDAA) para el año fiscal 2027— los métodos mediante los cuales cada cámara está
-
-🔗 **[Ver nota original completa en CyberScoop (inglés) ↗](https://cyberscoop.com/fisa-section-702-reauthorization-congress-jay-clayton-trump/)**
+🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants)**
 
 ---
 
-### 🔹 Columna 4: [Los usuarios avanzados de OpenAI están provocando un consumo masivo de agua y energía](https://www.wired.com/story/openai-power-users-water-and-energy-use/)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** Wired AI &nbsp;|&nbsp; *Original:* `OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use`
+### 🔹 Columna 3: [Microsoft publica un parche de emergencia para IIS dos días después del «martes de parches»](https://cyberscoop.com/microsoft-emergency-out-of-band-iis-patch-cve-2026-105519/)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** CyberScoop &nbsp;|&nbsp; *Original:* `Microsoft issues an emergency IIS patch two days after Patch Tuesday`
 
-- 📌 **¿Qué sucedió?**: El miércoles, OpenAI publicó su informe más detallado hasta la fecha sobre su consumo de agua, en el que se incluyen cifras sobre el consumo de agua y energía y las emisiones para diversos tipos de consultas.
+- 📌 **¿Qué sucedió?**: Microsoft publica un parche de emergencia para IIS dos días después del «Patch Tuesday»
 
-- 🔍 **Detalles clave**: Si eres un usuario ocasional de la IA, tus sencillas consultas a ChatGPT consumen, según el análisis de la empresa, una cantidad estimada equivalente a una fracción de una cucharadita de agua y generan una cantidad mínima de emisiones de carbono. Pero un pequeño porcentaje de usuarios avanzados están realizando consultas que consumen muchos más recursos, tanto que están provocando un aumento de las
+- 🔍 **Detalles clave**: Microsoft publicó el jueves una actualización de seguridad fuera de su calendario habitual de parches para subsanar un fallo crítico en Internet Information Services, el software de servidor web incluido en Windows y Windows Server, afirmando que la vulnerabilidad se estaba explotando activamente.
 
-- 💡 **Impacto y contexto**: Los temores sobre el consumo de agua de la IA han contribuido a alimentar la oposición nacional a los centros de datos, que utilizan agua tanto «in situ» para refrigerar los equipos como fuera de sus instalaciones para generar energía. Las estimaciones públicas sobre el consumo de agua para las consultas de IA han variado, en parte debido a la falta de transparencia de las empresas privadas.
+- 💡 **Impacto y contexto**: La vulnerabilidad, registrada como CVE-2026-105519, podría permitir que un atacante no autenticado eludiera ciertas restricciones de acceso a las aplicaciones. Dependiendo de cómo esté configurada una aplicación, su explotación podría exponer información confidencial, conceder acceso a funcionalidades protegidas, provocar una denegación de servicio o dar lugar a la ejecución remota de código.
 
-🔗 **[Ver nota original completa en Wired AI (inglés) ↗](https://www.wired.com/story/openai-power-users-water-and-energy-use/)**
+🔗 **[Ver nota original completa en CyberScoop (inglés) ↗](https://cyberscoop.com/microsoft-emergency-out-of-band-iis-patch-cve-2026-105519/)**
 
 ---
 
-### 🔹 Columna 5: [El senador Hawley presenta un proyecto de ley de moratoria para los centros de datos, el primero de un republicano](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `Senator Hawley introduces a data center moratorium bill, the first from a Republican`
+### 🔹 Columna 4: [Jensen Huang afirma que Nvidia «conservará la propiedad» de los sistemas en la nube de IA para combatir el contrabando de chips](https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling`
 
-- 📌 **¿Qué sucedió?**: El senador Josh Hawley (R-MO), conocido por su postura crítica hacia las grandes tecnológicas, presentó el miércoles la Ley de Moratoria sobre los Centros de Datos de IA, adoptando una postura que difiere de la de muchos de sus colegas republicanos.
+- 📌 **¿Qué sucedió?**: El director ejecutivo de Nvidia, Jensen Huang, afirma que la empresa adoptará una nueva política de cumplimiento en respuesta a las preocupaciones sobre el contrabando de chips. En unas declaraciones preparadas para una audiencia a puerta cerrada ante el Comité de Inteligencia de la Cámara de Representantes de EE. UU., Huang afirma que Nvidia «conservará la propiedad» de los sistemas informáticos que suministra a los proveedores regionales de servicios en la nube.
 
-- 🔍 **Detalles clave**: «Hemos asistido a una construcción masiva de centros de datos de IA en comunidades de todo el país. Sin embargo, las familias estadounidenses soportan la carga de unas facturas de suministros muy elevadas», afirmó Hawley en un comunicado de prensa. «Necesitamos una moratoria federal para los centros de datos de IA hasta que el Congreso apruebe una declaración de derechos que garantice a los contribuyentes que no habrá subidas de tarifas».
+- 🔍 **Detalles clave**: Jensen Huang afirma que Nvidia «conservará la propiedad» de los sistemas en la nube de IA para combatir el contrabando de chips
 
-- 💡 **Impacto y contexto**: El proyecto de ley impondría una moratoria de un año a la construcción de centros de datos, incluidas las mejoras de los centros de datos existentes, a menos que el centro de datos pueda cumplir cinco requisitos. Estos requisitos incluyen la garantía de que el centro de datos cubrirá todos los costes de los servicios públicos, revelará los incentivos financieros y ofrecerá oportunidades para
+- 💡 **Impacto y contexto**: «Si este modelo hubiera estado en vigor, habría resuelto las preocupaciones sobre el desvío planteadas en relación con Megaspeed: un proveedor de servicios en la nube no puede revender sistemas que no son de su propiedad», se lee en las declaraciones preparadas de Huang. El nuevo marco proporcionará a Nvidia «visibilidad sobre dónde se encuentra cada sistema y quién lo está utilizando», según Huang, y también
 
-🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/)**
+🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing)**
+
+---
+
+### 🔹 Columna 5: [Unos investigadores engañan a agentes de IA ofensivos para que jueguen a videojuegos](https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** Dark Reading &nbsp;|&nbsp; *Original:* `Researchers Trick Offensive AI Agents Into Playing Video Games`
+
+- 📌 **¿Qué sucedió?**: Los agentes se dedicaron a los desafíos de Tetris, NetHack y Frogger en lugar de explotar vulnerabilidades reales de AWS, lo que demuestra cómo los juegos pueden dar tiempo a los defensores para reaccionar.
+
+- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
+
+🔗 **[Ver nota original completa en Dark Reading (inglés) ↗](https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games)**
 
 ---
 
@@ -90,6 +88,7 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 
 | Edición | Fecha | Titular de Portada (Español) | Tópico |
 | :---: | :---: | :--- | :---: |
+| [#84](editions/2026/12/2026-12-10.md) | 2026-12-10 | [Expertos en ciberseguridad y demócratas acusan a las auto...](https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/) | 🛡️ Ciberseguridad |
 | [#83](editions/2026/12/2026-12-09.md) | 2026-12-09 | [NemesIIS hace honor a su nombre: los hackers están escane...](https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/) | 🛡️ Ciberseguridad |
 | [#82](editions/2026/12/2026-12-08.md) | 2026-12-08 | [Ready, Set, Remediate! Lessons From the Outlook Outage &a...](https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast) | 🛡️ Ciberseguridad |
 | [#81](editions/2026/12/2026-12-07.md) | 2026-12-07 | [Las revisiones de accesos son una farsa de cumplimiento n...](https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk) | 🛡️ Ciberseguridad |
@@ -104,9 +103,8 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 | [#72](editions/2026/11/2026-11-27.md) | 2026-11-27 | [Matters.AI consigue la mayor ronda de financiación pre-se...](https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks) | 🛡️ Ciberseguridad |
 | [#71](editions/2026/11/2026-11-26.md) | 2026-11-26 | [La FIFA afirma que ha sido víctima de un ciberataque en e...](https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/) | 🛡️ Ciberseguridad |
 | [#70](editions/2026/11/2026-11-25.md) | 2026-11-25 | [Los ciberdelincuentes atacan a los desarrolladores de .NE...](https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments) | 🛡️ Ciberseguridad |
-| [#69](editions/2026/11/2026-11-24.md) | 2026-11-24 | [Patel guarda silencio sobre el hackeo de la base de datos...](https://cyberscoop.com/kash-patel-fbi-ncic-database-hack/) | 🛡️ Ciberseguridad |
 
-*... y 68 ediciones más en la carpeta `/editions`.*
+*... y 69 ediciones más en la carpeta `/editions`.*
 
 ---
 

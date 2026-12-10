@@ -1381,5 +1381,22 @@
       "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
       "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
     ]
+  },
+  {
+    "edition": 84,
+    "date": "2026-12-10",
+    "rel_path": "editions/2026/12/2026-12-10.md",
+    "title_en": "Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks",
+    "title_es": "Expertos en ciberseguridad y demócratas acusan a las autoridades federales de estar dormidas al volante en lo que respecta a los hackeos relacionados con la IA",
+    "category": "cyber",
+    "source": "CyberScoop",
+    "lead_link": "https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/",
+    "story_links": [
+      "https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/",
+      "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "https://cyberscoop.com/microsoft-emergency-out-of-band-iis-patch-cve-2026-105519/",
+      "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games"
+    ]
   }
 ]
