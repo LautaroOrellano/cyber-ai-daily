@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Daily Chronicles of Artificial Intelligence, Hacks & Cybersecurity*
 
-> **📅 Today's Edition: Issue #84** — *Thursday, December 10, 2026*
+> **📅 Today's Edition: Issue #85** — *Friday, December 11, 2026*
 >
 > 🌐 **Language:** **English (Default)** &nbsp;|&nbsp; [🇪🇸 Leer en Español (README.es.md)](README.es.md)
 
-![Edition](https://img.shields.io/badge/Edition-Issue_%2384-black?style=for-the-badge)
+![Edition](https://img.shields.io/badge/Edition-Issue_%2385-black?style=for-the-badge)
 ![Language](https://img.shields.io/badge/Language-EN_%7C_ES-blue?style=for-the-badge)
 ![Stories](https://img.shields.io/badge/Stories-5_Daily-2088FF?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,131 +17,131 @@ Welcome to **The CyberAI Gazette**, an automated daily newspaper. Every day, a *
 
 ## 📢 LEAD STORY OF THE DAY
 
-### 📌 [Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks](https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/)
+### 📌 [Trump memo directs agencies to improve security with AI ‘wherever possible’](https://fedscoop.com/trump-memo-agency-ai-security-threats-si/)
 > **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** CyberScoop
 
-- 📌 **What happened?**: Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks
+- 📌 **What happened?**: Trump memo directs agencies to improve security with AI ‘wherever possible’
 
-- 🔍 **Key details**: The 119th Congress began with lawmakers grappling with the Trump administration’s decision to dismantle the AI safety regime created by President Joe Biden and to fire thousands of cybersecurity employees across the federal government. As it ends, lawmakers are scrambling to respond to what appears to be a genuine...
+- 🔍 **Key details**: A new presidential memorandum aims to shore up American cybersecurity amid growing concerns about the ability of artificial intelligence to supercharge threats.
 
-- 💡 **Context & Impact**: Federal agencies and cybersecurity workers on the front lines say the internet is facing an onslaught of AI-enabled attacks, with the threat landscape now defined by hackers using AI tools and open-source hacking frameworks like ARTEX, which lower the barrier for entry for attackers and yields plenty of victims that...
+- 💡 **Context & Impact**: The national security presidential memorandum, which President Donald Trump signed Friday, includes directives to increase federal agencies’ use of AI for cybersecurity, explore possible grant incentives for state governments, launch an effort to improve federal incident reporting, and exercise federal authorities to...
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Expertos en ciberseguridad y demócratas acusan a las autoridades federales de estar dormidas al volante en lo que respecta a los hackeos relacionados con la IA*
+> **Título en español:** *Trump memo directs agencies to improve security with AI ‘wherever possible’*
 
-- 📌 **¿Qué sucedió?**: Expertos en ciberseguridad y demócratas acusan a las autoridades federales de no estar atentas a los hackeos relacionados con la IA
+- 📌 **¿Qué sucedió?**: Trump memo directs agencies to improve security with AI ‘wherever possible’
 
-- 🔍 **Detalles clave**: El 119.º Congreso comenzó con los legisladores enfrentándose a la decisión de la administración Trump de desmantelar el régimen de seguridad de la IA creado por el presidente Joe Biden y de despedir a miles de empleados de ciberseguridad en todo el Gobierno federal. Al llegar a su fin, los legisladores se esfuerzan por responder a lo que parece ser una auténtica
+- 🔍 **Detalles clave**: A new presidential memorandum aims to shore up American cybersecurity amid growing concerns about the ability of artificial intelligence to supercharge threats.
 
-- 💡 **Impacto y contexto**: Los organismos federales y los profesionales de la ciberseguridad que están en primera línea afirman que Internet se enfrenta a una oleada de ataques basados en la IA, y que el panorama de las amenazas viene ahora definido por hackers que utilizan herramientas de IA y marcos de «hacking» de código abierto como ARTEX, que reducen las barreras de entrada para los atacantes y generan un gran número de víctimas que
+- 💡 **Impacto y contexto**: The national security presidential memorandum, which President Donald Trump signed Friday, includes directives to increase federal agencies’ use of AI for cybersecurity, explore possible grant incentives for state governments, launch an effort to improve federal incident reporting, and exercise federal authorities to
 
 </details>
 
-👉 **[Read full article on CyberScoop ↗](https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/)**
+👉 **[Read full article on CyberScoop ↗](https://fedscoop.com/trump-memo-agency-ai-security-threats-si/)**
 
 ---
 
 ## 📰 TOP HIGHLIGHTS (4 Stories)
 
-### 🔹 Column 2: [The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude](https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants)
+### 🔹 Column 2: [Google’s SynthID Detector is checking for C2PA metadata now](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video)
 > **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** The Verge AI
 
-- 📌 **What happened?**: Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac.
+- 📌 **What happened?**: Now Google’s SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.
 
-- 🔍 **Key details**: The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude
+- 🔍 **Key details**: Google’s AI content detector can now show info from C2PA content credentials, like what apps were used and editing history.
 
-- 💡 **Context & Impact**: With HomeView Software Version 27.3, you can talk with third-party AI chatbots and listen to ‘soothing’ sounds with the Soundscapes app.
-
-<details>
-<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
-<br>
-> **Título en español:** *La primera gran actualización de HomeView te permite chatear con asistentes de IA como ChatGPT y Claude*
-
-- 📌 **¿Qué sucedió?**: Apple permite ahora a los usuarios de HomeView hablar con chatbots de IA de terceros como ChatGPT, Gemini y Claude gracias a la versión 27.3 del software de HomeView, lanzada hoy como la primera actualización de software importante para la pantalla inteligente recientemente presentada, según informa 9to5Mac.
-
-- 🔍 **Detalles clave**: La primera gran actualización de HomeView te permite chatear con asistentes de IA como ChatGPT y Claude
-
-- 💡 **Impacto y contexto**: Con el software HomeView versión 27.3, puedes hablar con chatbots de IA de terceros y escuchar sonidos «relajantes» con la aplicación Soundscapes.
-
-</details>
-
-🔗 **[Read full article on The Verge AI ↗](https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants)**
-
----
-
-### 🔹 Column 3: [Microsoft issues an emergency IIS patch two days after Patch Tuesday](https://cyberscoop.com/microsoft-emergency-out-of-band-iis-patch-cve-2026-105519/)
-> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** CyberScoop
-
-- 📌 **What happened?**: Microsoft issues an emergency IIS patch two days after Patch Tuesday
-
-- 🔍 **Key details**: Microsoft released a security update outside its regular patch schedule Thursday for a critical flaw in Internet Information Services, the web server software included with Windows and Windows Server, saying the vulnerability was being actively exploited.
-
-- 💡 **Context & Impact**: Tracked as CVE-2026-105519, the flaw could allow an unauthenticated attacker to bypass certain application access restrictions. Depending on how an application is configured, exploitation could expose sensitive information, grant access to protected functionality, cause a denial of service or lead to remote code...
+- 💡 **Context & Impact**: SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it’s only supported by a few companies currently, including OpenAI, Nvidia, Kakao, and Apple. C2PA content credentials have support from a wider list of tools, including Adobe Photoshop and cameras from...
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Microsoft publica un parche de emergencia para IIS dos días después del «martes de parches»*
+> **Título en español:** *Google’s SynthID Detector is checking for C2PA metadata now*
 
-- 📌 **¿Qué sucedió?**: Microsoft publica un parche de emergencia para IIS dos días después del «Patch Tuesday»
+- 📌 **¿Qué sucedió?**: Now Google’s SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.
 
-- 🔍 **Detalles clave**: Microsoft publicó el jueves una actualización de seguridad fuera de su calendario habitual de parches para subsanar un fallo crítico en Internet Information Services, el software de servidor web incluido en Windows y Windows Server, afirmando que la vulnerabilidad se estaba explotando activamente.
+- 🔍 **Detalles clave**: Google’s AI content detector can now show info from C2PA content credentials, like what apps were used and editing history.
 
-- 💡 **Impacto y contexto**: La vulnerabilidad, registrada como CVE-2026-105519, podría permitir que un atacante no autenticado eludiera ciertas restricciones de acceso a las aplicaciones. Dependiendo de cómo esté configurada una aplicación, su explotación podría exponer información confidencial, conceder acceso a funcionalidades protegidas, provocar una denegación de servicio o dar lugar a la ejecución remota de código.
-
-</details>
-
-🔗 **[Read full article on CyberScoop ↗](https://cyberscoop.com/microsoft-emergency-out-of-band-iis-patch-cve-2026-105519/)**
-
----
-
-### 🔹 Column 4: [Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling](https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing)
-> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** The Verge AI
-
-- 📌 **What happened?**: Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will “retain ownership” of the computer systems it supplies to regional cloud providers,...
-
-- 🔍 **Key details**: Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling
-
-- 💡 **Context & Impact**: “Had this model been in place, it would have addressed the diversion concerns raised about Megaspeed: A cloud provider cannot resell systems it does not own,” Huang’s prepared remarks say. The new framework will give Nvidia “visibility into where every system is and who is using it,” according to Huang, and will also...
-
-<details>
-<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
-<br>
-> **Título en español:** *Jensen Huang afirma que Nvidia «conservará la propiedad» de los sistemas en la nube de IA para combatir el contrabando de chips*
-
-- 📌 **¿Qué sucedió?**: El director ejecutivo de Nvidia, Jensen Huang, afirma que la empresa adoptará una nueva política de cumplimiento en respuesta a las preocupaciones sobre el contrabando de chips. En unas declaraciones preparadas para una audiencia a puerta cerrada ante el Comité de Inteligencia de la Cámara de Representantes de EE. UU., Huang afirma que Nvidia «conservará la propiedad» de los sistemas informáticos que suministra a los proveedores regionales de servicios en la nube.
-
-- 🔍 **Detalles clave**: Jensen Huang afirma que Nvidia «conservará la propiedad» de los sistemas en la nube de IA para combatir el contrabando de chips
-
-- 💡 **Impacto y contexto**: «Si este modelo hubiera estado en vigor, habría resuelto las preocupaciones sobre el desvío planteadas en relación con Megaspeed: un proveedor de servicios en la nube no puede revender sistemas que no son de su propiedad», se lee en las declaraciones preparadas de Huang. El nuevo marco proporcionará a Nvidia «visibilidad sobre dónde se encuentra cada sistema y quién lo está utilizando», según Huang, y también
+- 💡 **Impacto y contexto**: SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it’s only supported by a few companies currently, including OpenAI, Nvidia, Kakao, and Apple. C2PA content credentials have support from a wider list of tools, including Adobe Photoshop and cameras from
 
 </details>
 
-🔗 **[Read full article on The Verge AI ↗](https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing)**
+🔗 **[Read full article on The Verge AI ↗](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video)**
 
 ---
 
-### 🔹 Column 5: [Researchers Trick Offensive AI Agents Into Playing Video Games](https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games)
+### 🔹 Column 3: [International Police Take Down Chaos Ransomware, Arrest 4](https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4)
 > **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** Dark Reading
 
-- 📌 **What happened?**: The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.
+- 📌 **What happened?**: It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.
 
 - 🔍 **Key details**: Read the full original coverage in the link below.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Unos investigadores engañan a agentes de IA ofensivos para que jueguen a videojuegos*
+> **Título en español:** *International Police Take Down Chaos Ransomware, Arrest 4*
 
-- 📌 **¿Qué sucedió?**: Los agentes se dedicaron a los desafíos de Tetris, NetHack y Frogger en lugar de explotar vulnerabilidades reales de AWS, lo que demuestra cómo los juegos pueden dar tiempo a los defensores para reaccionar.
+- 📌 **¿Qué sucedió?**: It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.
 
 - 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
 
 </details>
 
-🔗 **[Read full article on Dark Reading ↗](https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games)**
+🔗 **[Read full article on Dark Reading ↗](https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4)**
+
+---
+
+### 🔹 Column 4: [SpaceX is building a 64-foot wall around its data center. Will it stop complaints?](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)
+> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** TechCrunch AI
+
+- 📌 **What happened?**: Good walls make good neighbors, the saying goes. Does it also hold for data centers?
+
+- 🔍 **Key details**: SpaceX plans to build a six-story wall around the Southaven, Mississippi, power plant that feeds its Colossus data centers. The city’s mayor says the wall is meant to reduce noise, though the company has routinely tried to dismiss neighbors’ complaints about it.
+
+- 💡 **Context & Impact**: Fox13 Memphis reported that the 64-foot wall is expected to be operational by the end of January, according to Southaven mayor Darren Musselwhite.
+
+<details>
+<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
+<br>
+> **Título en español:** *SpaceX is building a 64-foot wall around its data center. Will it stop complaints?*
+
+- 📌 **¿Qué sucedió?**: Good walls make good neighbors, the saying goes. Does it also hold for data centers?
+
+- 🔍 **Detalles clave**: SpaceX plans to build a six-story wall around the Southaven, Mississippi, power plant that feeds its Colossus data centers. The city’s mayor says the wall is meant to reduce noise, though the company has routinely tried to dismiss neighbors’ complaints about it.
+
+- 💡 **Impacto y contexto**: Fox13 Memphis reported that the 64-foot wall is expected to be operational by the end of January, according to Southaven mayor Darren Musselwhite.
+
+</details>
+
+🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)**
+
+---
+
+### 🔹 Column 5: [CISA approved cyber tools for agencies without proper testing, watchdog finds](https://fedscoop.com/cisa-cyber-testing-fail-inspector-general-report/)
+> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** CyberScoop
+
+- 📌 **What happened?**: CISA approved cyber tools for agencies without proper testing, watchdog finds
+
+- 🔍 **Key details**: The Cybersecurity and Infrastructure Security Agency failed to conduct the required testing on tools that it made available to dozens of federal agencies, according to a watchdog report published this week.
+
+- 💡 **Context & Impact**: The Department of Homeland Security unit operates a program, called Continuous Diagnostics and Mitigation, that provides commercial off-the-shelf cybersecurity tools to strengthen the security posture of systems and computer networks across government. The tools range from managing software inventory to governing...
+
+<details>
+<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
+<br>
+> **Título en español:** *CISA approved cyber tools for agencies without proper testing, watchdog finds*
+
+- 📌 **¿Qué sucedió?**: CISA approved cyber tools for agencies without proper testing, watchdog finds
+
+- 🔍 **Detalles clave**: The Cybersecurity and Infrastructure Security Agency failed to conduct the required testing on tools that it made available to dozens of federal agencies, according to a watchdog report published this week.
+
+- 💡 **Impacto y contexto**: The Department of Homeland Security unit operates a program, called Continuous Diagnostics and Mitigation, that provides commercial off-the-shelf cybersecurity tools to strengthen the security posture of systems and computer networks across government. The tools range from managing software inventory to governing
+
+</details>
+
+🔗 **[Read full article on CyberScoop ↗](https://fedscoop.com/cisa-cyber-testing-fail-inspector-general-report/)**
 
 ---
 
@@ -151,6 +151,7 @@ All previous editions are permanently preserved. Browse them here:
 
 | Issue | Date | Lead Headline | Topic |
 | :---: | :---: | :--- | :---: |
+| [#85](editions/2026/12/2026-12-11.md) | 2026-12-11 | [Trump memo directs agencies to improve security with AI ‘where...](https://fedscoop.com/trump-memo-agency-ai-security-threats-si/) | 🛡️ Cybersecurity |
 | [#84](editions/2026/12/2026-12-10.md) | 2026-12-10 | [Cyber experts, Democrats accuse feds of being asleep at the wh...](https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/) | 🛡️ Cybersecurity |
 | [#83](editions/2026/12/2026-12-09.md) | 2026-12-09 | [NemesIIS is living up to its name: Hackers are scanning server...](https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/) | 🛡️ Cybersecurity |
 | [#82](editions/2026/12/2026-12-08.md) | 2026-12-08 | [Ready, Set, Remediate! Lessons From the Outlook Outage &amp; B...](https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast) | 🛡️ Cybersecurity |
@@ -165,9 +166,8 @@ All previous editions are permanently preserved. Browse them here:
 | [#73](editions/2026/11/2026-11-28.md) | 2026-11-28 | [pCloud Password Manager Hit by Cyber Attack Involving Email Ad...](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html) | 🛡️ Cybersecurity |
 | [#72](editions/2026/11/2026-11-27.md) | 2026-11-27 | [Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Ro...](https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks) | 🛡️ Cybersecurity |
 | [#71](editions/2026/11/2026-11-26.md) | 2026-11-26 | [FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Perso...](https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/) | 🛡️ Cybersecurity |
-| [#70](editions/2026/11/2026-11-25.md) | 2026-11-25 | [Attackers Target .NET Developers With Poisoned Job Assessments](https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments) | 🛡️ Cybersecurity |
 
-*... and 69 more archived editions in `/editions` directory.*
+*... and 70 more archived editions in `/editions` directory.*
 
 ---
 

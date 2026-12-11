@@ -1398,5 +1398,22 @@
       "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
       "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games"
     ]
+  },
+  {
+    "edition": 85,
+    "date": "2026-12-11",
+    "rel_path": "editions/2026/12/2026-12-11.md",
+    "title_en": "Trump memo directs agencies to improve security with AI ‘wherever possible’",
+    "title_es": "Trump memo directs agencies to improve security with AI ‘wherever possible’",
+    "category": "cyber",
+    "source": "CyberScoop",
+    "lead_link": "https://fedscoop.com/trump-memo-agency-ai-security-threats-si/",
+    "story_links": [
+      "https://fedscoop.com/trump-memo-agency-ai-security-threats-si/",
+      "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+      "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "https://fedscoop.com/cisa-cyber-testing-fail-inspector-general-report/"
+    ]
   }
 ]
