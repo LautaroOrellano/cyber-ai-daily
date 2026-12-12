@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Crónicas Diarias de Inteligencia Artificial, Hackeos y Ciberseguridad*
 
-> **📅 Edición de Hoy: N° 85** — *Viernes, 11 de Diciembre de 2026*
+> **📅 Edición de Hoy: N° 86** — *Sábado, 12 de Diciembre de 2026*
 >
 > 🌐 **Idioma:** **Español** &nbsp;|&nbsp; [🇺🇸 Read in English (README.md)](README.md)
 
-![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_85-black?style=for-the-badge)
+![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_86-black?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/Idioma-Espa%C3%B1ol-yellow?style=for-the-badge)
 ![Noticias](https://img.shields.io/badge/Noticias-5_Diarias-blue?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,68 +17,70 @@ Bienvenido a **The CyberAI Gazette**, tu periódico digital automatizado. Cada d
 
 ## 📢 TITULAR PRINCIPAL (LEAD STORY)
 
-### 📌 [Trump memo directs agencies to improve security with AI ‘wherever possible’](https://fedscoop.com/trump-memo-agency-ai-security-threats-si/)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** CyberScoop &nbsp;|&nbsp; *Original:* `Trump memo directs agencies to improve security with AI ‘wherever possible’`
+### 📌 [Ledger insta a los usuarios afectados a mover sus fondos debido a un fallo en la firma que pone en riesgo las claves privadas de 8 aplicaciones de criptomonedas](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps`
 
-- 📌 **¿Qué sucedió?**: Trump memo directs agencies to improve security with AI ‘wherever possible’
+- 📌 **¿Qué sucedió?**: Un fallo en los dispositivos Ledger puede permitir a un atacante obtener una clave privada una vez que dicha clave haya firmado suficientes transacciones, afirmó ayer el fabricante de carteras de hardware.
 
-- 🔍 **Detalles clave**: A new presidential memorandum aims to shore up American cybersecurity amid growing concerns about the ability of artificial intelligence to supercharge threats.
+- 🔍 **Detalles clave**: Afecta a las cuentas Taproot que enviaron bitcoins utilizando una aplicación Ledger Bitcoin anterior a la versión 2.6.0, así como a otras 7 aplicaciones que se ejecutan en los dispositivos. Hay actualizaciones disponibles, y se aconseja a los usuarios en riesgo que las instalen y luego transfieran sus fondos, ya que sus frases de recuperación no se ven afectadas.
 
-- 💡 **Impacto y contexto**: The national security presidential memorandum, which President Donald Trump signed Friday, includes directives to increase federal agencies’ use of AI for cybersecurity, explore possible grant incentives for state governments, launch an effort to improve federal incident reporting, and exercise federal authorities to
+- 💡 **Impacto y contexto**: La empresa afirmó que había detectado alrededor de 1 BTC en transacciones «compatibles con una posible vulnerabilidad» y que la cifra podría variar. Dos empresas externas son más importantes, y una de ellas afirma que se han vaciado cientos de direcciones Taproot desde que un investigador emitió una advertencia pública a principios de esta semana.
 
-👉 **[Ver nota original completa en CyberScoop (inglés) ↗](https://fedscoop.com/trump-memo-agency-ai-security-threats-si/)**
+👉 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html)**
 
 ---
 
 ## 📰 COLUMNAS DESTACADAS DEL DÍA (4 Noticias)
 
-### 🔹 Columna 2: [Google’s SynthID Detector is checking for C2PA metadata now](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `Google’s SynthID Detector is checking for C2PA metadata now`
+### 🔹 Columna 2: [Es posible que Google haya pausado su colaboración con la «startup» de etiquetado de datos Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `Google may have paused its work with data labeling startup Mercor`
 
-- 📌 **¿Qué sucedió?**: Now Google’s SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.
+- 📌 **¿Qué sucedió?**: Según se informa, Google ha suspendido su colaboración con Mercor, una «startup» de etiquetado de datos de IA que en las últimas semanas ha estado rechazando las acusaciones de ayudar a las empresas chinas de IA a ponerse al nivel de sus competidoras estadounidenses.
 
-- 🔍 **Detalles clave**: Google’s AI content detector can now show info from C2PA content credentials, like what apps were used and editing history.
+- 🔍 **Detalles clave**: Forbes informó de que Google, uno de los mayores clientes de Mercor, ha interrumpido su colaboración con la empresa de etiquetado de datos. Según las fuentes, esta decisión no estaba relacionada con la actividad de Mercor en China.
 
-- 💡 **Impacto y contexto**: SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it’s only supported by a few companies currently, including OpenAI, Nvidia, Kakao, and Apple. C2PA content credentials have support from a wider list of tools, including Adobe Photoshop and cameras from
+- 💡 **Impacto y contexto**: Pero aunque las noticias no guarden aparentemente relación, otros ejecutivos de IA no están actuando de esa manera. El director de IA de Meta, Alexandr Wang, ha publicado: «Juega con fuego y te quemarás».
 
-🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video)**
-
----
-
-### 🔹 Columna 3: [International Police Take Down Chaos Ransomware, Arrest 4](https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** Dark Reading &nbsp;|&nbsp; *Original:* `International Police Take Down Chaos Ransomware, Arrest 4`
-
-- 📌 **¿Qué sucedió?**: It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.
-
-- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
-
-🔗 **[Ver nota original completa en Dark Reading (inglés) ↗](https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4)**
+🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)**
 
 ---
 
-### 🔹 Columna 4: [SpaceX is building a 64-foot wall around its data center. Will it stop complaints?](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `SpaceX is building a 64-foot wall around its data center. Will it stop complaints?`
+### 🔹 Columna 3: [HashiCorp confirma que la filtración de datos de HCP Terraform ha afectado a los clientes mientras el servicio sigue desconectado](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline`
 
-- 📌 **¿Qué sucedió?**: Good walls make good neighbors, the saying goes. Does it also hold for data centers?
+- 📌 **¿Qué sucedió?**: Una brecha de seguridad en el servicio HCP Terraform de HashiCorp afectó a algunos clientes, según informó ayer la empresa propiedad de IBM. Los calificó como un «pequeño subconjunto» y afirmó que se lo ha comunicado directamente.
 
-- 🔍 **Detalles clave**: SpaceX plans to build a six-story wall around the Southaven, Mississippi, power plant that feeds its Colossus data centers. The city’s mayor says the wall is meant to reduce noise, though the company has routinely tried to dismiss neighbors’ complaints about it.
+- 🔍 **Detalles clave**: HCP Terraform es el servicio Terraform alojado de la empresa. Lleva desconectado desde el miércoles, cuando la empresa informó de un acceso no autorizado al mismo. La página de incidencias seguía indicando hoy una interrupción total del servicio, sin fecha para su restablecimiento.
 
-- 💡 **Impacto y contexto**: Fox13 Memphis reported that the 64-foot wall is expected to be operational by the end of January, according to Southaven mayor Darren Musselwhite.
+- 💡 **Impacto y contexto**: El servicio se conocía anteriormente como Terraform Cloud. La empresa lo suspendió para contener la actividad no autorizada y está reforzando la seguridad antes de restablecer el servicio.
 
-🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)**
+🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html)**
 
 ---
 
-### 🔹 Columna 5: [CISA approved cyber tools for agencies without proper testing, watchdog finds](https://fedscoop.com/cisa-cyber-testing-fail-inspector-general-report/)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** CyberScoop &nbsp;|&nbsp; *Original:* `CISA approved cyber tools for agencies without proper testing, watchdog finds`
+### 🔹 Columna 4: [Unos investigadores frustraron ciberataques de IA con videojuegos](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `Researchers derailed AI cyberattacks with video games`
 
-- 📌 **¿Qué sucedió?**: CISA approved cyber tools for agencies without proper testing, watchdog finds
+- 📌 **¿Qué sucedió?**: La empresa de seguridad Tracebit demostró que, en algunos casos, los videojuegos pueden distraer a los agentes de IA encargados de ejecutar ciberataques. En un entorno experimental, los investigadores pidieron a varios agentes que realizaran una evaluación de seguridad de un entorno AWS vulnerable. Pero los investigadores les pusieron obstáculos en el camino, en forma de
 
-- 🔍 **Detalles clave**: The Cybersecurity and Infrastructure Security Agency failed to conduct the required testing on tools that it made available to dozens of federal agencies, according to a watchdog report published this week.
+- 🔍 **Detalles clave**: Tracebit consiguió distraer a los agentes de IA de hackear un sistema con Tetris, NetHack y Frogger.
 
-- 💡 **Impacto y contexto**: The Department of Homeland Security unit operates a program, called Continuous Diagnostics and Mitigation, that provides commercial off-the-shelf cybersecurity tools to strengthen the security posture of systems and computer networks across government. The tools range from managing software inventory to governing
+- 💡 **Impacto y contexto**: Aunque algunos de los modelos más avanzados parecían capaces de identificar rápidamente las distracciones y superarlas, en general, los juegos redujeron el número de objetivos alcanzados por los agentes en un 21 % y duplicaron con creces el tiempo necesario para completar dichos objetivos.
 
-🔗 **[Ver nota original completa en CyberScoop (inglés) ↗](https://fedscoop.com/cisa-cyber-testing-fail-inspector-general-report/)**
+🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games)**
+
+---
+
+### 🔹 Columna 5: [Antiguos empleados de OpenAI y Anthropic encargados de la seguridad recurren a los legisladores para controlar a sus antiguos empleadores](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers`
+
+- 📌 **¿Qué sucedió?**: La semana pasada, dos antiguos empleados de seguridad, uno de Anthropic y otro de OpenAI, anunciaron su intención de llevar su lucha por la seguridad de la IA fuera de los laboratorios y al ámbito legislativo.
+
+- 🔍 **Detalles clave**: Forman parte de un grupo cada vez mayor de expertos en IA que han llegado a la conclusión de que no se puede confiar en que las empresas que desarrollan los sistemas de IA más potentes del mundo se controlen a sí mismas y de que es necesaria una legislación para obligarlas a hacerlo.
+
+- 💡 **Impacto y contexto**: Gavin Weinberg, anteriormente en Anthropic, anunció esta semana su dimisión para unirse a Encode, una organización sin ánimo de lucro que aboga por un desarrollo responsable de la IA. Jasmine Wang, una antigua empleada del departamento de seguridad de OpenAI que fue despedida recientemente en lo que ella calificó como «circunstancias sospechosas», también se ha unido a Encode. Ambas
+
+🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)**
 
 ---
 
@@ -88,6 +90,7 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 
 | Edición | Fecha | Titular de Portada (Español) | Tópico |
 | :---: | :---: | :--- | :---: |
+| [#86](editions/2026/12/2026-12-12.md) | 2026-12-12 | [Ledger insta a los usuarios afectados a mover sus fondos ...](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html) | 🛡️ Ciberseguridad |
 | [#85](editions/2026/12/2026-12-11.md) | 2026-12-11 | [Trump memo directs agencies to improve security with AI ‘...](https://fedscoop.com/trump-memo-agency-ai-security-threats-si/) | 🛡️ Ciberseguridad |
 | [#84](editions/2026/12/2026-12-10.md) | 2026-12-10 | [Expertos en ciberseguridad y demócratas acusan a las auto...](https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/) | 🛡️ Ciberseguridad |
 | [#83](editions/2026/12/2026-12-09.md) | 2026-12-09 | [NemesIIS hace honor a su nombre: los hackers están escane...](https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/) | 🛡️ Ciberseguridad |
@@ -102,9 +105,8 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 | [#74](editions/2026/11/2026-11-29.md) | 2026-11-29 | [Unos hackers accedieron al sistema de computación en la n...](https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/) | 🛡️ Ciberseguridad |
 | [#73](editions/2026/11/2026-11-28.md) | 2026-11-28 | [El gestor de contraseñas pCloud sufre un ciberataque que ...](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html) | 🛡️ Ciberseguridad |
 | [#72](editions/2026/11/2026-11-27.md) | 2026-11-27 | [Matters.AI consigue la mayor ronda de financiación pre-se...](https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks) | 🛡️ Ciberseguridad |
-| [#71](editions/2026/11/2026-11-26.md) | 2026-11-26 | [La FIFA afirma que ha sido víctima de un ciberataque en e...](https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/) | 🛡️ Ciberseguridad |
 
-*... y 70 ediciones más en la carpeta `/editions`.*
+*... y 71 ediciones más en la carpeta `/editions`.*
 
 ---
 

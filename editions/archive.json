@@ -1415,5 +1415,22 @@
       "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
       "https://fedscoop.com/cisa-cyber-testing-fail-inspector-general-report/"
     ]
+  },
+  {
+    "edition": 86,
+    "date": "2026-12-12",
+    "rel_path": "editions/2026/12/2026-12-12.md",
+    "title_en": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+    "title_es": "Ledger insta a los usuarios afectados a mover sus fondos debido a un fallo en la firma que pone en riesgo las claves privadas de 8 aplicaciones de criptomonedas",
+    "category": "cyber",
+    "source": "The Hacker News",
+    "lead_link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "story_links": [
+      "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    ]
   }
 ]
