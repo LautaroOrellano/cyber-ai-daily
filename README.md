@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Daily Chronicles of Artificial Intelligence, Hacks & Cybersecurity*
 
-> **📅 Today's Edition: Issue #86** — *Saturday, December 12, 2026*
+> **📅 Today's Edition: Issue #87** — *Sunday, December 13, 2026*
 >
 > 🌐 **Language:** **English (Default)** &nbsp;|&nbsp; [🇪🇸 Leer en Español (README.es.md)](README.es.md)
 
-![Edition](https://img.shields.io/badge/Edition-Issue_%2386-black?style=for-the-badge)
+![Edition](https://img.shields.io/badge/Edition-Issue_%2387-black?style=for-the-badge)
 ![Language](https://img.shields.io/badge/Language-EN_%7C_ES-blue?style=for-the-badge)
 ![Stories](https://img.shields.io/badge/Stories-5_Daily-2088FF?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,135 +17,135 @@ Welcome to **The CyberAI Gazette**, an automated daily newspaper. Every day, a *
 
 ## 📢 LEAD STORY OF THE DAY
 
-### 📌 [Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html)
+### 📌 [China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html)
 > **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** The Hacker News
 
-- 📌 **What happened?**: A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.
+- 📌 **What happened?**: A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant.
 
-- 🔍 **Key details**: It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their funds, while their recovery phrases are unaffected.
+- 🔍 **Key details**: The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland, Daggerfly, and Evasive Panda.
 
-- 💡 **Context & Impact**: The company said it had found about 1 BTC in transactions "consistent with potential exploitation" and that the figure could change. Two outside firms are more significant, and one says hundreds of Taproot addresses have been emptied since a researcher's public warning earlier this week.
+- 💡 **Context & Impact**: Although it was first publicly documented in 2020, the threat actor is assessed to be operational since at least 2012, specifically focusing on individuals, government, and NGO entities in Asia, and Africa, including China, Tibet, Hong Kong, Macao, Myanmar, the Philippines, Taiwan, Vietnam, India, and Malaysia.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Ledger insta a los usuarios afectados a mover sus fondos debido a un fallo en la firma que pone en riesgo las claves privadas de 8 aplicaciones de criptomonedas*
+> **Título en español:** *Hackers vinculados a China utilizan cebos relacionados con las inundaciones de Nepal y el Tíbet en una campaña de phishing con Sliver dirigida a más de 200 personas*
 
-- 📌 **¿Qué sucedió?**: Un fallo en los dispositivos Ledger puede permitir a un atacante obtener una clave privada una vez que dicha clave haya firmado suficientes transacciones, afirmó ayer el fabricante de carteras de hardware.
+- 📌 **¿Qué sucedió?**: Se ha observado que un actor de amenazas vinculado a China utiliza cebos relacionados con las inundaciones de agosto de 2026 en Nepal y el Tíbet para atacar a organizaciones tibetanas con el objetivo de instalar el implante Sliver.
 
-- 🔍 **Detalles clave**: Afecta a las cuentas Taproot que enviaron bitcoins utilizando una aplicación Ledger Bitcoin anterior a la versión 2.6.0, así como a otras 7 aplicaciones que se ejecutan en los dispositivos. Hay actualizaciones disponibles, y se aconseja a los usuarios en riesgo que las instalen y luego transfieran sus fondos, ya que sus frases de recuperación no se ven afectadas.
+- 🔍 **Detalles clave**: Las campañas de «spear phishing» dirigidas se han atribuido a un grupo de ciberespionaje que Volexity identifica como StormBamboo (anteriormente StormCloud), que se solapa con clústeres conocidos como Bronze Highland, Daggerfly y Evasive Panda.
 
-- 💡 **Impacto y contexto**: La empresa afirmó que había detectado alrededor de 1 BTC en transacciones «compatibles con una posible vulnerabilidad» y que la cifra podría variar. Dos empresas externas son más importantes, y una de ellas afirma que se han vaciado cientos de direcciones Taproot desde que un investigador emitió una advertencia pública a principios de esta semana.
+- 💡 **Impacto y contexto**: Aunque se documentó públicamente por primera vez en 2020, se considera que el agente de amenazas lleva operando desde al menos 2012, centrándose específicamente en particulares, entidades gubernamentales y ONG de Asia y África, incluidos China, el Tíbet, Hong Kong, Macao, Birmania, Filipinas, Taiwán, Vietnam, India y Malasia.
 
 </details>
 
-👉 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html)**
+👉 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html)**
 
 ---
 
 ## 📰 TOP HIGHLIGHTS (4 Stories)
 
-### 🔹 Column 2: [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)
+### 🔹 Column 2: [Next year, Apple could launch smart glasses and so many iPhones](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/)
 > **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** TechCrunch AI
 
-- 📌 **What happened?**: Google has reportedly suspended its work with Mercor, an AI data labeling startup that’s spent recent weeks pushing back against accusations of helping Chinese AI companies catch up to their U.S. competitors.
+- 📌 **What happened?**: Apple will mark the 20-year anniversary of the iPhone with a barrage of new products, according to Bloomberg’s Mark Gurman, who writes that this will be “the biggest product frenzy in Apple history.”
 
-- 🔍 **Key details**: Forbes reported that Google — one of Mercor’s biggest customers — has paused its work with the data labeler. Sources said this decision wasn’t related to Mercor’s business in China.
+- 🔍 **Key details**: For starters, Apple reportedly plans to launch its most iPhones ever in a single calendar year, with an iPhone 18 and 18e (budget versions of the already available iPhone 18 Pro) coming early in the year, followed by the iPhone Air 2. Then there will be three next generation devices in the fall: the iPhone 20 Pro,...
 
-- 💡 **Context & Impact**: But even if the news is ostensibly unrelated, other AI executives aren’t acting that way, with Meta’s chief AI officer Alexandr Wang posting, “fuck around find out.”
+- 💡 **Context & Impact**: Apple could also launch its very first smart glasses, likely at the Worldwide Developers Conference in 2027, though we’ll see whether the company can adequately address privacy concerns.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Es posible que Google haya pausado su colaboración con la «startup» de etiquetado de datos Mercor*
+> **Título en español:** *El año que viene, Apple podría lanzar gafas inteligentes y muchos iPhones*
 
-- 📌 **¿Qué sucedió?**: Según se informa, Google ha suspendido su colaboración con Mercor, una «startup» de etiquetado de datos de IA que en las últimas semanas ha estado rechazando las acusaciones de ayudar a las empresas chinas de IA a ponerse al nivel de sus competidoras estadounidenses.
+- 📌 **¿Qué sucedió?**: Apple celebrará el 20.º aniversario del iPhone con una avalancha de nuevos productos, según Mark Gurman de Bloomberg, quien afirma que será «la mayor oleada de productos de la historia de Apple».
 
-- 🔍 **Detalles clave**: Forbes informó de que Google, uno de los mayores clientes de Mercor, ha interrumpido su colaboración con la empresa de etiquetado de datos. Según las fuentes, esta decisión no estaba relacionada con la actividad de Mercor en China.
+- 🔍 **Detalles clave**: Para empezar, según se informa, Apple tiene previsto lanzar el mayor número de iPhones de su historia en un solo año natural, con un iPhone 18 y un 18e (versiones económicas del ya disponible iPhone 18 Pro) a principios de año, seguidos del iPhone Air 2. Luego, en otoño, habrá tres dispositivos de nueva generación: el iPhone 20 Pro,
 
-- 💡 **Impacto y contexto**: Pero aunque las noticias no guarden aparentemente relación, otros ejecutivos de IA no están actuando de esa manera. El director de IA de Meta, Alexandr Wang, ha publicado: «Juega con fuego y te quemarás».
+- 💡 **Impacto y contexto**: Apple también podría lanzar sus primeras gafas inteligentes, probablemente en la Worldwide Developers Conference de 2027, aunque veremos si la empresa es capaz de abordar adecuadamente las cuestiones relacionadas con la privacidad.
 
 </details>
 
-🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)**
+🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/)**
 
 ---
 
-### 🔹 Column 3: [HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html)
+### 🔹 Column 3: [NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access](https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html)
 > **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** The Hacker News
 
-- 📌 **What happened?**: A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a "small subset" and said it has told them directly.
+- 📌 **What happened?**: Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.
 
-- 🔍 **Key details**: HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for its return.
+- 🔍 **Key details**: On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the searches succeeded.
 
-- 💡 **Context & Impact**: The service was previously known as Terraform Cloud. The company suspended it to contain the unauthorized activity and is hardening security before bringing the service back.
-
-<details>
-<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
-<br>
-> **Título en español:** *HashiCorp confirma que la filtración de datos de HCP Terraform ha afectado a los clientes mientras el servicio sigue desconectado*
-
-- 📌 **¿Qué sucedió?**: Una brecha de seguridad en el servicio HCP Terraform de HashiCorp afectó a algunos clientes, según informó ayer la empresa propiedad de IBM. Los calificó como un «pequeño subconjunto» y afirmó que se lo ha comunicado directamente.
-
-- 🔍 **Detalles clave**: HCP Terraform es el servicio Terraform alojado de la empresa. Lleva desconectado desde el miércoles, cuando la empresa informó de un acceso no autorizado al mismo. La página de incidencias seguía indicando hoy una interrupción total del servicio, sin fecha para su restablecimiento.
-
-- 💡 **Impacto y contexto**: El servicio se conocía anteriormente como Terraform Cloud. La empresa lo suspendió para contener la actividad no autorizada y está reforzando la seguridad antes de restablecer el servicio.
-
-</details>
-
-🔗 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html)**
-
----
-
-### 🔹 Column 4: [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games)
-> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** The Verge AI
-
-- 📌 **What happened?**: Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form...
-
-- 🔍 **Key details**: Tracebit was able to distract AI agents from hacking a system with Tetris, NetHack, and Frogger.
-
-- 💡 **Context & Impact**: While some of the more advanced models seemed able to quickly identify the distractions and move past them, overall the games reduced the number of objectives achieved by the agents by 21 percent and more than doubled the time needed to complete those objectives.
+- 💡 **Context & Impact**: "Microsoft Threat Intelligence analysts directly observed the use of ARTEX, an agentic offensive framework (AOF), in many of the attacks exploiting CVE-2026-142748, alongside other unidentified frameworks," the company said in its analysis.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Unos investigadores frustraron ciberataques de IA con videojuegos*
+> **Título en español:** *Los hackers de NemesIIS utilizan la IA ARTEX para buscar claves ASP.NET que podrían preservar el acceso tras la aplicación de parches*
 
-- 📌 **¿Qué sucedió?**: La empresa de seguridad Tracebit demostró que, en algunos casos, los videojuegos pueden distraer a los agentes de IA encargados de ejecutar ciberataques. En un entorno experimental, los investigadores pidieron a varios agentes que realizaran una evaluación de seguridad de un entorno AWS vulnerable. Pero los investigadores les pusieron obstáculos en el camino, en forma de
+- 📌 **¿Qué sucedió?**: Los atacantes que utilizaron el «framework» de IA ARTEX buscaron claves de máquina, credenciales de bases de datos y otros datos confidenciales en los servidores a los que habían accedido a través de la vulnerabilidad NemesIIS en ASP.NET clásico, según informó Microsoft el viernes.
 
-- 🔍 **Detalles clave**: Tracebit consiguió distraer a los agentes de IA de hackear un sistema con Tetris, NetHack y Frogger.
+- 🔍 **Detalles clave**: En un servidor, el primer comando llegó aproximadamente un segundo después de que el servidor compilara el código de los atacantes, y la búsqueda se ejecutó durante los siguientes 21 minutos. La empresa no indica si alguna de las búsquedas tuvo éxito.
 
-- 💡 **Impacto y contexto**: Aunque algunos de los modelos más avanzados parecían capaces de identificar rápidamente las distracciones y superarlas, en general, los juegos redujeron el número de objetivos alcanzados por los agentes en un 21 % y duplicaron con creces el tiempo necesario para completar dichos objetivos.
+- 💡 **Impacto y contexto**: «Los analistas de Microsoft Threat Intelligence observaron directamente el uso de ARTEX, un marco ofensivo agéntico (AOF), en muchos de los ataques que explotaban la vulnerabilidad CVE-2026-142748, junto con otros marcos no identificados», afirmó la empresa en su análisis.
 
 </details>
 
-🔗 **[Read full article on The Verge AI ↗](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games)**
+🔗 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html)**
 
 ---
 
-### 🔹 Column 5: [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
+### 🔹 Column 4: [Claude users’ biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
 > **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** TechCrunch AI
 
-- 📌 **What happened?**: This past week, two former safety employees — one from Anthropic and one from OpenAI — announced plans to take their fight for AI safety outside the labs and into the legislative arena.
+- 📌 **What happened?**: Anthropic just released the results of a survey in which the company asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.
 
-- 🔍 **Key details**: They’re part of a growing cohort of AI insiders who’ve come to believe that the companies developing the world’s most powerful AI systems can’t be relied upon to police themselves, and that legislation is needed to force their hand.
+- 🔍 **Key details**: That’s a lot of participants — Anthropic described this as “the largest qualitative study ever conducted” — but the results probably aren’t representative of the general population, since the answers only come from Anthropic’s user base.
 
-- 💡 **Context & Impact**: Gavin Weinberg, formerly at Anthropic, announced his week resignation that he has resigned to join Encode, a nonprofit that advocates for responsible AI development. Jasmine Wang, a former OpenAI safety employee who was recently fired under what she called “suspicious circumstances,” has also joined Encode. Both will...
+- 💡 **Context & Impact**: “We ran the study on Claude and Claude Code, so we could only draw from people on our platforms, who aren’t a representative sample of the public,” the company acknowledged. “People on Claude may be more likely to find AI helpful or have had positive experiences with the technology.”
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Antiguos empleados de OpenAI y Anthropic encargados de la seguridad recurren a los legisladores para controlar a sus antiguos empleadores*
+> **Título en español:** *La principal petición de los usuarios de Claude es la seguridad de la IA*
 
-- 📌 **¿Qué sucedió?**: La semana pasada, dos antiguos empleados de seguridad, uno de Anthropic y otro de OpenAI, anunciaron su intención de llevar su lucha por la seguridad de la IA fuera de los laboratorios y al ámbito legislativo.
+- 📌 **¿Qué sucedió?**: Anthropic acaba de publicar los resultados de una encuesta en la que la empresa preguntó a 490 074 usuarios de Claude y Claude Code cómo les ha afectado la IA a sus vidas y qué esperan de la empresa.
 
-- 🔍 **Detalles clave**: Forman parte de un grupo cada vez mayor de expertos en IA que han llegado a la conclusión de que no se puede confiar en que las empresas que desarrollan los sistemas de IA más potentes del mundo se controlen a sí mismas y de que es necesaria una legislación para obligarlas a hacerlo.
+- 🔍 **Detalles clave**: Es un número elevado de participantes (Anthropic lo describió como «el mayor estudio cualitativo jamás realizado»), pero es probable que los resultados no sean representativos de la población general, ya que las respuestas proceden únicamente de la base de usuarios de Anthropic.
 
-- 💡 **Impacto y contexto**: Gavin Weinberg, anteriormente en Anthropic, anunció esta semana su dimisión para unirse a Encode, una organización sin ánimo de lucro que aboga por un desarrollo responsable de la IA. Jasmine Wang, una antigua empleada del departamento de seguridad de OpenAI que fue despedida recientemente en lo que ella calificó como «circunstancias sospechosas», también se ha unido a Encode. Ambas
+- 💡 **Impacto y contexto**: «Realizamos el estudio con Claude y Claude Code, por lo que solo pudimos contar con personas de nuestras plataformas, que no constituyen una muestra representativa del público», reconoció la empresa. «Es más probable que las personas que usan Claude consideren útil la IA o hayan tenido experiencias positivas con esta tecnología».
 
 </details>
 
-🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)**
+🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)**
+
+---
+
+### 🔹 Column 5: [There’s more to the AI viking slop that’s circulating the internet](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)
+> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** TechCrunch AI
+
+- 📌 **What happened?**: “Take me with you father,” a young boy with braided blonde hair and a fur vest tells his father. “I can hold a shield!”
+
+- 🔍 **Key details**: “The sea doesn’t care how brave you are, little wolf,” Ivar tells his son Knut, kneeling down to gaze directly into his blue eyes. “It only cares if you’re ready.”
+
+- 💡 **Context & Impact**: The AI-generated father and son launch into a performance of “One Day Little Viking” — an epic-sounding anthem that was also AI-generated — in front of a music festival crowd of AI-generated people, who all happen to be white.
+
+<details>
+<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
+<br>
+> **Título en español:** *Hay más en la basura de IA sobre vikingos que circula por Internet*
+
+- 📌 **¿Qué sucedió?**: «Llévame contigo, padre», le dice a su padre un niño pequeño con el pelo rubio trenzado y un chaleco de piel. «¡Puedo sostener un escudo!».
+
+- 🔍 **Detalles clave**: «Al mar no le importa lo valiente que seas, lobito», le dice Ivar a su hijo Knut, arrodillándose para mirarle directamente a los ojos azules. «Solo le importa si estás preparado».
+
+- 💡 **Impacto y contexto**: El padre y el hijo generados por IA se lanzan a interpretar «One Day Little Viking», un himno de sonido épico que también fue generado por IA, ante el público de un festival de música compuesto por personas generadas por IA, todas ellas blancas, por cierto.
+
+</details>
+
+🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)**
 
 ---
 
@@ -155,6 +155,7 @@ All previous editions are permanently preserved. Browse them here:
 
 | Issue | Date | Lead Headline | Topic |
 | :---: | :---: | :--- | :---: |
+| [#87](editions/2026/12/2026-12-13.md) | 2026-12-13 | [China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phi...](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html) | 🛡️ Cybersecurity |
 | [#86](editions/2026/12/2026-12-12.md) | 2026-12-12 | [Ledger Urges Affected Users to Move Funds as Signing Flaw Risk...](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html) | 🛡️ Cybersecurity |
 | [#85](editions/2026/12/2026-12-11.md) | 2026-12-11 | [Trump memo directs agencies to improve security with AI ‘where...](https://fedscoop.com/trump-memo-agency-ai-security-threats-si/) | 🛡️ Cybersecurity |
 | [#84](editions/2026/12/2026-12-10.md) | 2026-12-10 | [Cyber experts, Democrats accuse feds of being asleep at the wh...](https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/) | 🛡️ Cybersecurity |
@@ -169,9 +170,8 @@ All previous editions are permanently preserved. Browse them here:
 | [#75](editions/2026/11/2026-11-30.md) | 2026-11-30 | [The Importance of Open Source for Securing AI Workloads: KubeC...](https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026) | 🛡️ Cybersecurity |
 | [#74](editions/2026/11/2026-11-29.md) | 2026-11-29 | [Hackers Got Into the Air Force Cloud Computing System but Crit...](https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/) | 🛡️ Cybersecurity |
 | [#73](editions/2026/11/2026-11-28.md) | 2026-11-28 | [pCloud Password Manager Hit by Cyber Attack Involving Email Ad...](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html) | 🛡️ Cybersecurity |
-| [#72](editions/2026/11/2026-11-27.md) | 2026-11-27 | [Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Ro...](https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks) | 🛡️ Cybersecurity |
 
-*... and 71 more archived editions in `/editions` directory.*
+*... and 72 more archived editions in `/editions` directory.*
 
 ---
 

@@ -1432,5 +1432,22 @@
       "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
       "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
     ]
+  },
+  {
+    "edition": 87,
+    "date": "2026-12-13",
+    "rel_path": "editions/2026/12/2026-12-13.md",
+    "title_en": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "title_es": "Hackers vinculados a China utilizan cebos relacionados con las inundaciones de Nepal y el Tíbet en una campaña de phishing con Sliver dirigida a más de 200 personas",
+    "category": "cyber",
+    "source": "The Hacker News",
+    "lead_link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "story_links": [
+      "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+    ]
   }
 ]
