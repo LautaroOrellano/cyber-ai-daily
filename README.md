@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Daily Chronicles of Artificial Intelligence, Hacks & Cybersecurity*
 
-> **📅 Today's Edition: Issue #87** — *Sunday, December 13, 2026*
+> **📅 Today's Edition: Issue #88** — *Tuesday, December 15, 2026*
 >
 > 🌐 **Language:** **English (Default)** &nbsp;|&nbsp; [🇪🇸 Leer en Español (README.es.md)](README.es.md)
 
-![Edition](https://img.shields.io/badge/Edition-Issue_%2387-black?style=for-the-badge)
+![Edition](https://img.shields.io/badge/Edition-Issue_%2388-black?style=for-the-badge)
 ![Language](https://img.shields.io/badge/Language-EN_%7C_ES-blue?style=for-the-badge)
 ![Stories](https://img.shields.io/badge/Stories-5_Daily-2088FF?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,135 +17,127 @@ Welcome to **The CyberAI Gazette**, an automated daily newspaper. Every day, a *
 
 ## 📢 LEAD STORY OF THE DAY
 
-### 📌 [China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html)
-> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** The Hacker News
+### 📌 [House Rules tees up full vote on NDAA, FISA renewal](https://cyberscoop.com/house-rules-committee-advances-ndaa-fisa-section-702-reauthorization/)
+> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** CyberScoop
 
-- 📌 **What happened?**: A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant.
+- 📌 **What happened?**: The House Rules Committee on Monday advanced bills to reauthorize defense spending and the government’s spying powers under Section 702 of the Foreign Intelligence Surveillance Act.
 
-- 🔍 **Key details**: The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland, Daggerfly, and Evasive Panda.
+- 🔍 **Key details**: The committee passed both bills over the objection of Democrats, who were seeking changes to both bills.
 
-- 💡 **Context & Impact**: Although it was first publicly documented in 2020, the threat actor is assessed to be operational since at least 2012, specifically focusing on individuals, government, and NGO entities in Asia, and Africa, including China, Tibet, Hong Kong, Macao, Myanmar, the Philippines, Taiwan, Vietnam, India, and Malaysia.
+- 💡 **Context & Impact**: The National Defense Authorization Act has become one of Congress’ primary vehicles for cybersecurity legislation in recent years. This year’s version includes provisions aligning the Pentagon’s post-quantum encryption migration plans with timelines from a recent White House executive order, establishing an Army pilot...
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Hackers vinculados a China utilizan cebos relacionados con las inundaciones de Nepal y el Tíbet en una campaña de phishing con Sliver dirigida a más de 200 personas*
+> **Título en español:** *El Comité de Reglas de la Cámara de Representantes prepara la votación completa sobre la NDAA y la renovación de la FISA*
 
-- 📌 **¿Qué sucedió?**: Se ha observado que un actor de amenazas vinculado a China utiliza cebos relacionados con las inundaciones de agosto de 2026 en Nepal y el Tíbet para atacar a organizaciones tibetanas con el objetivo de instalar el implante Sliver.
+- 📌 **¿Qué sucedió?**: El lunes, la Comisión de Reglamento de la Cámara de Representantes aprobó proyectos de ley para volver a autorizar el gasto en defensa y las facultades de espionaje del Gobierno en virtud del artículo 702 de la Ley de Vigilancia de la Inteligencia Extranjera.
 
-- 🔍 **Detalles clave**: Las campañas de «spear phishing» dirigidas se han atribuido a un grupo de ciberespionaje que Volexity identifica como StormBamboo (anteriormente StormCloud), que se solapa con clústeres conocidos como Bronze Highland, Daggerfly y Evasive Panda.
+- 🔍 **Detalles clave**: El comité aprobó ambos proyectos de ley a pesar de la oposición de los demócratas, que pretendían introducir cambios en ambos.
 
-- 💡 **Impacto y contexto**: Aunque se documentó públicamente por primera vez en 2020, se considera que el agente de amenazas lleva operando desde al menos 2012, centrándose específicamente en particulares, entidades gubernamentales y ONG de Asia y África, incluidos China, el Tíbet, Hong Kong, Macao, Birmania, Filipinas, Taiwán, Vietnam, India y Malasia.
+- 💡 **Impacto y contexto**: La Ley de Autorización de Defensa Nacional se ha convertido en uno de los principales instrumentos del Congreso para la legislación en materia de ciberseguridad en los últimos años. La versión de este año incluye disposiciones que alinean los planes de migración al cifrado poscuántico del Pentágono con los plazos de una reciente orden ejecutiva de la Casa Blanca, estableciendo un programa piloto del Ejército
 
 </details>
 
-👉 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html)**
+👉 **[Read full article on CyberScoop ↗](https://cyberscoop.com/house-rules-committee-advances-ndaa-fisa-section-702-reauthorization/)**
 
 ---
 
 ## 📰 TOP HIGHLIGHTS (4 Stories)
 
-### 🔹 Column 2: [Next year, Apple could launch smart glasses and so many iPhones](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/)
+### 🔹 Column 2: [Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/)
 > **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** TechCrunch AI
 
-- 📌 **What happened?**: Apple will mark the 20-year anniversary of the iPhone with a barrage of new products, according to Bloomberg’s Mark Gurman, who writes that this will be “the biggest product frenzy in Apple history.”
+- 📌 **What happened?**: Oracle on Monday did what it could to reassure investors that its enormous AI build-out commitments were not just under control but fully funded through fiscal 2030.
 
-- 🔍 **Key details**: For starters, Apple reportedly plans to launch its most iPhones ever in a single calendar year, with an iPhone 18 and 18e (budget versions of the already available iPhone 18 Pro) coming early in the year, followed by the iPhone Air 2. Then there will be three next generation devices in the fall: the iPhone 20 Pro,...
+- 🔍 **Key details**: “Oracle confirms that it is fully funded for its fiscal 2027 through fiscal 2030 investment cycle, excluding refinancing of existing debt,” the company said. It also announced the completion of its gigawatt-scale AI data center campus in Abilene, Texas, ahead of schedule.
 
-- 💡 **Context & Impact**: Apple could also launch its very first smart glasses, likely at the Worldwide Developers Conference in 2027, though we’ll see whether the company can adequately address privacy concerns.
+- 💡 **Context & Impact**: But a closer look at its earnings reveals one figure that AI bubble prognosticators will likely point to.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *El año que viene, Apple podría lanzar gafas inteligentes y muchos iPhones*
+> **Título en español:** *Oracle se mofa de los escépticos de la IA y afirma que su desarrollo de IA está «totalmente financiado» hasta 2030.*
 
-- 📌 **¿Qué sucedió?**: Apple celebrará el 20.º aniversario del iPhone con una avalancha de nuevos productos, según Mark Gurman de Bloomberg, quien afirma que será «la mayor oleada de productos de la historia de Apple».
+- 📌 **¿Qué sucedió?**: El lunes, Oracle hizo todo lo posible por tranquilizar a los inversores de que sus enormes compromisos de desarrollo de IA no solo estaban bajo control, sino que estaban totalmente financiados hasta el ejercicio fiscal 2030.
 
-- 🔍 **Detalles clave**: Para empezar, según se informa, Apple tiene previsto lanzar el mayor número de iPhones de su historia en un solo año natural, con un iPhone 18 y un 18e (versiones económicas del ya disponible iPhone 18 Pro) a principios de año, seguidos del iPhone Air 2. Luego, en otoño, habrá tres dispositivos de nueva generación: el iPhone 20 Pro,
+- 🔍 **Detalles clave**: «Oracle confirma que cuenta con financiación suficiente para su ciclo de inversiones, desde el ejercicio fiscal 2027 hasta el ejercicio fiscal 2030, sin incluir la refinanciación de la deuda existente», afirmó la empresa. También anunció la finalización, antes de lo previsto, de su campus de centros de datos de IA a escala de gigavatios en Abilene, Texas.
 
-- 💡 **Impacto y contexto**: Apple también podría lanzar sus primeras gafas inteligentes, probablemente en la Worldwide Developers Conference de 2027, aunque veremos si la empresa es capaz de abordar adecuadamente las cuestiones relacionadas con la privacidad.
+- 💡 **Impacto y contexto**: Pero si se analizan más de cerca sus beneficios, se observa una cifra a la que probablemente se referirán los pronosticadores de la burbuja de la IA.
 
 </details>
 
-🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/)**
+🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/)**
 
 ---
 
-### 🔹 Column 3: [NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access](https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html)
-> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** The Hacker News
+### 🔹 Column 3: [US Government Agencies Hit by AI-Driven NemesIIS Attacks](https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks)
+> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** Dark Reading
 
-- 📌 **What happened?**: Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.
+- 📌 **What happened?**: The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.
 
-- 🔍 **Key details**: On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the searches succeeded.
-
-- 💡 **Context & Impact**: "Microsoft Threat Intelligence analysts directly observed the use of ARTEX, an agentic offensive framework (AOF), in many of the attacks exploiting CVE-2026-142748, alongside other unidentified frameworks," the company said in its analysis.
+- 🔍 **Key details**: Read the full original coverage in the link below.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Los hackers de NemesIIS utilizan la IA ARTEX para buscar claves ASP.NET que podrían preservar el acceso tras la aplicación de parches*
+> **Título en español:** *Organismos gubernamentales de EE. UU. afectados por ataques de NemesIIS impulsados por IA*
 
-- 📌 **¿Qué sucedió?**: Los atacantes que utilizaron el «framework» de IA ARTEX buscaron claves de máquina, credenciales de bases de datos y otros datos confidenciales en los servidores a los que habían accedido a través de la vulnerabilidad NemesIIS en ASP.NET clásico, según informó Microsoft el viernes.
+- 📌 **¿Qué sucedió?**: La campaña, impulsada por el «framework» de pruebas de penetración Artex, es una de las varias que se han centrado en la vulnerabilidad crítica de Microsoft en los últimos días.
 
-- 🔍 **Detalles clave**: En un servidor, el primer comando llegó aproximadamente un segundo después de que el servidor compilara el código de los atacantes, y la búsqueda se ejecutó durante los siguientes 21 minutos. La empresa no indica si alguna de las búsquedas tuvo éxito.
-
-- 💡 **Impacto y contexto**: «Los analistas de Microsoft Threat Intelligence observaron directamente el uso de ARTEX, un marco ofensivo agéntico (AOF), en muchos de los ataques que explotaban la vulnerabilidad CVE-2026-142748, junto con otros marcos no identificados», afirmó la empresa en su análisis.
+- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
 
 </details>
 
-🔗 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html)**
+🔗 **[Read full article on Dark Reading ↗](https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks)**
 
 ---
 
-### 🔹 Column 4: [Claude users’ biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
-> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** TechCrunch AI
+### 🔹 Column 4: [Programmatic Inference: Compiling Requests into Self-Verifying Programs](https://huggingface.co/blog/ibm-research/programmatic-inference)
+> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** Hugging Face Blog
 
-- 📌 **What happened?**: Anthropic just released the results of a survey in which the company asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.
+- 📌 **What happened?**: Programmatic Inference: Compiling Requests into Self-Verifying Programs
 
-- 🔍 **Key details**: That’s a lot of participants — Anthropic described this as “the largest qualitative study ever conducted” — but the results probably aren’t representative of the general population, since the answers only come from Anthropic’s user base.
+- 🔍 **Key details**: A language model can get the substance of a request right and still miss a checkable requirement. For example, a sentence may exceed a word limit, items may appear in the wrong order, or a total may not match the values in a table. Detecting and correcting these mistakes falls to the application or agent harness,...
 
-- 💡 **Context & Impact**: “We ran the study on Claude and Claude Code, so we could only draw from people on our platforms, who aren’t a representative sample of the public,” the company acknowledged. “People on Claude may be more likely to find AI helpful or have had positive experiences with the technology.”
+- 💡 **Context & Impact**: At IBM Research, we built Programmatic Inference (ProgInf) to address this (Figure 1). It has two parts: a Program Generator that writes a request-specific Python program, and an Executor that answers the program’s model calls. We demonstrate this approach with Granite 4.1: the generator is trained using a lightweight...
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *La principal petición de los usuarios de Claude es la seguridad de la IA*
+> **Título en español:** *Inferencia programática: compilación de solicitudes en programas autoverificables*
 
-- 📌 **¿Qué sucedió?**: Anthropic acaba de publicar los resultados de una encuesta en la que la empresa preguntó a 490 074 usuarios de Claude y Claude Code cómo les ha afectado la IA a sus vidas y qué esperan de la empresa.
+- 📌 **¿Qué sucedió?**: Inferencia programática: compilación de solicitudes en programas autoverificables
 
-- 🔍 **Detalles clave**: Es un número elevado de participantes (Anthropic lo describió como «el mayor estudio cualitativo jamás realizado»), pero es probable que los resultados no sean representativos de la población general, ya que las respuestas proceden únicamente de la base de usuarios de Anthropic.
+- 🔍 **Detalles clave**: Un modelo de lenguaje puede captar correctamente el contenido de una solicitud y, aun así, pasar por alto un requisito verificable. Por ejemplo, una oración puede superar un límite de palabras, los elementos pueden aparecer en el orden incorrecto o un total puede no coincidir con los valores de una tabla. Detectar y corregir estos errores es tarea de la aplicación o del entorno del agente,
 
-- 💡 **Impacto y contexto**: «Realizamos el estudio con Claude y Claude Code, por lo que solo pudimos contar con personas de nuestras plataformas, que no constituyen una muestra representativa del público», reconoció la empresa. «Es más probable que las personas que usan Claude consideren útil la IA o hayan tenido experiencias positivas con esta tecnología».
+- 💡 **Impacto y contexto**: En IBM Research, creamos la Inferencia Programática (ProgInf) para abordar este problema (Figura 1). Consta de dos partes: un generador de programas que escribe un programa Python específico para cada solicitud y un ejecutor que responde a las llamadas al modelo del programa. Demostramos este enfoque con Granite 4.1: el generador se entrena utilizando un
 
 </details>
 
-🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)**
+🔗 **[Read full article on Hugging Face Blog ↗](https://huggingface.co/blog/ibm-research/programmatic-inference)**
 
 ---
 
-### 🔹 Column 5: [There’s more to the AI viking slop that’s circulating the internet](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)
-> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** TechCrunch AI
+### 🔹 Column 5: [StormBamboo Uses Nepali Disaster to Phish Tibetans](https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans)
+> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** Dark Reading
 
-- 📌 **What happened?**: “Take me with you father,” a young boy with braided blonde hair and a fur vest tells his father. “I can hold a shield!”
+- 📌 **What happened?**: The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.
 
-- 🔍 **Key details**: “The sea doesn’t care how brave you are, little wolf,” Ivar tells his son Knut, kneeling down to gaze directly into his blue eyes. “It only cares if you’re ready.”
-
-- 💡 **Context & Impact**: The AI-generated father and son launch into a performance of “One Day Little Viking” — an epic-sounding anthem that was also AI-generated — in front of a music festival crowd of AI-generated people, who all happen to be white.
+- 🔍 **Key details**: Read the full original coverage in the link below.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Hay más en la basura de IA sobre vikingos que circula por Internet*
+> **Título en español:** *StormBamboo aprovecha la catástrofe de Nepal para suplantar la identidad de tibetanos*
 
-- 📌 **¿Qué sucedió?**: «Llévame contigo, padre», le dice a su padre un niño pequeño con el pelo rubio trenzado y un chaleco de piel. «¡Puedo sostener un escudo!».
+- 📌 **¿Qué sucedió?**: El grupo vinculado a China aprovechó las mortíferas inundaciones de Nepal y el Tíbet en correos electrónicos de «spear-phishing», desplegando una cadena de «malware» que instala el implante Sliver C2 en objetivos tibetanos.
 
-- 🔍 **Detalles clave**: «Al mar no le importa lo valiente que seas, lobito», le dice Ivar a su hijo Knut, arrodillándose para mirarle directamente a los ojos azules. «Solo le importa si estás preparado».
-
-- 💡 **Impacto y contexto**: El padre y el hijo generados por IA se lanzan a interpretar «One Day Little Viking», un himno de sonido épico que también fue generado por IA, ante el público de un festival de música compuesto por personas generadas por IA, todas ellas blancas, por cierto.
+- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
 
 </details>
 
-🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)**
+🔗 **[Read full article on Dark Reading ↗](https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans)**
 
 ---
 
@@ -155,6 +147,7 @@ All previous editions are permanently preserved. Browse them here:
 
 | Issue | Date | Lead Headline | Topic |
 | :---: | :---: | :--- | :---: |
+| [#88](editions/2026/12/2026-12-15.md) | 2026-12-15 | [House Rules tees up full vote on NDAA, FISA renewal](https://cyberscoop.com/house-rules-committee-advances-ndaa-fisa-section-702-reauthorization/) | 🛡️ Cybersecurity |
 | [#87](editions/2026/12/2026-12-13.md) | 2026-12-13 | [China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phi...](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html) | 🛡️ Cybersecurity |
 | [#86](editions/2026/12/2026-12-12.md) | 2026-12-12 | [Ledger Urges Affected Users to Move Funds as Signing Flaw Risk...](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html) | 🛡️ Cybersecurity |
 | [#85](editions/2026/12/2026-12-11.md) | 2026-12-11 | [Trump memo directs agencies to improve security with AI ‘where...](https://fedscoop.com/trump-memo-agency-ai-security-threats-si/) | 🛡️ Cybersecurity |
@@ -169,9 +162,8 @@ All previous editions are permanently preserved. Browse them here:
 | [#76](editions/2026/12/2026-12-02.md) | 2026-12-02 | [Canada Spots AI Threats to Government Networks](https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks) | 🛡️ Cybersecurity |
 | [#75](editions/2026/11/2026-11-30.md) | 2026-11-30 | [The Importance of Open Source for Securing AI Workloads: KubeC...](https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026) | 🛡️ Cybersecurity |
 | [#74](editions/2026/11/2026-11-29.md) | 2026-11-29 | [Hackers Got Into the Air Force Cloud Computing System but Crit...](https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/) | 🛡️ Cybersecurity |
-| [#73](editions/2026/11/2026-11-28.md) | 2026-11-28 | [pCloud Password Manager Hit by Cyber Attack Involving Email Ad...](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html) | 🛡️ Cybersecurity |
 
-*... and 72 more archived editions in `/editions` directory.*
+*... and 73 more archived editions in `/editions` directory.*
 
 ---
 

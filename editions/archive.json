@@ -1449,5 +1449,22 @@
       "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
       "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
     ]
+  },
+  {
+    "edition": 88,
+    "date": "2026-12-15",
+    "rel_path": "editions/2026/12/2026-12-15.md",
+    "title_en": "House Rules tees up full vote on NDAA, FISA renewal",
+    "title_es": "El Comité de Reglas de la Cámara de Representantes prepara la votación completa sobre la NDAA y la renovación de la FISA",
+    "category": "cyber",
+    "source": "CyberScoop",
+    "lead_link": "https://cyberscoop.com/house-rules-committee-advances-ndaa-fisa-section-702-reauthorization/",
+    "story_links": [
+      "https://cyberscoop.com/house-rules-committee-advances-ndaa-fisa-section-702-reauthorization/",
+      "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+      "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans"
+    ]
   }
 ]
