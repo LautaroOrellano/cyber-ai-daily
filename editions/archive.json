@@ -1471,17 +1471,17 @@
     "edition": 89,
     "date": "2026-12-16",
     "rel_path": "editions/2026/12/2026-12-16.md",
-    "title_en": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-    "title_es": "Los vínculos de Kryptos Logic con Intellexa revelan el alcance del ecosistema del «spyware»",
+    "title_en": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+    "title_es": "Alemania envía alertas de seguridad a los dispositivos Android infectados por Keenadu utilizando la propia puerta trasera",
     "category": "cyber",
-    "source": "Dark Reading",
-    "lead_link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+    "source": "The Hacker News",
+    "lead_link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
     "story_links": [
-      "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-      "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "https://fedscoop.com/ai-agents-banking-system-cybersecurity-risks-occ-fed-fdic/",
-      "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
+      "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/"
     ]
   }
 ]

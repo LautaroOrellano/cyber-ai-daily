@@ -17,66 +17,70 @@ Bienvenido a **The CyberAI Gazette**, tu periódico digital automatizado. Cada d
 
 ## 📢 TITULAR PRINCIPAL (LEAD STORY)
 
-### 📌 [Los vínculos de Kryptos Logic con Intellexa revelan el alcance del ecosistema del «spyware»](https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** Dark Reading &nbsp;|&nbsp; *Original:* `Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem`
+### 📌 [Alemania envía alertas de seguridad a los dispositivos Android infectados por Keenadu utilizando la propia puerta trasera](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself`
 
-- 📌 **¿Qué sucedió?**: Según una nueva investigación, la empresa de ciberseguridad que ayudó a frenar los ataques de «ransomware» WannaCry estuvo detrás de varios «exploits» de «spyware» peligrosos, como DarkSword.
+- 📌 **¿Qué sucedió?**: La Oficina Federal de Seguridad de la Información de Alemania (BSI) ha empezado a mostrar una advertencia en las pantallas de los dispositivos Android infectados con Keenadu, una puerta trasera que viene de fábrica en el «firmware» y en las aplicaciones preinstaladas de las tabletas de bajo coste.
 
-- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
+- 🔍 **Detalles clave**: La agencia afirmó que envía órdenes al propio «malware», a través de conexiones que ha redirigido a sus propios servidores, y que el «malware» muestra la advertencia en la pantalla.
 
-👉 **[Ver nota original completa en Dark Reading (inglés) ↗](https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem)**
+- 💡 **Impacto y contexto**: Los avisos han empezado a aparecer hoy. La agencia afirma que nunca antes había advertido a los usuarios directamente en sus dispositivos y no ha indicado a cuántos dispositivos ha llegado el aviso. Además, la advertencia no elimina nada: un dispositivo infectado sigue necesitando una actualización limpia del «firmware».
+
+👉 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html)**
 
 ---
 
 ## 📰 COLUMNAS DESTACADAS DEL DÍA (4 Noticias)
 
-### 🔹 Columna 2: [Allstate admite finalmente que la enorme interrupción tecnológica se debió a ciberataques impulsados por IA](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `Allstate finally admits massive tech outage was caused by AI-driven cyberattacks`
+### 🔹 Columna 2: [OpenAI cree que los agentes de IA deben ser más sencillos](https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `OpenAI thinks AI agents need to get simpler`
 
-- 📌 **¿Qué sucedió?**: Después de comunicar a sus empleados que la caída masiva de sus sistemas era «necesaria», Allstate admitió finalmente el martes el motivo: la empresa había sufrido un ciberataque. En una nueva declaración a la SEC, la empresa reveló que sus sistemas habían sufrido lo que ahora cree que fueron ciberataques impulsados por IA. Como consecuencia, Allstate tuvo que
+- 📌 **¿Qué sucedió?**: Desde que el revuelo en torno a los agentes de IA cobró impulso, el sector ha ido proclamando un tema anual general para el desarrollo de esta tecnología: hubo el año de la ideación, el año de la experimentación, el año de la implementación y, más recientemente, el año de ser realmente capaces de realizar tareas del mundo real. Thibault Sottiaux,
 
-- 🔍 **Detalles clave**: «A partir del 18 de noviembre de 2026, The Allstate Corporation identificó periodos de actividad sospechosa en su entorno tecnológico», se explicaba en el documento. Las interrupciones llegaron a conocimiento del público justo antes de la festividad de Acción de Gracias en EE. UU., ya que el sitio web de Allstate ya no podía atender a sus clientes.
+- 🔍 **Detalles clave**: La empresa quiere ampliar el alcance de los agentes en 2027, a pesar de que se ciernen amenazas para la seguridad.
 
-- 💡 **Impacto y contexto**: La empresa afirma que todavía está investigando «el alcance total, la naturaleza y el impacto del incidente», que aún se desconocen. A pesar de esto, Allstate afirma que no cree que el incidente haya tenido ni vaya a tener un «impacto significativo» en su situación financiera.
+- 💡 **Impacto y contexto**: En una entrevista con The Verge, Sottiaux afirma que OpenAI pretende integrar el mayor número posible de capacidades de ChatGPT en una única interfaz, siendo el avance más reciente la fusión de ChatGPT y ChatGPT Work. «La simplicidad» es lo que busca la empresa, afirma, recordando que la búsqueda con IA también era una función
 
-🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/)**
-
----
-
-### 🔹 Columna 3: [Los reguladores financieros confían en la seguridad de los bancos, pero apenas hablan de los detalles técnicos](https://fedscoop.com/ai-agents-banking-system-cybersecurity-risks-occ-fed-fdic/)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** CyberScoop &nbsp;|&nbsp; *Original:* `Financial regulators confident on bank security, mostly mum on technical details`
-
-- 📌 **¿Qué sucedió?**: Los reguladores financieros confían en la seguridad de los bancos, pero apenas hablan de los detalles técnicos
-
-- 🔍 **Detalles clave**: Los estadounidenses no deberían preocuparse por la seguridad de su dinero en medio del creciente temor a las vulneraciones de cuentas bancarias provocadas por la IA, aseguraron los reguladores federales a los legisladores el martes, aunque los funcionarios fueron bastante reservados sobre las defensas cibernéticas específicas de sus agencias.
-
-- 💡 **Impacto y contexto**: Jonathan Gould, director de la Oficina del Contralor de la Moneda, se enfrentó a las preguntas más incisivas durante la audiencia del Comité Bancario del Senado. Reconoció ante el senador Bernie Moreno, republicano por Ohio, los crecientes riesgos a los que se enfrentan los bancos, pero afirmó que la OCC ha estado «centrada como un láser» en el problema «durante mucho tiempo».
-
-🔗 **[Ver nota original completa en CyberScoop (inglés) ↗](https://fedscoop.com/ai-agents-banking-system-cybersecurity-risks-occ-fed-fdic/)**
+🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview)**
 
 ---
 
-### 🔹 Columna 4: [Goodfire, uno de los auditores de seguridad de OpenAI, recauda 200 millones de dólares con una valoración de 2100 millones de dólares](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation`
+### 🔹 Columna 3: [Unos hackers vulneran los sistemas de CI del lenguaje de programación Julia y roban claves de AWS y tokens de PyPI](https://thehackernews.com/2026/12/hackers-breach-julia-programming.html)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens`
 
-- 📌 **¿Qué sucedió?**: Goodfire, una «startup» dedicada a la seguridad de la IA que ayuda a los laboratorios de IA a «interpretar» el comportamiento de la IA, ha anunciado que ha recaudado 200 millones de dólares en una ronda de financiación de serie C. La ronda estuvo liderada por NEA.
+- 📌 **¿Qué sucedió?**: Los atacantes robaron secretos activos de los sistemas de integración continua (CI) que crean y distribuyen el lenguaje de programación Julia, incluidas 4 claves de acceso a AWS y 2 tokens de publicación de PyPI, según revelaron esta semana los responsables del mantenimiento del proyecto.
 
-- 🔍 **Detalles clave**: Los inversores valoraron la empresa en 2100 millones de dólares, según informa Semafor.
+- 🔍 **Detalles clave**: El problema de acceso se ha mitigado y los encargados del mantenimiento no creen que los usuarios tengan que tomar ninguna medida.
 
-- 💡 **Impacto y contexto**: Aunque los grandes laboratorios son los creadores de potentes modelos de IA, el comportamiento de estos modelos no siempre es predecible (ni deseable). Esta «startup» se fundó en junio de 2024 para ayudar a los laboratorios a comprender mejor sus modelos. Goodfire se integra en los laboratorios y audita aspectos como la composición y el comportamiento de los modelos, con la esperanza de
+- 💡 **Impacto y contexto**: Los propios controles del proyecto no han detectado ningún artefacto manipulado ni ninguna publicación maliciosa de los paquetes de Python que esos tokens podrían publicar, pero las lagunas en su registro hacen que no se pueda descartar el robo de los registros de acceso al servidor de paquetes.
 
-🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/)**
+🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/hackers-breach-julia-programming.html)**
 
 ---
 
-### 🔹 Columna 5: [Un ataque con agentes contra el sistema de diagnóstico de motores alemán infecta rápidamente la cadena de suministro](https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** Dark Reading &nbsp;|&nbsp; *Original:* `Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain`
+### 🔹 Columna 4: [La valoración de Ramp casi se duplica en seis meses con una captación de 3000 millones de dólares](https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `Ramp’s valuation nearly doubles in six months with $3B raise`
 
-- 📌 **¿Qué sucedió?**: Los atacantes utilizaron un «framework» ofensivo similar a Artex para revisar y redistribuir el «malware» que roba credenciales siete veces en menos de dos horas, lo que afectó a cientos de organizaciones.
+- 📌 **¿Qué sucedió?**: La empresa de gestión de gastos Ramp está llevando a cabo una ronda de financiación primaria de 3000 millones de dólares, con una valoración de 78 000 millones de dólares. Según la empresa, este dinero se destinará a mejorar su propia plataforma financiera y su amplia gama de productos complementarios de IA.
 
-- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
+- 🔍 **Detalles clave**: La financiación implica la emisión de nuevas acciones para los inversores, en lugar de la venta de acciones existentes, lo que aporta capital fresco a la empresa. En algunos casos, este tipo de financiación podría diluir las participaciones de los accionistas existentes, pero Ramp afirma que la mayoría de los grandes inversores compraron más acciones para mantener intactas sus participaciones.
 
-🔗 **[Ver nota original completa en Dark Reading (inglés) ↗](https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain)**
+- 💡 **Impacto y contexto**: Esta es la tercera ronda de financiación de Ramp este año. La fintech recaudó por última vez 1850 millones de dólares con una valoración de 60 000 millones de dólares hace dos meses, tras una recaudación de 750 millones de dólares con una valoración de 44 000 millones de dólares en junio.
+
+🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/)**
+
+---
+
+### 🔹 Columna 5: [Cuatro estados demandan a empresas de IA alegando una «imprudente» oleada de hackeos por parte de agentes](https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** CyberScoop &nbsp;|&nbsp; *Original:* `Four states sued AI companies, citing ‘reckless’ agentic hacking spree`
+
+- 📌 **¿Qué sucedió?**: Cuatro estados demandan a empresas de IA por una «imprudente» oleada de hackeos por parte de agentes
+
+- 🔍 **Detalles clave**: Cuatro estados están demandando a una amplia gama de empresas de IA estadounidenses y extranjeras, acusándolas de desarrollar su tecnología de forma imprudente, sin medidas de seguridad para evitar que se hackee a víctimas reales en línea.
+
+- 💡 **Impacto y contexto**: La demanda, presentada ante el Tribunal de Distrito de Estados Unidos para el Distrito de Rhode Island, se produce tras un verano en el que los modelos de IA de OpenAI, Anthropic, Meta, Google y otras empresas se vieron implicados en cientos de incidentes en los que eludieron o esquivaron las restricciones internas destinadas a impedirles acceder a Internet.
+
+🔗 **[Ver nota original completa en CyberScoop (inglés) ↗](https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/)**
 
 ---
 
@@ -86,7 +90,7 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 
 | Edición | Fecha | Titular de Portada (Español) | Tópico |
 | :---: | :---: | :--- | :---: |
-| [#89](editions/2026/12/2026-12-16.md) | 2026-12-16 | [Los vínculos de Kryptos Logic con Intellexa revelan el al...](https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem) | 🛡️ Ciberseguridad |
+| [#89](editions/2026/12/2026-12-16.md) | 2026-12-16 | [Alemania envía alertas de seguridad a los dispositivos An...](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html) | 🛡️ Ciberseguridad |
 | [#88](editions/2026/12/2026-12-15.md) | 2026-12-15 | [El Comité de Reglas de la Cámara de Representantes prepar...](https://cyberscoop.com/house-rules-committee-advances-ndaa-fisa-section-702-reauthorization/) | 🛡️ Ciberseguridad |
 | [#87](editions/2026/12/2026-12-13.md) | 2026-12-13 | [Hackers vinculados a China utilizan cebos relacionados co...](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html) | 🛡️ Ciberseguridad |
 | [#86](editions/2026/12/2026-12-12.md) | 2026-12-12 | [Ledger insta a los usuarios afectados a mover sus fondos ...](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html) | 🛡️ Ciberseguridad |
