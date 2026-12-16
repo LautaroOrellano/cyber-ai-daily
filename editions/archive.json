@@ -1466,5 +1466,22 @@
       "https://huggingface.co/blog/ibm-research/programmatic-inference",
       "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans"
     ]
+  },
+  {
+    "edition": 89,
+    "date": "2026-12-16",
+    "rel_path": "editions/2026/12/2026-12-16.md",
+    "title_en": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+    "title_es": "Los vínculos de Kryptos Logic con Intellexa revelan el alcance del ecosistema del «spyware»",
+    "category": "cyber",
+    "source": "Dark Reading",
+    "lead_link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+    "story_links": [
+      "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+      "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "https://fedscoop.com/ai-agents-banking-system-cybersecurity-risks-occ-fed-fdic/",
+      "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
+    ]
   }
 ]

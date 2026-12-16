@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Crónicas Diarias de Inteligencia Artificial, Hackeos y Ciberseguridad*
 
-> **📅 Edición de Hoy: N° 88** — *Martes, 15 de Diciembre de 2026*
+> **📅 Edición de Hoy: N° 89** — *Miércoles, 16 de Diciembre de 2026*
 >
 > 🌐 **Idioma:** **Español** &nbsp;|&nbsp; [🇺🇸 Read in English (README.md)](README.md)
 
-![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_88-black?style=for-the-badge)
+![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_89-black?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/Idioma-Espa%C3%B1ol-yellow?style=for-the-badge)
 ![Noticias](https://img.shields.io/badge/Noticias-5_Diarias-blue?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,66 +17,66 @@ Bienvenido a **The CyberAI Gazette**, tu periódico digital automatizado. Cada d
 
 ## 📢 TITULAR PRINCIPAL (LEAD STORY)
 
-### 📌 [El Comité de Reglas de la Cámara de Representantes prepara la votación completa sobre la NDAA y la renovación de la FISA](https://cyberscoop.com/house-rules-committee-advances-ndaa-fisa-section-702-reauthorization/)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** CyberScoop &nbsp;|&nbsp; *Original:* `House Rules tees up full vote on NDAA, FISA renewal`
+### 📌 [Los vínculos de Kryptos Logic con Intellexa revelan el alcance del ecosistema del «spyware»](https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** Dark Reading &nbsp;|&nbsp; *Original:* `Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem`
 
-- 📌 **¿Qué sucedió?**: El lunes, la Comisión de Reglamento de la Cámara de Representantes aprobó proyectos de ley para volver a autorizar el gasto en defensa y las facultades de espionaje del Gobierno en virtud del artículo 702 de la Ley de Vigilancia de la Inteligencia Extranjera.
+- 📌 **¿Qué sucedió?**: Según una nueva investigación, la empresa de ciberseguridad que ayudó a frenar los ataques de «ransomware» WannaCry estuvo detrás de varios «exploits» de «spyware» peligrosos, como DarkSword.
 
-- 🔍 **Detalles clave**: El comité aprobó ambos proyectos de ley a pesar de la oposición de los demócratas, que pretendían introducir cambios en ambos.
+- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
 
-- 💡 **Impacto y contexto**: La Ley de Autorización de Defensa Nacional se ha convertido en uno de los principales instrumentos del Congreso para la legislación en materia de ciberseguridad en los últimos años. La versión de este año incluye disposiciones que alinean los planes de migración al cifrado poscuántico del Pentágono con los plazos de una reciente orden ejecutiva de la Casa Blanca, estableciendo un programa piloto del Ejército
-
-👉 **[Ver nota original completa en CyberScoop (inglés) ↗](https://cyberscoop.com/house-rules-committee-advances-ndaa-fisa-section-702-reauthorization/)**
+👉 **[Ver nota original completa en Dark Reading (inglés) ↗](https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem)**
 
 ---
 
 ## 📰 COLUMNAS DESTACADAS DEL DÍA (4 Noticias)
 
-### 🔹 Columna 2: [Oracle se mofa de los escépticos de la IA y afirma que su desarrollo de IA está «totalmente financiado» hasta 2030.](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out`
+### 🔹 Columna 2: [Allstate admite finalmente que la enorme interrupción tecnológica se debió a ciberataques impulsados por IA](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `Allstate finally admits massive tech outage was caused by AI-driven cyberattacks`
 
-- 📌 **¿Qué sucedió?**: El lunes, Oracle hizo todo lo posible por tranquilizar a los inversores de que sus enormes compromisos de desarrollo de IA no solo estaban bajo control, sino que estaban totalmente financiados hasta el ejercicio fiscal 2030.
+- 📌 **¿Qué sucedió?**: Después de comunicar a sus empleados que la caída masiva de sus sistemas era «necesaria», Allstate admitió finalmente el martes el motivo: la empresa había sufrido un ciberataque. En una nueva declaración a la SEC, la empresa reveló que sus sistemas habían sufrido lo que ahora cree que fueron ciberataques impulsados por IA. Como consecuencia, Allstate tuvo que
 
-- 🔍 **Detalles clave**: «Oracle confirma que cuenta con financiación suficiente para su ciclo de inversiones, desde el ejercicio fiscal 2027 hasta el ejercicio fiscal 2030, sin incluir la refinanciación de la deuda existente», afirmó la empresa. También anunció la finalización, antes de lo previsto, de su campus de centros de datos de IA a escala de gigavatios en Abilene, Texas.
+- 🔍 **Detalles clave**: «A partir del 18 de noviembre de 2026, The Allstate Corporation identificó periodos de actividad sospechosa en su entorno tecnológico», se explicaba en el documento. Las interrupciones llegaron a conocimiento del público justo antes de la festividad de Acción de Gracias en EE. UU., ya que el sitio web de Allstate ya no podía atender a sus clientes.
 
-- 💡 **Impacto y contexto**: Pero si se analizan más de cerca sus beneficios, se observa una cifra a la que probablemente se referirán los pronosticadores de la burbuja de la IA.
+- 💡 **Impacto y contexto**: La empresa afirma que todavía está investigando «el alcance total, la naturaleza y el impacto del incidente», que aún se desconocen. A pesar de esto, Allstate afirma que no cree que el incidente haya tenido ni vaya a tener un «impacto significativo» en su situación financiera.
 
-🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/)**
+🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/)**
 
 ---
 
-### 🔹 Columna 3: [Organismos gubernamentales de EE. UU. afectados por ataques de NemesIIS impulsados por IA](https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** Dark Reading &nbsp;|&nbsp; *Original:* `US Government Agencies Hit by AI-Driven NemesIIS Attacks`
+### 🔹 Columna 3: [Los reguladores financieros confían en la seguridad de los bancos, pero apenas hablan de los detalles técnicos](https://fedscoop.com/ai-agents-banking-system-cybersecurity-risks-occ-fed-fdic/)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** CyberScoop &nbsp;|&nbsp; *Original:* `Financial regulators confident on bank security, mostly mum on technical details`
 
-- 📌 **¿Qué sucedió?**: La campaña, impulsada por el «framework» de pruebas de penetración Artex, es una de las varias que se han centrado en la vulnerabilidad crítica de Microsoft en los últimos días.
+- 📌 **¿Qué sucedió?**: Los reguladores financieros confían en la seguridad de los bancos, pero apenas hablan de los detalles técnicos
+
+- 🔍 **Detalles clave**: Los estadounidenses no deberían preocuparse por la seguridad de su dinero en medio del creciente temor a las vulneraciones de cuentas bancarias provocadas por la IA, aseguraron los reguladores federales a los legisladores el martes, aunque los funcionarios fueron bastante reservados sobre las defensas cibernéticas específicas de sus agencias.
+
+- 💡 **Impacto y contexto**: Jonathan Gould, director de la Oficina del Contralor de la Moneda, se enfrentó a las preguntas más incisivas durante la audiencia del Comité Bancario del Senado. Reconoció ante el senador Bernie Moreno, republicano por Ohio, los crecientes riesgos a los que se enfrentan los bancos, pero afirmó que la OCC ha estado «centrada como un láser» en el problema «durante mucho tiempo».
+
+🔗 **[Ver nota original completa en CyberScoop (inglés) ↗](https://fedscoop.com/ai-agents-banking-system-cybersecurity-risks-occ-fed-fdic/)**
+
+---
+
+### 🔹 Columna 4: [Goodfire, uno de los auditores de seguridad de OpenAI, recauda 200 millones de dólares con una valoración de 2100 millones de dólares](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation`
+
+- 📌 **¿Qué sucedió?**: Goodfire, una «startup» dedicada a la seguridad de la IA que ayuda a los laboratorios de IA a «interpretar» el comportamiento de la IA, ha anunciado que ha recaudado 200 millones de dólares en una ronda de financiación de serie C. La ronda estuvo liderada por NEA.
+
+- 🔍 **Detalles clave**: Los inversores valoraron la empresa en 2100 millones de dólares, según informa Semafor.
+
+- 💡 **Impacto y contexto**: Aunque los grandes laboratorios son los creadores de potentes modelos de IA, el comportamiento de estos modelos no siempre es predecible (ni deseable). Esta «startup» se fundó en junio de 2024 para ayudar a los laboratorios a comprender mejor sus modelos. Goodfire se integra en los laboratorios y audita aspectos como la composición y el comportamiento de los modelos, con la esperanza de
+
+🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/)**
+
+---
+
+### 🔹 Columna 5: [Un ataque con agentes contra el sistema de diagnóstico de motores alemán infecta rápidamente la cadena de suministro](https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** Dark Reading &nbsp;|&nbsp; *Original:* `Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain`
+
+- 📌 **¿Qué sucedió?**: Los atacantes utilizaron un «framework» ofensivo similar a Artex para revisar y redistribuir el «malware» que roba credenciales siete veces en menos de dos horas, lo que afectó a cientos de organizaciones.
 
 - 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
 
-🔗 **[Ver nota original completa en Dark Reading (inglés) ↗](https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks)**
-
----
-
-### 🔹 Columna 4: [Inferencia programática: compilación de solicitudes en programas autoverificables](https://huggingface.co/blog/ibm-research/programmatic-inference)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** Hugging Face Blog &nbsp;|&nbsp; *Original:* `Programmatic Inference: Compiling Requests into Self-Verifying Programs`
-
-- 📌 **¿Qué sucedió?**: Inferencia programática: compilación de solicitudes en programas autoverificables
-
-- 🔍 **Detalles clave**: Un modelo de lenguaje puede captar correctamente el contenido de una solicitud y, aun así, pasar por alto un requisito verificable. Por ejemplo, una oración puede superar un límite de palabras, los elementos pueden aparecer en el orden incorrecto o un total puede no coincidir con los valores de una tabla. Detectar y corregir estos errores es tarea de la aplicación o del entorno del agente,
-
-- 💡 **Impacto y contexto**: En IBM Research, creamos la Inferencia Programática (ProgInf) para abordar este problema (Figura 1). Consta de dos partes: un generador de programas que escribe un programa Python específico para cada solicitud y un ejecutor que responde a las llamadas al modelo del programa. Demostramos este enfoque con Granite 4.1: el generador se entrena utilizando un
-
-🔗 **[Ver nota original completa en Hugging Face Blog (inglés) ↗](https://huggingface.co/blog/ibm-research/programmatic-inference)**
-
----
-
-### 🔹 Columna 5: [StormBamboo aprovecha la catástrofe de Nepal para suplantar la identidad de tibetanos](https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** Dark Reading &nbsp;|&nbsp; *Original:* `StormBamboo Uses Nepali Disaster to Phish Tibetans`
-
-- 📌 **¿Qué sucedió?**: El grupo vinculado a China aprovechó las mortíferas inundaciones de Nepal y el Tíbet en correos electrónicos de «spear-phishing», desplegando una cadena de «malware» que instala el implante Sliver C2 en objetivos tibetanos.
-
-- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
-
-🔗 **[Ver nota original completa en Dark Reading (inglés) ↗](https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans)**
+🔗 **[Ver nota original completa en Dark Reading (inglés) ↗](https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain)**
 
 ---
 
@@ -86,6 +86,7 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 
 | Edición | Fecha | Titular de Portada (Español) | Tópico |
 | :---: | :---: | :--- | :---: |
+| [#89](editions/2026/12/2026-12-16.md) | 2026-12-16 | [Los vínculos de Kryptos Logic con Intellexa revelan el al...](https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem) | 🛡️ Ciberseguridad |
 | [#88](editions/2026/12/2026-12-15.md) | 2026-12-15 | [El Comité de Reglas de la Cámara de Representantes prepar...](https://cyberscoop.com/house-rules-committee-advances-ndaa-fisa-section-702-reauthorization/) | 🛡️ Ciberseguridad |
 | [#87](editions/2026/12/2026-12-13.md) | 2026-12-13 | [Hackers vinculados a China utilizan cebos relacionados co...](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html) | 🛡️ Ciberseguridad |
 | [#86](editions/2026/12/2026-12-12.md) | 2026-12-12 | [Ledger insta a los usuarios afectados a mover sus fondos ...](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html) | 🛡️ Ciberseguridad |
@@ -100,9 +101,8 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 | [#77](editions/2026/12/2026-12-03.md) | 2026-12-03 | [La NSA insta a una migración poscuántica inmediata tras u...](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html) | 🛡️ Ciberseguridad |
 | [#76](editions/2026/12/2026-12-02.md) | 2026-12-02 | [Canada Spots AI Threats to Government Networks](https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks) | 🛡️ Ciberseguridad |
 | [#75](editions/2026/11/2026-11-30.md) | 2026-11-30 | [La importancia del código abierto para proteger las carga...](https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026) | 🛡️ Ciberseguridad |
-| [#74](editions/2026/11/2026-11-29.md) | 2026-11-29 | [Unos hackers accedieron al sistema de computación en la n...](https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/) | 🛡️ Ciberseguridad |
 
-*... y 73 ediciones más en la carpeta `/editions`.*
+*... y 74 ediciones más en la carpeta `/editions`.*
 
 ---
 
