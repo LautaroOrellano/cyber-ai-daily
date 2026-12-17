@@ -1483,5 +1483,22 @@
       "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
       "https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/"
     ]
+  },
+  {
+    "edition": 90,
+    "date": "2026-12-17",
+    "rel_path": "editions/2026/12/2026-12-17.md",
+    "title_en": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+    "title_es": "Los hackers abusan de las CDN de jsDelivr y Lowe's para desplegar skimmers de tarjetas de pago WebRTC",
+    "category": "cyber",
+    "source": "The Hacker News",
+    "lead_link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+    "story_links": [
+      "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+      "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+      "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+      "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
+    ]
   }
 ]

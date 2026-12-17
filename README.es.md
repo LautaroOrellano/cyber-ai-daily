@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Crónicas Diarias de Inteligencia Artificial, Hackeos y Ciberseguridad*
 
-> **📅 Edición de Hoy: N° 89** — *Miércoles, 16 de Diciembre de 2026*
+> **📅 Edición de Hoy: N° 90** — *Jueves, 17 de Diciembre de 2026*
 >
 > 🌐 **Idioma:** **Español** &nbsp;|&nbsp; [🇺🇸 Read in English (README.md)](README.md)
 
-![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_89-black?style=for-the-badge)
+![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_90-black?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/Idioma-Espa%C3%B1ol-yellow?style=for-the-badge)
 ![Noticias](https://img.shields.io/badge/Noticias-5_Diarias-blue?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,70 +17,70 @@ Bienvenido a **The CyberAI Gazette**, tu periódico digital automatizado. Cada d
 
 ## 📢 TITULAR PRINCIPAL (LEAD STORY)
 
-### 📌 [Alemania envía alertas de seguridad a los dispositivos Android infectados por Keenadu utilizando la propia puerta trasera](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself`
+### 📌 [Los hackers abusan de las CDN de jsDelivr y Lowe's para desplegar skimmers de tarjetas de pago WebRTC](https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers`
 
-- 📌 **¿Qué sucedió?**: La Oficina Federal de Seguridad de la Información de Alemania (BSI) ha empezado a mostrar una advertencia en las pantallas de los dispositivos Android infectados con Keenadu, una puerta trasera que viene de fábrica en el «firmware» y en las aplicaciones preinstaladas de las tabletas de bajo coste.
+- 📌 **¿Qué sucedió?**: Unos investigadores de ciberseguridad han revelado detalles sobre un malware skimmer basado en WebRTC presente en ocho sitios web que abusa de la red de distribución de contenidos (CDN) jsDelivr.
 
-- 🔍 **Detalles clave**: La agencia afirmó que envía órdenes al propio «malware», a través de conexiones que ha redirigido a sus propios servidores, y que el «malware» muestra la advertencia en la pantalla.
+- 🔍 **Detalles clave**: «Proporciona código JavaScript malicioso desde la CDN auténtica de jsDelivr, disfrazado de Vue, jQuery y Bootstrap», afirmó Or Sahar, investigador de seguridad de Reflectiz. «El cargador abre un canal de datos WebRTC en el puerto UDP 40000 y ejecuta el código que recibe con eval».
 
-- 💡 **Impacto y contexto**: Los avisos han empezado a aparecer hoy. La agencia afirma que nunca antes había advertido a los usuarios directamente en sus dispositivos y no ha indicado a cuántos dispositivos ha llegado el aviso. Además, la advertencia no elimina nada: un dispositivo infectado sigue necesitando una actualización limpia del «firmware».
+- 💡 **Impacto y contexto**: La actividad se asemeja a una campaña llamada PaperCut, de la que Guardio informó a finales del mes pasado, en la que unos 80 sitios web de periódicos estadounidenses, incluidos el Boston Herald, el Denver Post y el New York Daily News, fueron objeto de ataques a través de un formulario de pago compartido alojado por el procesador de pagos Payway.
 
-👉 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html)**
+👉 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html)**
 
 ---
 
 ## 📰 COLUMNAS DESTACADAS DEL DÍA (4 Noticias)
 
-### 🔹 Columna 2: [OpenAI cree que los agentes de IA deben ser más sencillos](https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `OpenAI thinks AI agents need to get simpler`
+### 🔹 Columna 2: [¿Quién es responsable de lo que un agente de IA hace con tu dinero? Nadie lo sabe con certeza.](https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `Who’s responsible for what an AI agent does with your money? No one’s sure`
 
-- 📌 **¿Qué sucedió?**: Desde que el revuelo en torno a los agentes de IA cobró impulso, el sector ha ido proclamando un tema anual general para el desarrollo de esta tecnología: hubo el año de la ideación, el año de la experimentación, el año de la implementación y, más recientemente, el año de ser realmente capaces de realizar tareas del mundo real. Thibault Sottiaux,
+- 📌 **¿Qué sucedió?**: En los últimos meses, entidades financieras como Citibank, Bank of America y JPMorgan Chase han advertido a sus clientes: «Si le dais acceso a vuestra cuenta a un agente de IA, no vengáis a llorarnos».
 
-- 🔍 **Detalles clave**: La empresa quiere ampliar el alcance de los agentes en 2027, a pesar de que se ciernen amenazas para la seguridad.
+- 🔍 **Detalles clave**: ¿Quién es responsable de lo que un agente de IA hace con tu dinero? Nadie lo sabe a ciencia cierta.
 
-- 💡 **Impacto y contexto**: En una entrevista con The Verge, Sottiaux afirma que OpenAI pretende integrar el mayor número posible de capacidades de ChatGPT en una única interfaz, siendo el avance más reciente la fusión de ChatGPT y ChatGPT Work. «La simplicidad» es lo que busca la empresa, afirma, recordando que la búsqueda con IA también era una función
+- 💡 **Impacto y contexto**: Millones de personas tienen acceso a agentes de IA que actúan en nombre de usuarios humanos. La ley no establece a quién culpar cuando las cosas van mal.
 
-🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview)**
-
----
-
-### 🔹 Columna 3: [Unos hackers vulneran los sistemas de CI del lenguaje de programación Julia y roban claves de AWS y tokens de PyPI](https://thehackernews.com/2026/12/hackers-breach-julia-programming.html)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens`
-
-- 📌 **¿Qué sucedió?**: Los atacantes robaron secretos activos de los sistemas de integración continua (CI) que crean y distribuyen el lenguaje de programación Julia, incluidas 4 claves de acceso a AWS y 2 tokens de publicación de PyPI, según revelaron esta semana los responsables del mantenimiento del proyecto.
-
-- 🔍 **Detalles clave**: El problema de acceso se ha mitigado y los encargados del mantenimiento no creen que los usuarios tengan que tomar ninguna medida.
-
-- 💡 **Impacto y contexto**: Los propios controles del proyecto no han detectado ningún artefacto manipulado ni ninguna publicación maliciosa de los paquetes de Python que esos tokens podrían publicar, pero las lagunas en su registro hacen que no se pueda descartar el robo de los registros de acceso al servidor de paquetes.
-
-🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/hackers-breach-julia-programming.html)**
+🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law)**
 
 ---
 
-### 🔹 Columna 4: [La valoración de Ramp casi se duplica en seis meses con una captación de 3000 millones de dólares](https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `Ramp’s valuation nearly doubles in six months with $3B raise`
+### 🔹 Columna 3: [Cuando los atacantes se mueven a la velocidad de las máquinas: 7 predicciones sobre la ciberseguridad para 2027](https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027`
 
-- 📌 **¿Qué sucedió?**: La empresa de gestión de gastos Ramp está llevando a cabo una ronda de financiación primaria de 3000 millones de dólares, con una valoración de 78 000 millones de dólares. Según la empresa, este dinero se destinará a mejorar su propia plataforma financiera y su amplia gama de productos complementarios de IA.
+- 📌 **¿Qué sucedió?**: Los sistemas de IA son cada vez mejores a la hora de encontrar y explotar fallos de software, lo que está transformando el mundo de la ciberseguridad de una forma que no había visto en mis treinta años en el sector. Aunque se trata de un importante motivo de preocupación, también resulta tremendamente apasionante y ofrece numerosas oportunidades.
 
-- 🔍 **Detalles clave**: La financiación implica la emisión de nuevas acciones para los inversores, en lugar de la venta de acciones existentes, lo que aporta capital fresco a la empresa. En algunos casos, este tipo de financiación podría diluir las participaciones de los accionistas existentes, pero Ramp afirma que la mayoría de los grandes inversores compraron más acciones para mantener intactas sus participaciones.
+- 🔍 **Detalles clave**: El 9 de diciembre, la CISA añadió seis vulnerabilidades a su Catálogo de vulnerabilidades explotadas conocidas basándose en pruebas de explotación activa, y ese mismo día el Internet Storm Center de SANS informó de que ya estaba circulando el código de «exploit» para una vulnerabilidad de Microsoft IIS recientemente parcheada, NemesIIS, un día después de que se publicara el parche.
 
-- 💡 **Impacto y contexto**: Esta es la tercera ronda de financiación de Ramp este año. La fintech recaudó por última vez 1850 millones de dólares con una valoración de 60 000 millones de dólares hace dos meses, tras una recaudación de 750 millones de dólares con una valoración de 44 000 millones de dólares en junio.
+- 💡 **Impacto y contexto**: De cara a 2027, esto plantea interrogantes sobre cómo se evalúan las organizaciones a sí mismas, cómo clasifican los riesgos, con qué rapidez responden, quién tiene autoridad para actuar, qué recursos estarán disponibles, cómo aprenden el trabajo las nuevas incorporaciones y qué sucede cuando intervienen agentes autónomos. Las siguientes predicciones abordan cada una de estas cuestiones por separado.
 
-🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/)**
+🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html)**
 
 ---
 
-### 🔹 Columna 5: [Cuatro estados demandan a empresas de IA alegando una «imprudente» oleada de hackeos por parte de agentes](https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** CyberScoop &nbsp;|&nbsp; *Original:* `Four states sued AI companies, citing ‘reckless’ agentic hacking spree`
+### 🔹 Columna 4: [Conoce a los creadores nigerianos que publican cotilleos falsos sobre famosos generados por IA para conseguir clics por rabia](https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** Wired AI &nbsp;|&nbsp; *Original:* `Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks`
 
-- 📌 **¿Qué sucedió?**: Cuatro estados demandan a empresas de IA por una «imprudente» oleada de hackeos por parte de agentes
+- 📌 **¿Qué sucedió?**: Hace unos meses, Jimmy, de 23 años, estaba a punto de empezar su quinto curso en la escuela de enfermería cuando se conectó a X y se unió a un Espacio al azar, la función de chat en directo de la plataforma. En medio de la cacofonía de voces, alguien empezó a hablar de una nueva forma de ganar dinero: publicando historias falsas sobre cotilleos de famosos en X.
 
-- 🔍 **Detalles clave**: Cuatro estados están demandando a una amplia gama de empresas de IA estadounidenses y extranjeras, acusándolas de desarrollar su tecnología de forma imprudente, sin medidas de seguridad para evitar que se hackee a víctimas reales en línea.
+- 🔍 **Detalles clave**: Jimmy estaba intrigado. El estudiante de Enfermería de Nigeria, que solicitó que no se revelara su nombre real debido a la dudosa ética de sus actividades, tenía dificultades para llegar a fin de mes. Dice que su madre le enviaba cada vez menos dinero para la matrícula y que ni siquiera podía permitirse pagar las tasas de inscripción para su examen de habilitación.
 
-- 💡 **Impacto y contexto**: La demanda, presentada ante el Tribunal de Distrito de Estados Unidos para el Distrito de Rhode Island, se produce tras un verano en el que los modelos de IA de OpenAI, Anthropic, Meta, Google y otras empresas se vieron implicados en cientos de incidentes en los que eludieron o esquivaron las restricciones internas destinadas a impedirles acceder a Internet.
+- 💡 **Impacto y contexto**: En el pasado, Jimmy había utilizado su cuenta de X para publicar fragmentos de películas y series de televisión populares, que solían hacerse virales. Pero se sintió frustrado cuando empezó a recibir avisos por infracción de derechos de autor de la plataforma y pensó que podría hacerse más viral con contenido original. Así que, durante los últimos meses, Jimmy ha estado usando otra
 
-🔗 **[Ver nota original completa en CyberScoop (inglés) ↗](https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/)**
+🔗 **[Ver nota original completa en Wired AI (inglés) ↗](https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/)**
+
+---
+
+### 🔹 Columna 5: [Según se informa, el Departamento de Justicia de EE. UU. ha sido víctima de un ataque informático a través de la vulnerabilidad NemesIIS](https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** SecurityWeek &nbsp;|&nbsp; *Original:* `US Justice Department Reportedly Hacked via NemesIIS Vulnerability`
+
+- 📌 **¿Qué sucedió?**: El Departamento de Justicia de Estados Unidos (DOJ) confirmó el miércoles que había sufrido un ciberataque. Según se informa, el incidente implicó la explotación de la vulnerabilidad NemesIIS, parcheada recientemente.
+
+- 🔍 **Detalles clave**: «El incidente que se produjo afectó a un sistema heredado que se estaba retirando del servicio. Se ha desconectado», afirmó el Departamento de Justicia en un comunicado a los medios de comunicación.
+
+- 💡 **Impacto y contexto**: Se está llevando a cabo una investigación, pero el departamento no ha informado de ninguna interrupción significativa del servicio ni ha confirmado el vector de ataque o el robo de datos.
+
+🔗 **[Ver nota original completa en SecurityWeek (inglés) ↗](https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/)**
 
 ---
 
@@ -90,6 +90,7 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 
 | Edición | Fecha | Titular de Portada (Español) | Tópico |
 | :---: | :---: | :--- | :---: |
+| [#90](editions/2026/12/2026-12-17.md) | 2026-12-17 | [Los hackers abusan de las CDN de jsDelivr y Lowe's para d...](https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html) | 🛡️ Ciberseguridad |
 | [#89](editions/2026/12/2026-12-16.md) | 2026-12-16 | [Alemania envía alertas de seguridad a los dispositivos An...](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html) | 🛡️ Ciberseguridad |
 | [#88](editions/2026/12/2026-12-15.md) | 2026-12-15 | [El Comité de Reglas de la Cámara de Representantes prepar...](https://cyberscoop.com/house-rules-committee-advances-ndaa-fisa-section-702-reauthorization/) | 🛡️ Ciberseguridad |
 | [#87](editions/2026/12/2026-12-13.md) | 2026-12-13 | [Hackers vinculados a China utilizan cebos relacionados co...](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html) | 🛡️ Ciberseguridad |
@@ -104,9 +105,8 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 | [#78](editions/2026/12/2026-12-04.md) | 2026-12-04 | [¿Quién es responsable de los agentes de IA que funcionan ...](https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network) | 🛡️ Ciberseguridad |
 | [#77](editions/2026/12/2026-12-03.md) | 2026-12-03 | [La NSA insta a una migración poscuántica inmediata tras u...](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html) | 🛡️ Ciberseguridad |
 | [#76](editions/2026/12/2026-12-02.md) | 2026-12-02 | [Canada Spots AI Threats to Government Networks](https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks) | 🛡️ Ciberseguridad |
-| [#75](editions/2026/11/2026-11-30.md) | 2026-11-30 | [La importancia del código abierto para proteger las carga...](https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026) | 🛡️ Ciberseguridad |
 
-*... y 74 ediciones más en la carpeta `/editions`.*
+*... y 75 ediciones más en la carpeta `/editions`.*
 
 ---
 
