@@ -1500,5 +1500,22 @@
       "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
       "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
     ]
+  },
+  {
+    "edition": 91,
+    "date": "2026-12-18",
+    "rel_path": "editions/2026/12/2026-12-18.md",
+    "title_en": "Microsoft Security Scan Triggered Major Azure Outage",
+    "title_es": "Microsoft Security Scan Triggered Major Azure Outage",
+    "category": "cyber",
+    "source": "SecurityWeek",
+    "lead_link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+    "story_links": [
+      "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+      "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+      "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+      "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+    ]
   }
 ]

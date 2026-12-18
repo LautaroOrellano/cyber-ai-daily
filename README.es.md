@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Crónicas Diarias de Inteligencia Artificial, Hackeos y Ciberseguridad*
 
-> **📅 Edición de Hoy: N° 90** — *Jueves, 17 de Diciembre de 2026*
+> **📅 Edición de Hoy: N° 91** — *Viernes, 18 de Diciembre de 2026*
 >
 > 🌐 **Idioma:** **Español** &nbsp;|&nbsp; [🇺🇸 Read in English (README.md)](README.md)
 
-![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_90-black?style=for-the-badge)
+![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_91-black?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/Idioma-Espa%C3%B1ol-yellow?style=for-the-badge)
 ![Noticias](https://img.shields.io/badge/Noticias-5_Diarias-blue?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,70 +17,70 @@ Bienvenido a **The CyberAI Gazette**, tu periódico digital automatizado. Cada d
 
 ## 📢 TITULAR PRINCIPAL (LEAD STORY)
 
-### 📌 [Los hackers abusan de las CDN de jsDelivr y Lowe's para desplegar skimmers de tarjetas de pago WebRTC](https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers`
+### 📌 [Microsoft Security Scan Triggered Major Azure Outage](https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** SecurityWeek &nbsp;|&nbsp; *Original:* `Microsoft Security Scan Triggered Major Azure Outage`
 
-- 📌 **¿Qué sucedió?**: Unos investigadores de ciberseguridad han revelado detalles sobre un malware skimmer basado en WebRTC presente en ocho sitios web que abusa de la red de distribución de contenidos (CDN) jsDelivr.
+- 📌 **¿Qué sucedió?**: The major outage that hit Azure on December 13-14 was triggered by an internal security scan, Microsoft revealed on Wednesday.
 
-- 🔍 **Detalles clave**: «Proporciona código JavaScript malicioso desde la CDN auténtica de jsDelivr, disfrazado de Vue, jQuery y Bootstrap», afirmó Or Sahar, investigador de seguridad de Reflectiz. «El cargador abre un canal de datos WebRTC en el puerto UDP 40000 y ejecuta el código que recibe con eval».
+- 🔍 **Detalles clave**: The problematic scan exposed a dormant bug in the Host Agent, which monitors and manages server health. Due to its failure, Azure automatically disabled affected storage servers to protect customer data.
 
-- 💡 **Impacto y contexto**: La actividad se asemeja a una campaña llamada PaperCut, de la que Guardio informó a finales del mes pasado, en la que unos 80 sitios web de periódicos estadounidenses, incluidos el Boston Herald, el Denver Post y el New York Daily News, fueron objeto de ataques a través de un formulario de pago compartido alojado por el procesador de pagos Payway.
+- 💡 **Impacto y contexto**: The disruption spanned multiple cloud regions and affected over two dozen services, including Key Vault, Kubernetes, DevOps, VMs, and databases. Customers experienced storage operation failures, performance degradation, and availability issues.
 
-👉 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html)**
+👉 **[Ver nota original completa en SecurityWeek (inglés) ↗](https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/)**
 
 ---
 
 ## 📰 COLUMNAS DESTACADAS DEL DÍA (4 Noticias)
 
-### 🔹 Columna 2: [¿Quién es responsable de lo que un agente de IA hace con tu dinero? Nadie lo sabe con certeza.](https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `Who’s responsible for what an AI agent does with your money? No one’s sure`
+### 🔹 Columna 2: [Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’](https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’`
 
-- 📌 **¿Qué sucedió?**: En los últimos meses, entidades financieras como Citibank, Bank of America y JPMorgan Chase han advertido a sus clientes: «Si le dais acceso a vuestra cuenta a un agente de IA, no vengáis a llorarnos».
+- 📌 **¿Qué sucedió?**: Anthropic says its Claude AI agents have generated “tens of thousands” of potential discoveries in biology. Now, the company needs human scientists to help test Claude’s “conjectures” out in the real world, and is offering up to $100 million in grants to encourage them to do so.
 
-- 🔍 **Detalles clave**: ¿Quién es responsable de lo que un agente de IA hace con tu dinero? Nadie lo sabe a ciencia cierta.
+- 🔍 **Detalles clave**: Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’
 
-- 💡 **Impacto y contexto**: Millones de personas tienen acceso a agentes de IA que actúan en nombre de usuarios humanos. La ley no establece a quién culpar cuando las cosas van mal.
+- 💡 **Impacto y contexto**: Anthropic’s program is offering up to $100 million for scientists to pursue Claude’s ‘conjectures.’
 
-🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law)**
-
----
-
-### 🔹 Columna 3: [Cuando los atacantes se mueven a la velocidad de las máquinas: 7 predicciones sobre la ciberseguridad para 2027](https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027`
-
-- 📌 **¿Qué sucedió?**: Los sistemas de IA son cada vez mejores a la hora de encontrar y explotar fallos de software, lo que está transformando el mundo de la ciberseguridad de una forma que no había visto en mis treinta años en el sector. Aunque se trata de un importante motivo de preocupación, también resulta tremendamente apasionante y ofrece numerosas oportunidades.
-
-- 🔍 **Detalles clave**: El 9 de diciembre, la CISA añadió seis vulnerabilidades a su Catálogo de vulnerabilidades explotadas conocidas basándose en pruebas de explotación activa, y ese mismo día el Internet Storm Center de SANS informó de que ya estaba circulando el código de «exploit» para una vulnerabilidad de Microsoft IIS recientemente parcheada, NemesIIS, un día después de que se publicara el parche.
-
-- 💡 **Impacto y contexto**: De cara a 2027, esto plantea interrogantes sobre cómo se evalúan las organizaciones a sí mismas, cómo clasifican los riesgos, con qué rapidez responden, quién tiene autoridad para actuar, qué recursos estarán disponibles, cómo aprenden el trabajo las nuevas incorporaciones y qué sucede cuando intervienen agentes autónomos. Las siguientes predicciones abordan cada una de estas cuestiones por separado.
-
-🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html)**
+🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses)**
 
 ---
 
-### 🔹 Columna 4: [Conoce a los creadores nigerianos que publican cotilleos falsos sobre famosos generados por IA para conseguir clics por rabia](https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** Wired AI &nbsp;|&nbsp; *Original:* `Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks`
+### 🔹 Columna 3: [Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks](https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** SecurityWeek &nbsp;|&nbsp; *Original:* `Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks`
 
-- 📌 **¿Qué sucedió?**: Hace unos meses, Jimmy, de 23 años, estaba a punto de empezar su quinto curso en la escuela de enfermería cuando se conectó a X y se unió a un Espacio al azar, la función de chat en directo de la plataforma. En medio de la cacofonía de voces, alguien empezó a hablar de una nueva forma de ganar dinero: publicando historias falsas sobre cotilleos de famosos en X.
+- 📌 **¿Qué sucedió?**: Palo Alto Networks on Thursday announced plans to acquire Clutch Security, an Israeli startup that helps enterprises find AI agents and secure their credentials.
 
-- 🔍 **Detalles clave**: Jimmy estaba intrigado. El estudiante de Enfermería de Nigeria, que solicitó que no se revelara su nombre real debido a la dudosa ética de sus actividades, tenía dificultades para llegar a fin de mes. Dice que su madre le enviaba cada vez menos dinero para la matrícula y que ni siquiera podía permitirse pagar las tasas de inscripción para su examen de habilitación.
+- 🔍 **Detalles clave**: Clutch’s platform locates AI agents running on endpoints, in SaaS apps, and in the cloud, and charts how each one links to human, agentic, and non-human identities. According to Palo Alto Networks, it can also stop identity threats in real time and govern these identities end to end.
 
-- 💡 **Impacto y contexto**: En el pasado, Jimmy había utilizado su cuenta de X para publicar fragmentos de películas y series de televisión populares, que solían hacerse virales. Pero se sintió frustrado cuando empezó a recibir avisos por infracción de derechos de autor de la plataforma y pensó que podría hacerse más viral con contenido original. Así que, durante los últimos meses, Jimmy ha estado usando otra
+- 💡 **Impacto y contexto**: Clutch’s Identity Lineage Graph helps security teams trace agents’ credentials to their origins, identify associated users, and determine where the credentials are used and what they can access.
 
-🔗 **[Ver nota original completa en Wired AI (inglés) ↗](https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/)**
+🔗 **[Ver nota original completa en SecurityWeek (inglés) ↗](https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/)**
 
 ---
 
-### 🔹 Columna 5: [Según se informa, el Departamento de Justicia de EE. UU. ha sido víctima de un ataque informático a través de la vulnerabilidad NemesIIS](https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** SecurityWeek &nbsp;|&nbsp; *Original:* `US Justice Department Reportedly Hacked via NemesIIS Vulnerability`
+### 🔹 Columna 4: [Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting](https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** Wired AI &nbsp;|&nbsp; *Original:* `Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting`
 
-- 📌 **¿Qué sucedió?**: El Departamento de Justicia de Estados Unidos (DOJ) confirmó el miércoles que había sufrido un ciberataque. Según se informa, el incidente implicó la explotación de la vulnerabilidad NemesIIS, parcheada recientemente.
+- 📌 **¿Qué sucedió?**: Mastering a new language is difficult. Trying to learn one through a program that seems increasingly cluttered with ads, tangential mini-games, and AI-generated content can be all the more frustrating, as critics of the language education app Duolingo have lately noted.
 
-- 🔍 **Detalles clave**: «El incidente que se produjo afectó a un sistema heredado que se estaba retirando del servicio. Se ha desconectado», afirmó el Departamento de Justicia en un comunicado a los medios de comunicación.
+- 🔍 **Detalles clave**: “Tried picking up Spanish again last month and spent more time watching ads than actually learning anything,” wrote one user on the subreddit r/duolingo earlier this year. “The whole thing feels like a mobile game that accidentally teaches you a few words between microtransactions.”
 
-- 💡 **Impacto y contexto**: Se está llevando a cabo una investigación, pero el departamento no ha informado de ninguna interrupción significativa del servicio ni ha confirmado el vector de ataque o el robo de datos.
+- 💡 **Impacto y contexto**: Another user griped that when using the free version of the app, they were constantly nagged to upgrade to a paid tier (either “Super” or “Max”). Many have said they finally quit Duolingo, or are on the brink of doing so, after lesson streaks that have lasted hundreds or thousands days because they were sick of what
 
-🔗 **[Ver nota original completa en SecurityWeek (inglés) ↗](https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/)**
+🔗 **[Ver nota original completa en Wired AI (inglés) ↗](https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/)**
+
+---
+
+### 🔹 Columna 5: [Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft](https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft`
+
+- 📌 **¿Qué sucedió?**: Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories.
+
+- 🔍 **Detalles clave**: LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those providers and issuing its own limited keys, called virtual keys, to callers.
+
+- 💡 **Impacto y contexto**: Two of the advisories are rated critical, at 9.9 and 9.8 out of 10. Releases 1.108.33, 1.112.9, 1.113.7 and 1.114.1 fix the full set.
+
+🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html)**
 
 ---
 
@@ -90,6 +90,7 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 
 | Edición | Fecha | Titular de Portada (Español) | Tópico |
 | :---: | :---: | :--- | :---: |
+| [#91](editions/2026/12/2026-12-18.md) | 2026-12-18 | [Microsoft Security Scan Triggered Major Azure Outage](https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/) | 🛡️ Ciberseguridad |
 | [#90](editions/2026/12/2026-12-17.md) | 2026-12-17 | [Los hackers abusan de las CDN de jsDelivr y Lowe's para d...](https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html) | 🛡️ Ciberseguridad |
 | [#89](editions/2026/12/2026-12-16.md) | 2026-12-16 | [Alemania envía alertas de seguridad a los dispositivos An...](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html) | 🛡️ Ciberseguridad |
 | [#88](editions/2026/12/2026-12-15.md) | 2026-12-15 | [El Comité de Reglas de la Cámara de Representantes prepar...](https://cyberscoop.com/house-rules-committee-advances-ndaa-fisa-section-702-reauthorization/) | 🛡️ Ciberseguridad |
@@ -104,9 +105,8 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 | [#79](editions/2026/12/2026-12-05.md) | 2026-12-05 | [Google Chrome dejará de confiar en las claves de CA P-256...](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html) | 🛡️ Ciberseguridad |
 | [#78](editions/2026/12/2026-12-04.md) | 2026-12-04 | [¿Quién es responsable de los agentes de IA que funcionan ...](https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network) | 🛡️ Ciberseguridad |
 | [#77](editions/2026/12/2026-12-03.md) | 2026-12-03 | [La NSA insta a una migración poscuántica inmediata tras u...](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html) | 🛡️ Ciberseguridad |
-| [#76](editions/2026/12/2026-12-02.md) | 2026-12-02 | [Canada Spots AI Threats to Government Networks](https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks) | 🛡️ Ciberseguridad |
 
-*... y 75 ediciones más en la carpeta `/editions`.*
+*... y 76 ediciones más en la carpeta `/editions`.*
 
 ---
 
