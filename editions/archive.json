@@ -1517,5 +1517,22 @@
       "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
       "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
     ]
+  },
+  {
+    "edition": 92,
+    "date": "2026-12-19",
+    "rel_path": "editions/2026/12/2026-12-19.md",
+    "title_en": "Russian Jailed in US for Role in ICS Hacking Spree",
+    "title_es": "Un ruso encarcelado en EE. UU. por su papel en una oleada de «hackeos» de sistemas de control industrial (ICS)",
+    "category": "cyber",
+    "source": "SecurityWeek",
+    "lead_link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+    "story_links": [
+      "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+      "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+    ]
   }
 ]

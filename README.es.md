@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Crónicas Diarias de Inteligencia Artificial, Hackeos y Ciberseguridad*
 
-> **📅 Edición de Hoy: N° 91** — *Viernes, 18 de Diciembre de 2026*
+> **📅 Edición de Hoy: N° 92** — *Sábado, 19 de Diciembre de 2026*
 >
 > 🌐 **Idioma:** **Español** &nbsp;|&nbsp; [🇺🇸 Read in English (README.md)](README.md)
 
-![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_91-black?style=for-the-badge)
+![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_92-black?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/Idioma-Espa%C3%B1ol-yellow?style=for-the-badge)
 ![Noticias](https://img.shields.io/badge/Noticias-5_Diarias-blue?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,70 +17,70 @@ Bienvenido a **The CyberAI Gazette**, tu periódico digital automatizado. Cada d
 
 ## 📢 TITULAR PRINCIPAL (LEAD STORY)
 
-### 📌 [Microsoft Security Scan Triggered Major Azure Outage](https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** SecurityWeek &nbsp;|&nbsp; *Original:* `Microsoft Security Scan Triggered Major Azure Outage`
+### 📌 [Un ruso encarcelado en EE. UU. por su papel en una oleada de «hackeos» de sistemas de control industrial (ICS)](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** SecurityWeek &nbsp;|&nbsp; *Original:* `Russian Jailed in US for Role in ICS Hacking Spree`
 
-- 📌 **¿Qué sucedió?**: The major outage that hit Azure on December 13-14 was triggered by an internal security scan, Microsoft revealed on Wednesday.
+- 📌 **¿Qué sucedió?**: El Departamento de Justicia de Estados Unidos ha anunciado que un ciudadano ruso ha sido condenado a ocho años y cuatro meses de prisión en Estados Unidos por su participación en ciberataques contra infraestructuras de petróleo y gas en Estados Unidos y Europa.
 
-- 🔍 **Detalles clave**: The problematic scan exposed a dormant bug in the Host Agent, which monitors and manages server health. Due to its failure, Azure automatically disabled affected storage servers to protect customer data.
+- 🔍 **Detalles clave**: La persona en cuestión, Artem Vladimirovich Revenskii, de 31 años, conocido por utilizar los apodos en línea «Digit», «Digits» y «.», conspiró con el grupo de hackers Sector16, patrocinado por el Gobierno ruso, para llevar a cabo las intrusiones.
 
-- 💡 **Impacto y contexto**: The disruption spanned multiple cloud regions and affected over two dozen services, including Key Vault, Kubernetes, DevOps, VMs, and databases. Customers experienced storage operation failures, performance degradation, and availability issues.
+- 💡 **Impacto y contexto**: Revenskii fue detenido en la República Dominicana en noviembre de 2025. El 14 de mayo de 2026, se declaró culpable de conspiración para cometer fraude electrónico, conspiración para causar daños informáticos y robo de identidad agravado.
 
-👉 **[Ver nota original completa en SecurityWeek (inglés) ↗](https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/)**
+👉 **[Ver nota original completa en SecurityWeek (inglés) ↗](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/)**
 
 ---
 
 ## 📰 COLUMNAS DESTACADAS DEL DÍA (4 Noticias)
 
-### 🔹 Columna 2: [Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’](https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’`
+### 🔹 Columna 2: [El universo de «Dune» odia las armas con IA. Todos deberíamos odiarlas.](https://www.wired.com/story/dune-ai-weapons-warfare/)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** Wired AI &nbsp;|&nbsp; *Original:* `The ‘Dune’ Universe Hates AI Weapons. We All Should`
 
-- 📌 **¿Qué sucedió?**: Anthropic says its Claude AI agents have generated “tens of thousands” of potential discoveries in biology. Now, the company needs human scientists to help test Claude’s “conjectures” out in the real world, and is offering up to $100 million in grants to encourage them to do so.
+- 📌 **¿Qué sucedió?**: La última adaptación de las novelas de «Dune» de Frank Herbert, «Dune: Parte tres», comienza con una guerra.
 
-- 🔍 **Detalles clave**: Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’
+- 🔍 **Detalles clave**: Paul Atreides (Timothée Chalamet), cuyo ascenso al poder fue el clímax de «Dune: Parte 2», ha enviado soldados fremen a mundos extranjeros para destruir a sus enemigos (reales y percibidos). Es un asunto explosivo y sangriento: bombas, combates cuerpo a cuerpo. Aunque la acción se desarrolla miles de años en el futuro, el combate en el mundo
 
-- 💡 **Impacto y contexto**: Anthropic’s program is offering up to $100 million for scientists to pursue Claude’s ‘conjectures.’
+- 💡 **Impacto y contexto**: Antes de los acontecimientos de «Dune: Parte 3», en la imaginación de Herbert existía algo llamado la Yihad Butleriana. Fue una revuelta de los humanos contra una tecnocracia impulsada por las máquinas que ellos mismos habían creado para que cumplieran sus órdenes. (La gente, escribió Herbert, esperaba que ceder su capacidad de pensar a las máquinas les liberaría;
 
-🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses)**
-
----
-
-### 🔹 Columna 3: [Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks](https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** SecurityWeek &nbsp;|&nbsp; *Original:* `Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks`
-
-- 📌 **¿Qué sucedió?**: Palo Alto Networks on Thursday announced plans to acquire Clutch Security, an Israeli startup that helps enterprises find AI agents and secure their credentials.
-
-- 🔍 **Detalles clave**: Clutch’s platform locates AI agents running on endpoints, in SaaS apps, and in the cloud, and charts how each one links to human, agentic, and non-human identities. According to Palo Alto Networks, it can also stop identity threats in real time and govern these identities end to end.
-
-- 💡 **Impacto y contexto**: Clutch’s Identity Lineage Graph helps security teams trace agents’ credentials to their origins, identify associated users, and determine where the credentials are used and what they can access.
-
-🔗 **[Ver nota original completa en SecurityWeek (inglés) ↗](https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/)**
+🔗 **[Ver nota original completa en Wired AI (inglés) ↗](https://www.wired.com/story/dune-ai-weapons-warfare/)**
 
 ---
 
-### 🔹 Columna 4: [Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting](https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** Wired AI &nbsp;|&nbsp; *Original:* `Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting`
+### 🔹 Columna 3: [Google descubre una nueva forma de activar una vulnerabilidad crítica del kernel de Linux sin Multipath TCP](https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP`
 
-- 📌 **¿Qué sucedió?**: Mastering a new language is difficult. Trying to learn one through a program that seems increasingly cluttered with ads, tangential mini-games, and AI-generated content can be all the more frustrating, as critics of the language education app Duolingo have lately noted.
+- 📌 **¿Qué sucedió?**: En una prueba de laboratorio que el investigador de Google Project Zero, Jann Horn, publicó ayer, se ha activado un fallo crítico en el código TCP del kernel de Linux a través de una única conexión TCP normal.
 
-- 🔍 **Detalles clave**: “Tried picking up Spanish again last month and spent more time watching ads than actually learning anything,” wrote one user on the subreddit r/duolingo earlier this year. “The whole thing feels like a mobile game that accidentally teaches you a few words between microtransactions.”
+- 🔍 **Detalles clave**: El resultado muestra que un servidor no está fuera del alcance de la vulnerabilidad solo porque Multipath TCP esté desactivado.
 
-- 💡 **Impacto y contexto**: Another user griped that when using the free version of the app, they were constantly nagged to upgrade to a paid tier (either “Super” or “Max”). Many have said they finally quit Duolingo, or are on the brink of doing so, after lesson streaks that have lasted hundreds or thousands days because they were sick of what
+- 💡 **Impacto y contexto**: Desde octubre está disponible una solución para el kernel. Horn realizó la prueba en un kernel modificado que ampliaba la ventana temporal de la vulnerabilidad, y su informe no afirma que la técnica sea práctica para ataques reales.
 
-🔗 **[Ver nota original completa en Wired AI (inglés) ↗](https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/)**
+🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html)**
 
 ---
 
-### 🔹 Columna 5: [Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft](https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft`
+### 🔹 Columna 4: [Martin Casado, estrella de a16z, explica por qué no deberíamos temer un apocalipsis de la seguridad de la IA](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse`
 
-- 📌 **¿Qué sucedió?**: Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories.
+- 📌 **¿Qué sucedió?**: Es un hecho innegable que los laboratorios de IA han gastado sus miles de millones de dólares en fondos de desarrollo para crear, entre otras cosas, al hacker más peligroso del mundo.
 
-- 🔍 **Detalles clave**: LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those providers and issuing its own limited keys, called virtual keys, to callers.
+- 🔍 **Detalles clave**: Actualmente nos encontramos en medio de un apocalipsis de ciberseguridad relacionado con la IA que está dejando exhaustos a los directores de seguridad de la información de las empresas debido al aumento de los ataques impulsados por la IA y los tiene aterrorizados por lo que aún está por venir.
 
-- 💡 **Impacto y contexto**: Two of the advisories are rated critical, at 9.9 and 9.8 out of 10. Releases 1.108.33, 1.112.9, 1.113.7 and 1.114.1 fix the full set.
+- 💡 **Impacto y contexto**: Pero Martin Casado, el inversor estrella en IA de Andreessen Horowitz, afirmó que, de todas las cosas que le preocupan de la IA (y tiene su lista), la ciberseguridad no le asusta.
 
-🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html)**
+🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)**
+
+---
+
+### 🔹 Columna 5: [Cinco aplicaciones falsas de Meta Muse en la App Store de Apple secuestran cuentas de Facebook a pesar de la 2FA](https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA`
+
+- 📌 **¿Qué sucedió?**: Meta va a incorporar una nueva función opcional llamada «Intereses» a su agente de inteligencia artificial (IA) Muse, que le permitirá compartir los intereses y las preferencias de compra de los usuarios con Facebook e Instagram.
+
+- 🔍 **Detalles clave**: «Esto ayudará a personalizar tu experiencia y a mostrarte mejores contenidos, incluidos anuncios y recomendaciones de compra más relevantes», afirmó el gigante de las redes sociales.
+
+- 💡 **Impacto y contexto**: La empresa ha descrito «Intereses» como un resumen de las conversaciones de un usuario con Muse, y ha señalado que está implementando la función para trabajar con socios y solicitar opiniones a los usuarios. También ha subrayado que el contenido no se utilizará para mostrar anuncios personalizados antes del 31 de marzo de 2027.
+
+🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html)**
 
 ---
 
@@ -90,6 +90,7 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 
 | Edición | Fecha | Titular de Portada (Español) | Tópico |
 | :---: | :---: | :--- | :---: |
+| [#92](editions/2026/12/2026-12-19.md) | 2026-12-19 | [Un ruso encarcelado en EE. UU. por su papel en una oleada...](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/) | 🛡️ Ciberseguridad |
 | [#91](editions/2026/12/2026-12-18.md) | 2026-12-18 | [Microsoft Security Scan Triggered Major Azure Outage](https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/) | 🛡️ Ciberseguridad |
 | [#90](editions/2026/12/2026-12-17.md) | 2026-12-17 | [Los hackers abusan de las CDN de jsDelivr y Lowe's para d...](https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html) | 🛡️ Ciberseguridad |
 | [#89](editions/2026/12/2026-12-16.md) | 2026-12-16 | [Alemania envía alertas de seguridad a los dispositivos An...](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html) | 🛡️ Ciberseguridad |
@@ -104,9 +105,8 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 | [#80](editions/2026/12/2026-12-06.md) | 2026-12-06 | [OpenAI y Anthropic afirman que su investigación sobre cri...](https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/) | 🛡️ Ciberseguridad |
 | [#79](editions/2026/12/2026-12-05.md) | 2026-12-05 | [Google Chrome dejará de confiar en las claves de CA P-256...](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html) | 🛡️ Ciberseguridad |
 | [#78](editions/2026/12/2026-12-04.md) | 2026-12-04 | [¿Quién es responsable de los agentes de IA que funcionan ...](https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network) | 🛡️ Ciberseguridad |
-| [#77](editions/2026/12/2026-12-03.md) | 2026-12-03 | [La NSA insta a una migración poscuántica inmediata tras u...](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html) | 🛡️ Ciberseguridad |
 
-*... y 76 ediciones más en la carpeta `/editions`.*
+*... y 77 ediciones más en la carpeta `/editions`.*
 
 ---
 
