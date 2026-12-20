@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Daily Chronicles of Artificial Intelligence, Hacks & Cybersecurity*
 
-> **📅 Today's Edition: Issue #92** — *Saturday, December 19, 2026*
+> **📅 Today's Edition: Issue #93** — *Sunday, December 20, 2026*
 >
 > 🌐 **Language:** **English (Default)** &nbsp;|&nbsp; [🇪🇸 Leer en Español (README.es.md)](README.es.md)
 
-![Edition](https://img.shields.io/badge/Edition-Issue_%2392-black?style=for-the-badge)
+![Edition](https://img.shields.io/badge/Edition-Issue_%2393-black?style=for-the-badge)
 ![Language](https://img.shields.io/badge/Language-EN_%7C_ES-blue?style=for-the-badge)
 ![Stories](https://img.shields.io/badge/Stories-5_Daily-2088FF?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,135 +17,135 @@ Welcome to **The CyberAI Gazette**, an automated daily newspaper. Every day, a *
 
 ## 📢 LEAD STORY OF THE DAY
 
-### 📌 [Russian Jailed in US for Role in ICS Hacking Spree](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/)
+### 📌 [Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm](https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/)
 > **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** SecurityWeek
 
-- 📌 **What happened?**: A Russian national has been sentenced to eight years and four months in prison in the US for his role in cyberattacks against oil and gas infrastructure in the US and Europe, the US Department of Justice announced.
+- 📌 **What happened?**: Mitel has identified the eight MiCollab and MiVB SVI vulnerabilities exploited in attacks it warned about earlier this month, and CISA has added them to its KEV catalog.
 
-- 🔍 **Key details**: The individual, Artem Vladimirovich Revenskii, 31, known to be using the online monikers ‘Digit’, ‘Digits’, and ‘.’, conspired with the Russian government-sponsored hacking group Sector16 to perform the intrusions.
+- 🔍 **Key details**: Mitel first warned of in-the-wild exploitation on December 2, without naming the flaws, and updated its advisory with vulnerability details, severity ratings, product impact, and resolution details on December 17.
 
-- 💡 **Context & Impact**: Revenskii was taken into custody in the Dominican Republic in November 2025. On May 14, 2026, he pleaded guilty to wire fraud conspiracy, computer damage conspiracy, and aggravated identity theft.
+- 💡 **Context & Impact**: The exploited flaws are tracked as CVE-2026-146857, CVE-2026-146859, CVE-2026-146868, CVE-2026-146879, CVE-2026-146888, CVE-2026-155111, CVE-2026-155112, and CVE-2026-155117.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Un ruso encarcelado en EE. UU. por su papel en una oleada de «hackeos» de sistemas de control industrial (ICS)*
+> **Título en español:** *Mitel detalla ocho vulnerabilidades explotadas de MiCollab mientras la CISA da la voz de alarma*
 
-- 📌 **¿Qué sucedió?**: El Departamento de Justicia de Estados Unidos ha anunciado que un ciudadano ruso ha sido condenado a ocho años y cuatro meses de prisión en Estados Unidos por su participación en ciberataques contra infraestructuras de petróleo y gas en Estados Unidos y Europa.
+- 📌 **¿Qué sucedió?**: Mitel ha identificado las ocho vulnerabilidades de MiCollab y MiVB SVI explotadas en los ataques sobre los que advirtió a principios de este mes, y la CISA las ha añadido a su catálogo KEV.
 
-- 🔍 **Detalles clave**: La persona en cuestión, Artem Vladimirovich Revenskii, de 31 años, conocido por utilizar los apodos en línea «Digit», «Digits» y «.», conspiró con el grupo de hackers Sector16, patrocinado por el Gobierno ruso, para llevar a cabo las intrusiones.
+- 🔍 **Detalles clave**: Mitel advirtió por primera vez de la explotación en entornos reales el 2 de diciembre, sin mencionar los fallos, y actualizó su aviso con detalles sobre las vulnerabilidades, las clasificaciones de gravedad, el impacto en los productos y los detalles de la solución el 17 de diciembre.
 
-- 💡 **Impacto y contexto**: Revenskii fue detenido en la República Dominicana en noviembre de 2025. El 14 de mayo de 2026, se declaró culpable de conspiración para cometer fraude electrónico, conspiración para causar daños informáticos y robo de identidad agravado.
+- 💡 **Impacto y contexto**: Las vulnerabilidades explotadas se registran como CVE-2026-146857, CVE-2026-146859, CVE-2026-146868, CVE-2026-146879, CVE-2026-146888, CVE-2026-155111, CVE-2026-155112 y CVE-2026-155117.
 
 </details>
 
-👉 **[Read full article on SecurityWeek ↗](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/)**
+👉 **[Read full article on SecurityWeek ↗](https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/)**
 
 ---
 
 ## 📰 TOP HIGHLIGHTS (4 Stories)
 
-### 🔹 Column 2: [The ‘Dune’ Universe Hates AI Weapons. We All Should](https://www.wired.com/story/dune-ai-weapons-warfare/)
+### 🔹 Column 2: [OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem)
+> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** The Verge AI
+
+- 📌 **What happened?**: OpenAI says it has solved one of mathematics’ most fiendish open problems, overcoming a challenge that has eluded some of the world’s best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to...
+
+- 🔍 **Key details**: OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics
+
+- 💡 **Context & Impact**: OpenAI’s claimed Birch and Swinnerton-Dyer solution comes weeks after Anthropic claimed to crack the Riemann hypothesis.
+
+<details>
+<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
+<br>
+> **Título en español:** *OpenAI afirma haber resuelto otro prestigioso problema matemático del Premio del Milenio*
+
+- 📌 **¿Qué sucedió?**: OpenAI afirma haber resuelto uno de los problemas abiertos más complicados de las matemáticas, superando un desafío que ha eludido a algunos de los mejores matemáticos del mundo durante décadas. Si se verifica, se sumaría a una creciente serie de logros revolucionarios de la IA que han trastocado rápidamente el campo y han dejado a los matemáticos luchando por
+
+- 🔍 **Detalles clave**: OpenAI afirma haber resuelto otro prestigioso problema del Premio del Milenio en matemáticas
+
+- 💡 **Impacto y contexto**: La solución de Birch y Swinnerton-Dyer que OpenAI afirma haber encontrado se produce semanas después de que Anthropic afirmara haber resuelto la hipótesis de Riemann.
+
+</details>
+
+🔗 **[Read full article on The Verge AI ↗](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem)**
+
+---
+
+### 🔹 Column 3: [Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks](https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/)
+> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** SecurityWeek
+
+- 📌 **What happened?**: Acronis this week warned that two recently patched vulnerabilities in the Backup plugin for cPanel & WHM have been exploited in the wild.
+
+- 🔍 **Key details**: Tracked as CVE-2026-152070 and CVE-2026-152079 (CVSS score of 8.8), both could lead to local privilege escalation. The former is an improper authorization in system log collection, while the latter is an OS command injection.
+
+- 💡 **Context & Impact**: Acronis published an advisory on December 15 and updated it on December 17 to warn that the two flaws have been exploited in limited, targeted attacks. The company has not shared details on the observed activity.
+
+<details>
+<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
+<br>
+> **Título en español:** *Nuevos fallos del plugin de copia de seguridad de Acronis para cPanel explotados en ataques*
+
+- 📌 **¿Qué sucedió?**: Esta semana, Acronis advirtió de que se han explotado en entornos reales dos vulnerabilidades del plugin Backup para cPanel y WHM que se habían parcheado recientemente.
+
+- 🔍 **Detalles clave**: Registradas como CVE-2026-152070 y CVE-2026-152079 (puntuación CVSS de 8,8), ambas podrían provocar una escalada de privilegios local. La primera es una autorización incorrecta en la recopilación de registros del sistema, mientras que la segunda es una inyección de comandos del sistema operativo.
+
+- 💡 **Impacto y contexto**: Acronis publicó una advertencia el 15 de diciembre y la actualizó el 17 de diciembre para avisar de que las dos vulnerabilidades se han explotado en ataques limitados y dirigidos. La empresa no ha facilitado detalles sobre la actividad observada.
+
+</details>
+
+🔗 **[Read full article on SecurityWeek ↗](https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/)**
+
+---
+
+### 🔹 Column 4: [I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up](https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/)
 > **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** Wired AI
 
-- 📌 **What happened?**: The latest adaptation of Frank Herbert’s Dune novels—Dune: Part Three—begins with war.
+- 📌 **What happened?**: I distinctly remember watching OpenAI’s ChatGPT Agent, in the summer of 2025, attempting to play an online chess match in my web browser. The generative AI tool’s stumbling block wasn’t following my prompt correctly or even choosing the right strategy. ChatGPT Agent struggled to move the pieces, clicking errantly on...
 
-- 🔍 **Key details**: Paul Atreides (Timothée Chalamet), whose ascent to power was the crescendo of Dune: Part Two, has sent Fremen soldiers to foreign worlds to destroy his (real and perceived) enemies. It’s an explosive and bloody affair—bombs, hand-to-hand combat. Although it's set thousands of years in the future, combat in the world...
+- 🔍 **Key details**: Autonomous computer use is hard. It’s difficult to build AI tools that operate a computer and all the software on it, clicking around like a human sitting with a keyboard and mouse. OpenAI had already tried another agent, called Operator, earlier in 2025. This year, those agents moved beyond browsers and virtual...
 
-- 💡 **Context & Impact**: Before the events of Dune: Part Three there was, in Herbert’s imagination, something called the Butlerian Jihad. It was a revolt by humans against a technocracy powered by the machines they created to do their bidding. (People, Herbert wrote, hoped that giving their thinking over to machines would free them; it...
-
-<details>
-<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
-<br>
-> **Título en español:** *El universo de «Dune» odia las armas con IA. Todos deberíamos odiarlas.*
-
-- 📌 **¿Qué sucedió?**: La última adaptación de las novelas de «Dune» de Frank Herbert, «Dune: Parte tres», comienza con una guerra.
-
-- 🔍 **Detalles clave**: Paul Atreides (Timothée Chalamet), cuyo ascenso al poder fue el clímax de «Dune: Parte 2», ha enviado soldados fremen a mundos extranjeros para destruir a sus enemigos (reales y percibidos). Es un asunto explosivo y sangriento: bombas, combates cuerpo a cuerpo. Aunque la acción se desarrolla miles de años en el futuro, el combate en el mundo
-
-- 💡 **Impacto y contexto**: Antes de los acontecimientos de «Dune: Parte 3», en la imaginación de Herbert existía algo llamado la Yihad Butleriana. Fue una revuelta de los humanos contra una tecnocracia impulsada por las máquinas que ellos mismos habían creado para que cumplieran sus órdenes. (La gente, escribió Herbert, esperaba que ceder su capacidad de pensar a las máquinas les liberaría;
-
-</details>
-
-🔗 **[Read full article on Wired AI ↗](https://www.wired.com/story/dune-ai-weapons-warfare/)**
-
----
-
-### 🔹 Column 3: [Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP](https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html)
-> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** The Hacker News
-
-- 📌 **What happened?**: A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.
-
-- 🔍 **Key details**: The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.
-
-- 💡 **Context & Impact**: A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the flaw's timing window, and his report does not claim the technique is practical for real attacks.
+- 💡 **Context & Impact**: Skydive, OpenAI’s newest computer-use tool, does feel revolutionary. Talking to Skydive on my MacBook and seeing it complete multistep tasks almost instantly shocks my system like a kid licking a battery. I just talk and watch as the AI uses my computer. The voice input feels seamless, but it’s the speed that really...
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Google descubre una nueva forma de activar una vulnerabilidad crítica del kernel de Linux sin Multipath TCP*
+> **Título en español:** *Dejé que Skydive de OpenAI se desatara en mi iPhone y apenas pude seguirle el ritmo*
 
-- 📌 **¿Qué sucedió?**: En una prueba de laboratorio que el investigador de Google Project Zero, Jann Horn, publicó ayer, se ha activado un fallo crítico en el código TCP del kernel de Linux a través de una única conexión TCP normal.
+- 📌 **¿Qué sucedió?**: Recuerdo claramente cómo vi al ChatGPT Agent de OpenAI, en el verano de 2025, intentar jugar una partida de ajedrez en línea en mi navegador web. El obstáculo de la herramienta de IA generativa no era seguir mi indicación correctamente ni siquiera elegir la estrategia adecuada. El agente de ChatGPT tenía problemas para mover las piezas y hacía clic erróneamente en
 
-- 🔍 **Detalles clave**: El resultado muestra que un servidor no está fuera del alcance de la vulnerabilidad solo porque Multipath TCP esté desactivado.
+- 🔍 **Detalles clave**: El uso autónomo del ordenador es complicado. Es difícil crear herramientas de IA que manejen un ordenador y todo el software que contiene, haciendo clic aquí y allá como un humano sentado con un teclado y un ratón. OpenAI ya había probado otro agente, llamado Operator, a principios de 2025. Este año, esos agentes fueron más allá de los navegadores y las máquinas virtuales.
 
-- 💡 **Impacto y contexto**: Desde octubre está disponible una solución para el kernel. Horn realizó la prueba en un kernel modificado que ampliaba la ventana temporal de la vulnerabilidad, y su informe no afirma que la técnica sea práctica para ataques reales.
+- 💡 **Impacto y contexto**: Skydive, la nueva herramienta de uso informático de OpenAI, resulta realmente revolucionaria. Hablar con Skydive en mi MacBook y ver cómo completa tareas de varios pasos casi al instante me impresiona tanto como a un niño que lame una pila. Solo tengo que hablar y ver cómo la IA usa mi ordenador. La entrada de voz parece fluida, pero es la velocidad lo que realmente
 
 </details>
 
-🔗 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html)**
+🔗 **[Read full article on Wired AI ↗](https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/)**
 
 ---
 
-### 🔹 Column 4: [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)
+### 🔹 Column 5: [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)
 > **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** TechCrunch AI
 
-- 📌 **What happened?**: It is an undeniable fact that the AI labs have spent their billions upon billions of dollars in development money to build, among other things, the world’s most dangerous hacker.
+- 📌 **What happened?**: An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”
 
-- 🔍 **Key details**: We are currently in the midst of an AI cybersecurity apocalypse that is running corporate chief information security officers ragged over a rise in AI-powered attacks and has them terrified about what is yet to come.
+- 🔍 **Key details**: The criticism comes from Michael Rejent, who recently made his complaints public in a whistleblower disclosure to Congress. The disclosure describes multiple incidents this fall where the SMART recommendations supposedly contradicted the recommendations of local experts, leading to the aforementioned confusion and...
 
-- 💡 **Context & Impact**: But Andreessen Horowitz’s star AI investor Martin Casado said that, of all the things that bother him about AI (and he has his list), cybersecurity doesn’t scare him.
-
-<details>
-<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
-<br>
-> **Título en español:** *Martin Casado, estrella de a16z, explica por qué no deberíamos temer un apocalipsis de la seguridad de la IA*
-
-- 📌 **¿Qué sucedió?**: Es un hecho innegable que los laboratorios de IA han gastado sus miles de millones de dólares en fondos de desarrollo para crear, entre otras cosas, al hacker más peligroso del mundo.
-
-- 🔍 **Detalles clave**: Actualmente nos encontramos en medio de un apocalipsis de ciberseguridad relacionado con la IA que está dejando exhaustos a los directores de seguridad de la información de las empresas debido al aumento de los ataques impulsados por la IA y los tiene aterrorizados por lo que aún está por venir.
-
-- 💡 **Impacto y contexto**: Pero Martin Casado, el inversor estrella en IA de Andreessen Horowitz, afirmó que, de todas las cosas que le preocupan de la IA (y tiene su lista), la ciberseguridad no le asusta.
-
-</details>
-
-🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)**
-
----
-
-### 🔹 Column 5: [Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA](https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html)
-> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** The Hacker News
-
-- 📌 **What happened?**: Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.
-
-- 🔍 **Key details**: "This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations," the social media giant said.
-
-- 💡 **Context & Impact**: The company has described Interests as a summary of a user's conversations with Muse, noting that it's rolling out the feature to work with partners and solicit user feedback. It also stressed that the content will not be used to serve personalized ads before March 31, 2027.
+- 💡 **Context & Impact**: Rejent’s lawyers wrote that while he does not dispute the SMART system could be “potentially beneficial,” he alleges it has been “hastily implemented in a manner that is causing greater confusion and additional work for air traffic controllers in the field, which increases risk to the flying public.”
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Cinco aplicaciones falsas de Meta Muse en la App Store de Apple secuestran cuentas de Facebook a pesar de la 2FA*
+> **Título en español:** *Un denunciante de la FAA afirma que la implantación de la IA está dejando a los controladores aéreos «confundidos y frustrados»*
 
-- 📌 **¿Qué sucedió?**: Meta va a incorporar una nueva función opcional llamada «Intereses» a su agente de inteligencia artificial (IA) Muse, que le permitirá compartir los intereses y las preferencias de compra de los usuarios con Facebook e Instagram.
+- 📌 **¿Qué sucedió?**: Un controlador aéreo de la Administración Federal de Aviación afirmó que la «integración precipitada» de una herramienta de IA llamada sistema SMART ha dejado a sus compañeros «confundidos y frustrados».
 
-- 🔍 **Detalles clave**: «Esto ayudará a personalizar tu experiencia y a mostrarte mejores contenidos, incluidos anuncios y recomendaciones de compra más relevantes», afirmó el gigante de las redes sociales.
+- 🔍 **Detalles clave**: Las críticas proceden de Michael Rejent, quien recientemente hizo públicas sus quejas en una denuncia ante el Congreso. La denuncia describe varios incidentes ocurridos este otoño en los que las recomendaciones de SMART supuestamente contradijeron las recomendaciones de los expertos locales, lo que provocó la confusión antes mencionada y
 
-- 💡 **Impacto y contexto**: La empresa ha descrito «Intereses» como un resumen de las conversaciones de un usuario con Muse, y ha señalado que está implementando la función para trabajar con socios y solicitar opiniones a los usuarios. También ha subrayado que el contenido no se utilizará para mostrar anuncios personalizados antes del 31 de marzo de 2027.
+- 💡 **Impacto y contexto**: Los abogados de Rejent escribieron que, aunque no niega que el sistema SMART pueda ser «potencialmente beneficioso», alega que se ha «implementado de forma precipitada y de una manera que está causando una mayor confusión y trabajo adicional a los controladores de tránsito aéreo sobre el terreno, lo que aumenta el riesgo para los pasajeros».
 
 </details>
 
-🔗 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html)**
+🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)**
 
 ---
 
@@ -155,6 +155,7 @@ All previous editions are permanently preserved. Browse them here:
 
 | Issue | Date | Lead Headline | Topic |
 | :---: | :---: | :--- | :---: |
+| [#93](editions/2026/12/2026-12-20.md) | 2026-12-20 | [Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm](https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/) | 🛡️ Cybersecurity |
 | [#92](editions/2026/12/2026-12-19.md) | 2026-12-19 | [Russian Jailed in US for Role in ICS Hacking Spree](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/) | 🛡️ Cybersecurity |
 | [#91](editions/2026/12/2026-12-18.md) | 2026-12-18 | [Microsoft Security Scan Triggered Major Azure Outage](https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/) | 🛡️ Cybersecurity |
 | [#90](editions/2026/12/2026-12-17.md) | 2026-12-17 | [Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Paymen...](https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html) | 🛡️ Cybersecurity |
@@ -169,9 +170,8 @@ All previous editions are permanently preserved. Browse them here:
 | [#81](editions/2026/12/2026-12-07.md) | 2026-12-07 | [Access Reviews Are Compliance Theater; Here's What Actually Re...](https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk) | 🛡️ Cybersecurity |
 | [#80](editions/2026/12/2026-12-06.md) | 2026-12-06 | [OpenAI, Anthropic say their nonpublic cryptography research pr...](https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/) | 🛡️ Cybersecurity |
 | [#79](editions/2026/12/2026-12-05.md) | 2026-12-05 | [Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Gro...](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html) | 🛡️ Cybersecurity |
-| [#78](editions/2026/12/2026-12-04.md) | 2026-12-04 | [Who's Responsible for the AI Agents Running in Your Network?](https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network) | 🛡️ Cybersecurity |
 
-*... and 77 more archived editions in `/editions` directory.*
+*... and 78 more archived editions in `/editions` directory.*
 
 ---
 
