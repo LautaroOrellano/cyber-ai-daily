@@ -1551,5 +1551,22 @@
       "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
       "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
     ]
+  },
+  {
+    "edition": 94,
+    "date": "2026-12-21",
+    "rel_path": "editions/2026/12/2026-12-21.md",
+    "title_en": "How SelectQuote Turned Compliance Into Better Access Control",
+    "title_es": "Cómo SelectQuote convirtió el cumplimiento normativo en un mejor control de acceso",
+    "category": "cyber",
+    "source": "Dark Reading",
+    "lead_link": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
+    "story_links": [
+      "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
+      "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+      "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+    ]
   }
 ]

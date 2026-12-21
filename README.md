@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Daily Chronicles of Artificial Intelligence, Hacks & Cybersecurity*
 
-> **📅 Today's Edition: Issue #93** — *Sunday, December 20, 2026*
+> **📅 Today's Edition: Issue #94** — *Monday, December 21, 2026*
 >
 > 🌐 **Language:** **English (Default)** &nbsp;|&nbsp; [🇪🇸 Leer en Español (README.es.md)](README.es.md)
 
-![Edition](https://img.shields.io/badge/Edition-Issue_%2393-black?style=for-the-badge)
+![Edition](https://img.shields.io/badge/Edition-Issue_%2394-black?style=for-the-badge)
 ![Language](https://img.shields.io/badge/Language-EN_%7C_ES-blue?style=for-the-badge)
 ![Stories](https://img.shields.io/badge/Stories-5_Daily-2088FF?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,135 +17,131 @@ Welcome to **The CyberAI Gazette**, an automated daily newspaper. Every day, a *
 
 ## 📢 LEAD STORY OF THE DAY
 
-### 📌 [Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm](https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/)
-> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** SecurityWeek
+### 📌 [How SelectQuote Turned Compliance Into Better Access Control](https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control)
+> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** Dark Reading
 
-- 📌 **What happened?**: Mitel has identified the eight MiCollab and MiVB SVI vulnerabilities exploited in attacks it warned about earlier this month, and CISA has added them to its KEV catalog.
+- 📌 **What happened?**: Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.
 
-- 🔍 **Key details**: Mitel first warned of in-the-wild exploitation on December 2, without naming the flaws, and updated its advisory with vulnerability details, severity ratings, product impact, and resolution details on December 17.
-
-- 💡 **Context & Impact**: The exploited flaws are tracked as CVE-2026-146857, CVE-2026-146859, CVE-2026-146868, CVE-2026-146879, CVE-2026-146888, CVE-2026-155111, CVE-2026-155112, and CVE-2026-155117.
+- 🔍 **Key details**: Read the full original coverage in the link below.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Mitel detalla ocho vulnerabilidades explotadas de MiCollab mientras la CISA da la voz de alarma*
+> **Título en español:** *Cómo SelectQuote convirtió el cumplimiento normativo en un mejor control de acceso*
 
-- 📌 **¿Qué sucedió?**: Mitel ha identificado las ocho vulnerabilidades de MiCollab y MiVB SVI explotadas en los ataques sobre los que advirtió a principios de este mes, y la CISA las ha añadido a su catálogo KEV.
+- 📌 **¿Qué sucedió?**: Cuatro años después de proponerse mejorar el cumplimiento de la SOX, el mercado de seguros, valorado en 1600 millones de dólares, ha obtenido mayores beneficios en materia de seguridad y operativos.
 
-- 🔍 **Detalles clave**: Mitel advirtió por primera vez de la explotación en entornos reales el 2 de diciembre, sin mencionar los fallos, y actualizó su aviso con detalles sobre las vulnerabilidades, las clasificaciones de gravedad, el impacto en los productos y los detalles de la solución el 17 de diciembre.
-
-- 💡 **Impacto y contexto**: Las vulnerabilidades explotadas se registran como CVE-2026-146857, CVE-2026-146859, CVE-2026-146868, CVE-2026-146879, CVE-2026-146888, CVE-2026-155111, CVE-2026-155112 y CVE-2026-155117.
+- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
 
 </details>
 
-👉 **[Read full article on SecurityWeek ↗](https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/)**
+👉 **[Read full article on Dark Reading ↗](https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control)**
 
 ---
 
 ## 📰 TOP HIGHLIGHTS (4 Stories)
 
-### 🔹 Column 2: [OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem)
+### 🔹 Column 2: [Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI](https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic)
 > **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** The Verge AI
 
-- 📌 **What happened?**: OpenAI says it has solved one of mathematics’ most fiendish open problems, overcoming a challenge that has eluded some of the world’s best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to...
+- 📌 **What happened?**: This interview has been lightly edited by length and clarity.
 
-- 🔍 **Key details**: OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics
+- 🔍 **Key details**: Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI
 
-- 💡 **Context & Impact**: OpenAI’s claimed Birch and Swinnerton-Dyer solution comes weeks after Anthropic claimed to crack the Riemann hypothesis.
-
-<details>
-<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
-<br>
-> **Título en español:** *OpenAI afirma haber resuelto otro prestigioso problema matemático del Premio del Milenio*
-
-- 📌 **¿Qué sucedió?**: OpenAI afirma haber resuelto uno de los problemas abiertos más complicados de las matemáticas, superando un desafío que ha eludido a algunos de los mejores matemáticos del mundo durante décadas. Si se verifica, se sumaría a una creciente serie de logros revolucionarios de la IA que han trastocado rápidamente el campo y han dejado a los matemáticos luchando por
-
-- 🔍 **Detalles clave**: OpenAI afirma haber resuelto otro prestigioso problema del Premio del Milenio en matemáticas
-
-- 💡 **Impacto y contexto**: La solución de Birch y Swinnerton-Dyer que OpenAI afirma haber encontrado se produce semanas después de que Anthropic afirmara haber resuelto la hipótesis de Riemann.
-
-</details>
-
-🔗 **[Read full article on The Verge AI ↗](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem)**
-
----
-
-### 🔹 Column 3: [Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks](https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/)
-> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** SecurityWeek
-
-- 📌 **What happened?**: Acronis this week warned that two recently patched vulnerabilities in the Backup plugin for cPanel & WHM have been exploited in the wild.
-
-- 🔍 **Key details**: Tracked as CVE-2026-152070 and CVE-2026-152079 (CVSS score of 8.8), both could lead to local privilege escalation. The former is an improper authorization in system log collection, while the latter is an OS command injection.
-
-- 💡 **Context & Impact**: Acronis published an advisory on December 15 and updated it on December 17 to warn that the two flaws have been exploited in limited, targeted attacks. The company has not shared details on the observed activity.
+- 💡 **Context & Impact**: Nilay takes the guest chair to reflect on interviewing Bill Gates, X brain rot, AI regulation, and what’s coming in 2027.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Nuevos fallos del plugin de copia de seguridad de Acronis para cPanel explotados en ataques*
+> **Título en español:** *Nilay Patel responde a vuestras preguntas sobre Bill Gates, Elon Musk y la IA*
 
-- 📌 **¿Qué sucedió?**: Esta semana, Acronis advirtió de que se han explotado en entornos reales dos vulnerabilidades del plugin Backup para cPanel y WHM que se habían parcheado recientemente.
+- 📌 **¿Qué sucedió?**: Esta entrevista se ha editado ligeramente para acortarla y hacerla más clara.
 
-- 🔍 **Detalles clave**: Registradas como CVE-2026-152070 y CVE-2026-152079 (puntuación CVSS de 8,8), ambas podrían provocar una escalada de privilegios local. La primera es una autorización incorrecta en la recopilación de registros del sistema, mientras que la segunda es una inyección de comandos del sistema operativo.
+- 🔍 **Detalles clave**: Nilay Patel responde a vuestras preguntas sobre Bill Gates, Elon Musk y la IA
 
-- 💡 **Impacto y contexto**: Acronis publicó una advertencia el 15 de diciembre y la actualizó el 17 de diciembre para avisar de que las dos vulnerabilidades se han explotado en ataques limitados y dirigidos. La empresa no ha facilitado detalles sobre la actividad observada.
+- 💡 **Impacto y contexto**: Nilay ocupa la silla de invitado para reflexionar sobre la entrevista a Bill Gates, la «degradación cerebral» por X, la regulación de la IA y lo que está por venir en 2027.
 
 </details>
 
-🔗 **[Read full article on SecurityWeek ↗](https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/)**
+🔗 **[Read full article on The Verge AI ↗](https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic)**
 
 ---
 
-### 🔹 Column 4: [I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up](https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/)
-> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** Wired AI
+### 🔹 Column 3: [⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More](https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html)
+> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** The Hacker News
 
-- 📌 **What happened?**: I distinctly remember watching OpenAI’s ChatGPT Agent, in the summer of 2025, attempting to play an online chess match in my web browser. The generative AI tool’s stumbling block wasn’t following my prompt correctly or even choosing the right strategy. ChatGPT Agent struggled to move the pieces, clicking errantly on...
+- 📌 **What happened?**: Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it.
 
-- 🔍 **Key details**: Autonomous computer use is hard. It’s difficult to build AI tools that operate a computer and all the software on it, clicking around like a human sitting with a keyboard and mouse. OpenAI had already tried another agent, called Operator, earlier in 2025. This year, those agents moved beyond browsers and virtual...
+- 🔍 **Key details**: The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner doing much of anything. Then there are the emails that pass security checks despite coming from someone...
 
-- 💡 **Context & Impact**: Skydive, OpenAI’s newest computer-use tool, does feel revolutionary. Talking to Skydive on my MacBook and seeing it complete multistep tasks almost instantly shocks my system like a kid licking a battery. I just talk and watch as the AI uses my computer. The voice input feels seamless, but it’s the speed that really...
+- 💡 **Context & Impact**: What's odd about this week is how much trouble starts with perfectly normal online activity. Nothing looks particularly wrong until someone digs a little deeper. By then, there may already be some cleaning up to do.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Dejé que Skydive de OpenAI se desatara en mi iPhone y apenas pude seguirle el ritmo*
+> **Título en español:** *⚡ Resumen: WeChat 0-Click, suplantación de identidad en Microsoft 365, hackeo de Redis, adivinación de códigos de acceso mediante IA y mucho más*
 
-- 📌 **¿Qué sucedió?**: Recuerdo claramente cómo vi al ChatGPT Agent de OpenAI, en el verano de 2025, intentar jugar una partida de ajedrez en línea en mi navegador web. El obstáculo de la herramienta de IA generativa no era seguir mi indicación correctamente ni siquiera elegir la estrategia adecuada. El agente de ChatGPT tenía problemas para mover las piezas y hacía clic erróneamente en
+- 📌 **¿Qué sucedió?**: En algún lugar de una vieja base de datos, un fallo de seguridad ha sobrevivido durante 24 años. Es mucho tiempo para algo que nadie quiere encontrar. Y ahora que es de dominio público, la gente ya está investigándolo.
 
-- 🔍 **Detalles clave**: El uso autónomo del ordenador es complicado. Es difícil crear herramientas de IA que manejen un ordenador y todo el software que contiene, haciendo clic aquí y allá como un humano sentado con un teclado y un ratón. OpenAI ya había probado otro agente, llamado Operator, a principios de 2025. Este año, esos agentes fueron más allá de los navegadores y las máquinas virtuales.
+- 🔍 **Detalles clave**: Las novedades no son mucho más tranquilizadoras. Una entrevista de trabajo puede terminar en una brecha de seguridad en la empresa. Una descarga de software oficial puede venir con malware. Incluso una simple solicitud de amistad puede poner en riesgo un teléfono sin que el propietario haga prácticamente nada. Luego están los correos electrónicos que superan los controles de seguridad a pesar de proceder de alguien
 
-- 💡 **Impacto y contexto**: Skydive, la nueva herramienta de uso informático de OpenAI, resulta realmente revolucionaria. Hablar con Skydive en mi MacBook y ver cómo completa tareas de varios pasos casi al instante me impresiona tanto como a un niño que lame una pila. Solo tengo que hablar y ver cómo la IA usa mi ordenador. La entrada de voz parece fluida, pero es la velocidad lo que realmente
+- 💡 **Impacto y contexto**: Lo extraño de esta semana es la cantidad de problemas que comienzan con una actividad en línea perfectamente normal. Nada parece particularmente sospechoso hasta que alguien investiga un poco más a fondo. Para entonces, es posible que ya haya que hacer alguna limpieza.
 
 </details>
 
-🔗 **[Read full article on Wired AI ↗](https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/)**
+🔗 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html)**
 
 ---
 
-### 🔹 Column 5: [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)
+### 🔹 Column 4: [AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/)
 > **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** TechCrunch AI
 
-- 📌 **What happened?**: An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”
+- 📌 **What happened?**: Amazon is signaling it’s open to agentic commerce, at least to some extent. The company on Monday said that it has signed a deal with AI agent developer, Instinct, to allow the company’s AI assistant to browse its online inventory.
 
-- 🔍 **Key details**: The criticism comes from Michael Rejent, who recently made his complaints public in a whistleblower disclosure to Congress. The disclosure describes multiple incidents this fall where the SMART recommendations supposedly contradicted the recommendations of local experts, leading to the aforementioned confusion and...
+- 🔍 **Key details**: The deal comes with a caveat, however: when it’s time to check out, Instinct will shift the conversation over to Alexa.
 
-- 💡 **Context & Impact**: Rejent’s lawyers wrote that while he does not dispute the SMART system could be “potentially beneficial,” he alleges it has been “hastily implemented in a manner that is causing greater confusion and additional work for air traffic controllers in the field, which increases risk to the flying public.”
+- 💡 **Context & Impact**: The experience is initially open to Instinct users in the U.S., via iMessage and RCS on iOS and Android devices.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Un denunciante de la FAA afirma que la implantación de la IA está dejando a los controladores aéreos «confundidos y frustrados»*
+> **Título en español:** *El agente de IA Instinct ahora te permite navegar por Amazon, pero tendrás que usar Alexa para finalizar la compra.*
 
-- 📌 **¿Qué sucedió?**: Un controlador aéreo de la Administración Federal de Aviación afirmó que la «integración precipitada» de una herramienta de IA llamada sistema SMART ha dejado a sus compañeros «confundidos y frustrados».
+- 📌 **¿Qué sucedió?**: Amazon está dando señales de que está abierta al comercio agentivo, al menos hasta cierto punto. El lunes, la empresa anunció que ha firmado un acuerdo con Instinct, desarrollador de agentes de IA, para permitir que el asistente de IA de la empresa explore su inventario en línea.
 
-- 🔍 **Detalles clave**: Las críticas proceden de Michael Rejent, quien recientemente hizo públicas sus quejas en una denuncia ante el Congreso. La denuncia describe varios incidentes ocurridos este otoño en los que las recomendaciones de SMART supuestamente contradijeron las recomendaciones de los expertos locales, lo que provocó la confusión antes mencionada y
+- 🔍 **Detalles clave**: Sin embargo, el acuerdo tiene una salvedad: cuando llegue el momento de pagar, Instinct pasará la conversación a Alexa.
 
-- 💡 **Impacto y contexto**: Los abogados de Rejent escribieron que, aunque no niega que el sistema SMART pueda ser «potencialmente beneficioso», alega que se ha «implementado de forma precipitada y de una manera que está causando una mayor confusión y trabajo adicional a los controladores de tránsito aéreo sobre el terreno, lo que aumenta el riesgo para los pasajeros».
+- 💡 **Impacto y contexto**: Inicialmente, la experiencia está disponible para los usuarios de Instinct en EE. UU. a través de iMessage y RCS en dispositivos iOS y Android.
 
 </details>
 
-🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)**
+🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/)**
+
+---
+
+### 🔹 Column 5: [OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots](https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
+> **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** TechCrunch AI
+
+- 📌 **What happened?**: When OpenAI released o1 in 2024, the model was noticeably better than GPT-4o at working through complex math and coding problems.
+
+- 🔍 **Key details**: Yet the two models looked identical by one measure OpenAI now wants to use to pace AI development.
+
+- 💡 **Context & Impact**: That measure, known as perplexity, tracks how well an AI model predicts what comes next in a passage of text. According to a preliminary analysis by the AI evaluation group METR, the base models behind GPT-4o and o1 finished their first stage of training with the exact same perplexity score, despite their marked...
+
+<details>
+<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
+<br>
+> **Título en español:** *OpenAI cree que la «perplejidad» podría ayudar a poner un límite a la velocidad de la IA. Los investigadores observan algunos puntos ciegos*
+
+- 📌 **¿Qué sucedió?**: Cuando OpenAI lanzó o1 en 2024, el modelo era claramente mejor que GPT-4o a la hora de resolver problemas complejos de matemáticas y programación.
+
+- 🔍 **Detalles clave**: Sin embargo, los dos modelos parecían idénticos según un criterio que OpenAI ahora quiere utilizar para marcar el ritmo del desarrollo de la IA.
+
+- 💡 **Impacto y contexto**: Esa medida, conocida como perplejidad, indica lo bien que un modelo de IA predice lo que viene a continuación en un fragmento de texto. Según un análisis preliminar del grupo de evaluación de IA METR, los modelos base detrás de GPT-4o y o1 finalizaron su primera etapa de entrenamiento con exactamente la misma puntuación de perplejidad, a pesar de sus marcadas
+
+</details>
+
+🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)**
 
 ---
 
@@ -155,6 +151,7 @@ All previous editions are permanently preserved. Browse them here:
 
 | Issue | Date | Lead Headline | Topic |
 | :---: | :---: | :--- | :---: |
+| [#94](editions/2026/12/2026-12-21.md) | 2026-12-21 | [How SelectQuote Turned Compliance Into Better Access Control](https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control) | 🛡️ Cybersecurity |
 | [#93](editions/2026/12/2026-12-20.md) | 2026-12-20 | [Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm](https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/) | 🛡️ Cybersecurity |
 | [#92](editions/2026/12/2026-12-19.md) | 2026-12-19 | [Russian Jailed in US for Role in ICS Hacking Spree](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/) | 🛡️ Cybersecurity |
 | [#91](editions/2026/12/2026-12-18.md) | 2026-12-18 | [Microsoft Security Scan Triggered Major Azure Outage](https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/) | 🛡️ Cybersecurity |
@@ -169,9 +166,8 @@ All previous editions are permanently preserved. Browse them here:
 | [#82](editions/2026/12/2026-12-08.md) | 2026-12-08 | [Ready, Set, Remediate! Lessons From the Outlook Outage &amp; B...](https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast) | 🛡️ Cybersecurity |
 | [#81](editions/2026/12/2026-12-07.md) | 2026-12-07 | [Access Reviews Are Compliance Theater; Here's What Actually Re...](https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk) | 🛡️ Cybersecurity |
 | [#80](editions/2026/12/2026-12-06.md) | 2026-12-06 | [OpenAI, Anthropic say their nonpublic cryptography research pr...](https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/) | 🛡️ Cybersecurity |
-| [#79](editions/2026/12/2026-12-05.md) | 2026-12-05 | [Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Gro...](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html) | 🛡️ Cybersecurity |
 
-*... and 78 more archived editions in `/editions` directory.*
+*... and 79 more archived editions in `/editions` directory.*
 
 ---
 
