@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Crónicas Diarias de Inteligencia Artificial, Hackeos y Ciberseguridad*
 
-> **📅 Edición de Hoy: N° 94** — *Lunes, 21 de Diciembre de 2026*
+> **📅 Edición de Hoy: N° 95** — *Martes, 22 de Diciembre de 2026*
 >
 > 🌐 **Idioma:** **Español** &nbsp;|&nbsp; [🇺🇸 Read in English (README.md)](README.md)
 
-![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_94-black?style=for-the-badge)
+![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_95-black?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/Idioma-Espa%C3%B1ol-yellow?style=for-the-badge)
 ![Noticias](https://img.shields.io/badge/Noticias-5_Diarias-blue?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,68 +17,70 @@ Bienvenido a **The CyberAI Gazette**, tu periódico digital automatizado. Cada d
 
 ## 📢 TITULAR PRINCIPAL (LEAD STORY)
 
-### 📌 [Cómo SelectQuote convirtió el cumplimiento normativo en un mejor control de acceso](https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** Dark Reading &nbsp;|&nbsp; *Original:* `How SelectQuote Turned Compliance Into Better Access Control`
+### 📌 [OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code](https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** SecurityWeek &nbsp;|&nbsp; *Original:* `OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code`
 
-- 📌 **¿Qué sucedió?**: Cuatro años después de proponerse mejorar el cumplimiento de la SOX, el mercado de seguros, valorado en 1600 millones de dólares, ha obtenido mayores beneficios en materia de seguridad y operativos.
+- 📌 **¿Qué sucedió?**: OpenAI on Monday released GPT-6.2 Cyber, a specialized AI model that can analyze compiled software and firmware to uncover vulnerabilities, develop exploits, and produce patches without access to source code.
 
-- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
+- 🔍 **Detalles clave**: During internal testing, the model required minimal human intervention to investigate and find security flaws affecting operating systems, networking equipment, mobile phones, and hardware security devices.
 
-👉 **[Ver nota original completa en Dark Reading (inglés) ↗](https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control)**
+- 💡 **Impacto y contexto**: In one case, GPT-6.2 Cyber determined how six vulnerabilities in a proprietary network security appliance could be combined to enable remote, unauthenticated attackers to gain root access.
+
+👉 **[Ver nota original completa en SecurityWeek (inglés) ↗](https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/)**
 
 ---
 
 ## 📰 COLUMNAS DESTACADAS DEL DÍA (4 Noticias)
 
-### 🔹 Columna 2: [Nilay Patel responde a vuestras preguntas sobre Bill Gates, Elon Musk y la IA](https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI`
+### 🔹 Columna 2: [Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed](https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed`
 
-- 📌 **¿Qué sucedió?**: Esta entrevista se ha editado ligeramente para acortarla y hacerla más clara.
+- 📌 **¿Qué sucedió?**: An Indian nonprofit has urged the country’s antitrust watchdog to block Meta’s AI assistant Muse on WhatsApp in India unless the company restores access to rival AI bots on the messaging platform, TechCrunch has learned.
 
-- 🔍 **Detalles clave**: Nilay Patel responde a vuestras preguntas sobre Bill Gates, Elon Musk y la IA
+- 🔍 **Detalles clave**: In its complaint filed with the Competition Commission of India (CCI) last week, nonprofit Together We Fight Society seeks the restrictions if the regulator declines to direct Meta to restore access to WhatsApp for third-party AI assistants and agents, according to the 505-page filing reviewed by TechCrunch.
 
-- 💡 **Impacto y contexto**: Nilay ocupa la silla de invitado para reflexionar sobre la entrevista a Bill Gates, la «degradación cerebral» por X, la regulación de la IA y lo que está por venir en 2027.
+- 💡 **Impacto y contexto**: The complaint comes as Meta looks to expand its AI offerings in India, where WhatsApp has more than 500 million users — the messaging platform’s largest market by users. The company launched Muse in the country last week, just two days after it cut off third-party AI agents from using WhatsApp’s Business API to serve
 
-🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic)**
-
----
-
-### 🔹 Columna 3: [⚡ Resumen: WeChat 0-Click, suplantación de identidad en Microsoft 365, hackeo de Redis, adivinación de códigos de acceso mediante IA y mucho más](https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More`
-
-- 📌 **¿Qué sucedió?**: En algún lugar de una vieja base de datos, un fallo de seguridad ha sobrevivido durante 24 años. Es mucho tiempo para algo que nadie quiere encontrar. Y ahora que es de dominio público, la gente ya está investigándolo.
-
-- 🔍 **Detalles clave**: Las novedades no son mucho más tranquilizadoras. Una entrevista de trabajo puede terminar en una brecha de seguridad en la empresa. Una descarga de software oficial puede venir con malware. Incluso una simple solicitud de amistad puede poner en riesgo un teléfono sin que el propietario haga prácticamente nada. Luego están los correos electrónicos que superan los controles de seguridad a pesar de proceder de alguien
-
-- 💡 **Impacto y contexto**: Lo extraño de esta semana es la cantidad de problemas que comienzan con una actividad en línea perfectamente normal. Nada parece particularmente sospechoso hasta que alguien investiga un poco más a fondo. Para entonces, es posible que ya haya que hacer alguna limpieza.
-
-🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html)**
+🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/)**
 
 ---
 
-### 🔹 Columna 4: [El agente de IA Instinct ahora te permite navegar por Amazon, pero tendrás que usar Alexa para finalizar la compra.](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out`
+### 🔹 Columna 3: [Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks](https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** SecurityWeek &nbsp;|&nbsp; *Original:* `Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks`
 
-- 📌 **¿Qué sucedió?**: Amazon está dando señales de que está abierta al comercio agentivo, al menos hasta cierto punto. El lunes, la empresa anunció que ha firmado un acuerdo con Instinct, desarrollador de agentes de IA, para permitir que el asistente de IA de la empresa explore su inventario en línea.
+- 📌 **¿Qué sucedió?**: Data breaches targeting dozens of Australian businesses and institutions this month were orchestrated by criminal syndicates overseas, rather than by state actors, cybersecurity officials in Australia said Tuesday.
 
-- 🔍 **Detalles clave**: Sin embargo, el acuerdo tiene una salvedad: cuando llegue el momento de pagar, Instinct pasará la conversación a Alexa.
+- 🔍 **Detalles clave**: The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries for the rest of the year after personal information belonging to millions of customers was exposed. The shift to manual systems when the company took parts of
 
-- 💡 **Impacto y contexto**: Inicialmente, la experiencia está disponible para los usuarios de Instinct en EE. UU. a través de iMessage y RCS en dispositivos iOS y Android.
+- 💡 **Impacto y contexto**: The Woolworths hack was just one in a seemingly daily stream of such breaches in recent weeks, but officials hadn’t disclosed who they believed was behind the attacks until Tuesday.
 
-🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/)**
+🔗 **[Ver nota original completa en SecurityWeek (inglés) ↗](https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/)**
 
 ---
 
-### 🔹 Columna 5: [OpenAI cree que la «perplejidad» podría ayudar a poner un límite a la velocidad de la IA. Los investigadores observan algunos puntos ciegos](https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots`
+### 🔹 Columna 4: [Google admits AI search is making ‘far fewer people’ visit websites](https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `Google admits AI search is making ‘far fewer people’ visit websites`
 
-- 📌 **¿Qué sucedió?**: Cuando OpenAI lanzó o1 en 2024, el modelo era claramente mejor que GPT-4o a la hora de resolver problemas complejos de matemáticas y programación.
+- 📌 **¿Qué sucedió?**: Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they’re sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that
 
-- 🔍 **Detalles clave**: Sin embargo, los dos modelos parecían idénticos según un criterio que OpenAI ahora quiere utilizar para marcar el ritmo del desarrollo de la IA.
+- 🔍 **Detalles clave**: Google admits AI search is making ‘far fewer people’ visit websites
 
-- 💡 **Impacto y contexto**: Esa medida, conocida como perplejidad, indica lo bien que un modelo de IA predice lo que viene a continuación en un fragmento de texto. Según un análisis preliminar del grupo de evaluación de IA METR, los modelos base detrás de GPT-4o y o1 finalizaron su primera etapa de entrenamiento con exactamente la misma puntuación de perplejidad, a pesar de sus marcadas
+- 💡 **Impacto y contexto**: In a now-removed blog post, Google said the ‘contract between websites and crawlers’ is ‘breaking.’
 
-🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)**
+🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites)**
+
+---
+
+### 🔹 Columna 5: [1 Million Email Addresses Exposed in Nestle Data Breach](https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** SecurityWeek &nbsp;|&nbsp; *Original:* `1 Million Email Addresses Exposed in Nestle Data Breach`
+
+- 📌 **¿Qué sucedió?**: Over 1 million email addresses were likely exposed in a data breach the Swiss food and beverage company Nestle suffered earlier this month.
+
+- 🔍 **Detalles clave**: The incident came to light on December 7, when Nestle said it was investigating a potential cyberattack amid hacker claims of data theft.
+
+- 💡 **Impacto y contexto**: Three days later, the company confirmed unauthorized access to employee, consumer, and partner data and said it launched an investigation with help from external cybersecurity specialists. The company’s operations were not affected.
+
+🔗 **[Ver nota original completa en SecurityWeek (inglés) ↗](https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/)**
 
 ---
 
@@ -88,6 +90,7 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 
 | Edición | Fecha | Titular de Portada (Español) | Tópico |
 | :---: | :---: | :--- | :---: |
+| [#95](editions/2026/12/2026-12-22.md) | 2026-12-22 | [OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Withou...](https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/) | 🛡️ Ciberseguridad |
 | [#94](editions/2026/12/2026-12-21.md) | 2026-12-21 | [Cómo SelectQuote convirtió el cumplimiento normativo en u...](https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control) | 🛡️ Ciberseguridad |
 | [#93](editions/2026/12/2026-12-20.md) | 2026-12-20 | [Mitel detalla ocho vulnerabilidades explotadas de MiColla...](https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/) | 🛡️ Ciberseguridad |
 | [#92](editions/2026/12/2026-12-19.md) | 2026-12-19 | [Un ruso encarcelado en EE. UU. por su papel en una oleada...](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/) | 🛡️ Ciberseguridad |
@@ -102,9 +105,8 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 | [#83](editions/2026/12/2026-12-09.md) | 2026-12-09 | [NemesIIS hace honor a su nombre: los hackers están escane...](https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/) | 🛡️ Ciberseguridad |
 | [#82](editions/2026/12/2026-12-08.md) | 2026-12-08 | [Ready, Set, Remediate! Lessons From the Outlook Outage &a...](https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast) | 🛡️ Ciberseguridad |
 | [#81](editions/2026/12/2026-12-07.md) | 2026-12-07 | [Las revisiones de accesos son una farsa de cumplimiento n...](https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk) | 🛡️ Ciberseguridad |
-| [#80](editions/2026/12/2026-12-06.md) | 2026-12-06 | [OpenAI y Anthropic afirman que su investigación sobre cri...](https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/) | 🛡️ Ciberseguridad |
 
-*... y 79 ediciones más en la carpeta `/editions`.*
+*... y 80 ediciones más en la carpeta `/editions`.*
 
 ---
 
