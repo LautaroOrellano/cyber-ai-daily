@@ -1585,5 +1585,22 @@
       "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
       "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/"
     ]
+  },
+  {
+    "edition": 96,
+    "date": "2026-12-23",
+    "rel_path": "editions/2026/12/2026-12-23.md",
+    "title_en": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+    "title_es": "Una campaña asistida por IA se dirige a empresas aeroespaciales y de defensa de EE. UU. y Europa",
+    "category": "cyber",
+    "source": "SecurityWeek",
+    "lead_link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+    "story_links": [
+      "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+      "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
+    ]
   }
 ]

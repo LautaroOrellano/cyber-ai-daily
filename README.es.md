@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Crónicas Diarias de Inteligencia Artificial, Hackeos y Ciberseguridad*
 
-> **📅 Edición de Hoy: N° 95** — *Martes, 22 de Diciembre de 2026*
+> **📅 Edición de Hoy: N° 96** — *Miércoles, 23 de Diciembre de 2026*
 >
 > 🌐 **Idioma:** **Español** &nbsp;|&nbsp; [🇺🇸 Read in English (README.md)](README.md)
 
-![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_95-black?style=for-the-badge)
+![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_96-black?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/Idioma-Espa%C3%B1ol-yellow?style=for-the-badge)
 ![Noticias](https://img.shields.io/badge/Noticias-5_Diarias-blue?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,70 +17,70 @@ Bienvenido a **The CyberAI Gazette**, tu periódico digital automatizado. Cada d
 
 ## 📢 TITULAR PRINCIPAL (LEAD STORY)
 
-### 📌 [OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code](https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** SecurityWeek &nbsp;|&nbsp; *Original:* `OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code`
+### 📌 [Una campaña asistida por IA se dirige a empresas aeroespaciales y de defensa de EE. UU. y Europa](https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** SecurityWeek &nbsp;|&nbsp; *Original:* `AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe`
 
-- 📌 **¿Qué sucedió?**: OpenAI on Monday released GPT-6.2 Cyber, a specialized AI model that can analyze compiled software and firmware to uncover vulnerabilities, develop exploits, and produce patches without access to source code.
+- 📌 **¿Qué sucedió?**: Más de 130 organizaciones de los sectores aeroespacial y de defensa de Estados Unidos y Europa fueron objeto de una campaña asistida por IA, según informa Hunt.io.
 
-- 🔍 **Detalles clave**: During internal testing, the model required minimal human intervention to investigate and find security flaws affecting operating systems, networking equipment, mobile phones, and hardware security devices.
+- 🔍 **Detalles clave**: Entre octubre y noviembre, la empresa de ciberseguridad identificó cuatro servidores que contenían aproximadamente 30 000 archivos que ponían al descubierto toda la operación. Implicaba que los agentes ejecutaran la mayoría de los flujos de trabajo y que una persona creara las listas de objetivos y definiera el alcance.
 
-- 💡 **Impacto y contexto**: In one case, GPT-6.2 Cyber determined how six vulnerabilities in a proprietary network security appliance could be combined to enable remote, unauthenticated attackers to gain root access.
+- 💡 **Impacto y contexto**: Los atacantes utilizaron cuatro nodos con distintas funciones operativas, entre ellos un «pipeline» Hermes, el «framework» Artex (el mayor de los cuatro), un servidor para sondear a los asistentes de IA y un nodo para la agregación de inteligencia.
 
-👉 **[Ver nota original completa en SecurityWeek (inglés) ↗](https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/)**
+👉 **[Ver nota original completa en SecurityWeek (inglés) ↗](https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/)**
 
 ---
 
 ## 📰 COLUMNAS DESTACADAS DEL DÍA (4 Noticias)
 
-### 🔹 Columna 2: [Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed](https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed`
+### 🔹 Columna 2: [Meta me está haciendo «glasslighting» con la privacidad de las gafas inteligentes](https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `Meta is glasslighting me on smart glasses privacy`
 
-- 📌 **¿Qué sucedió?**: An Indian nonprofit has urged the country’s antitrust watchdog to block Meta’s AI assistant Muse on WhatsApp in India unless the company restores access to rival AI bots on the messaging platform, TechCrunch has learned.
+- 📌 **¿Qué sucedió?**: El mes pasado, recibí un extraño correo electrónico de Meta. Un portavoz, Thomas Richards, se puso en contacto conmigo para decirme que la empresa llevaba años incluyendo una función de privacidad única en sus gafas inteligentes, una función que debería haber disipado los temores de los defensores de la privacidad y de los consumidores preocupados. Dijo que la función oculta automáticamente los rostros y
 
-- 🔍 **Detalles clave**: In its complaint filed with the Competition Commission of India (CCI) last week, nonprofit Together We Fight Society seeks the restrictions if the regulator declines to direct Meta to restore access to WhatsApp for third-party AI assistants and agents, according to the 505-page filing reviewed by TechCrunch.
+- 🔍 **Detalles clave**: Dada la reacción negativa a las «gafas de pervertido», la respuesta obvia es apostar por la transparencia. Meta parece estar optando por la confusión.
 
-- 💡 **Impacto y contexto**: The complaint comes as Meta looks to expand its AI offerings in India, where WhatsApp has more than 500 million users — the messaging platform’s largest market by users. The company launched Muse in the country last week, just two days after it cut off third-party AI agents from using WhatsApp’s Business API to serve
+- 💡 **Impacto y contexto**: Me pareció extraño, porque llevo años siguiendo de cerca las gafas con IA de Meta y nunca había oído a Meta mencionar esto.
 
-🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/)**
-
----
-
-### 🔹 Columna 3: [Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks](https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** SecurityWeek &nbsp;|&nbsp; *Original:* `Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks`
-
-- 📌 **¿Qué sucedió?**: Data breaches targeting dozens of Australian businesses and institutions this month were orchestrated by criminal syndicates overseas, rather than by state actors, cybersecurity officials in Australia said Tuesday.
-
-- 🔍 **Detalles clave**: The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries for the rest of the year after personal information belonging to millions of customers was exposed. The shift to manual systems when the company took parts of
-
-- 💡 **Impacto y contexto**: The Woolworths hack was just one in a seemingly daily stream of such breaches in recent weeks, but officials hadn’t disclosed who they believed was behind the attacks until Tuesday.
-
-🔗 **[Ver nota original completa en SecurityWeek (inglés) ↗](https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/)**
+🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses)**
 
 ---
 
-### 🔹 Columna 4: [Google admits AI search is making ‘far fewer people’ visit websites](https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `Google admits AI search is making ‘far fewer people’ visit websites`
+### 🔹 Columna 3: [Una vulnerabilidad de DNSSEC permite a los atacantes engañar a los principales resolutores DNS para que autentiquen respuestas falsificadas](https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers`
 
-- 📌 **¿Qué sucedió?**: Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they’re sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that
+- 📌 **¿Qué sucedió?**: Un fallo en la validación de DNSSEC permitió que tres resolutores DNS muy utilizados, BIND, Knot Resolver y PowerDNS Recursor, devolvieran direcciones falsificadas para nombres inexistentes y marcaran las respuestas como autenticadas.
 
-- 🔍 **Detalles clave**: Google admits AI search is making ‘far fewer people’ visit websites
+- 🔍 **Detalles clave**: Un atacante solo necesitaba un dominio propio firmado con DNSSEC para hacer que un resolutor vulnerable proporcionara respuestas falsificadas para nombres inexistentes en la zona principal superior, sin necesidad de interceptar el tráfico ni de robar claves. Los cuatro proyectos afectados, entre ellos Unbound, publicaron parches el 22 de julio.
 
-- 💡 **Impacto y contexto**: In a now-removed blog post, Google said the ‘contract between websites and crawlers’ is ‘breaking.’
+- 💡 **Impacto y contexto**: Los tres resolutores activaron el indicador de datos autenticados (AD) en las respuestas falsificadas en las pruebas realizadas por Unit 42 de Palo Alto Networks y por investigadores de la Universidad de Purdue, la Universidad de Texas en Dallas y la Universidad de California en Irvine.
 
-🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites)**
+🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html)**
 
 ---
 
-### 🔹 Columna 5: [1 Million Email Addresses Exposed in Nestle Data Breach](https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** SecurityWeek &nbsp;|&nbsp; *Original:* `1 Million Email Addresses Exposed in Nestle Data Breach`
+### 🔹 Columna 4: [No Human in the Loop](https://www.theverge.com/features/1055139/no-human-in-the-loop)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `No human in the loop`
 
-- 📌 **¿Qué sucedió?**: Over 1 million email addresses were likely exposed in a data breach the Swiss food and beverage company Nestle suffered earlier this month.
+- 📌 **¿Qué sucedió?**: Timeback es «de lejos el mejor producto que he creado en cuatro décadas». — Joe Liemandt, entrevista con Colossus en agosto de 2025
 
-- 🔍 **Detalles clave**: The incident came to light on December 7, when Nestle said it was investigating a potential cyberattack amid hacker claims of data theft.
+- 🔍 **Detalles clave**: Alpha School promete potenciar al máximo la educación de los niños. Está llevando a algunos a un «círculo vicioso».
 
-- 💡 **Impacto y contexto**: Three days later, the company confirmed unauthorized access to employee, consumer, and partner data and said it launched an investigation with help from external cybersecurity specialists. The company’s operations were not affected.
+- 💡 **Impacto y contexto**: Imagina que eres un alumno de primaria recién matriculado en el Colegio Alpha, un colegio supuestamente tan avanzado que, según afirma su propietario, deja obsoleto el actual modelo de educación primaria y secundaria. Es probable que tu familia sea adinerada según cualquier definición convencional, ya que la matrícula suele oscilar entre 40 000 y 75 000 $ al año. Llegas a tu centro local
 
-🔗 **[Ver nota original completa en SecurityWeek (inglés) ↗](https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/)**
+🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/features/1055139/no-human-in-the-loop)**
+
+---
+
+### 🔹 Columna 5: [548 CVE del kernel de Linux aparecen en un solo día, encabezados por una vulnerabilidad de lectura de la memoria del kernel local de 14 años de antigüedad](https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability`
+
+- 📌 **¿Qué sucedió?**: El proyecto del núcleo de Linux anunció ayer 548 CVE en un solo día, un 71 % más que en las dos semanas anteriores juntas.
+
+- 🔍 **Detalles clave**: Entre ellos se encuentra un fallo de 14 años de antigüedad en el controlador de red TUN que permite a un usuario local sin privilegios leer la memoria del núcleo en sistemas que permiten a dicho usuario crear los espacios de nombres y los dispositivos de red virtuales que requiere el ataque.
+
+- 💡 **Impacto y contexto**: El parche ya está incluido en los kernels estables publicados a finales de la semana pasada, pero los kernels de seguridad de Debian aún no lo incorporan.
+
+🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html)**
 
 ---
 
@@ -90,6 +90,7 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 
 | Edición | Fecha | Titular de Portada (Español) | Tópico |
 | :---: | :---: | :--- | :---: |
+| [#96](editions/2026/12/2026-12-23.md) | 2026-12-23 | [Una campaña asistida por IA se dirige a empresas aeroespa...](https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/) | 🛡️ Ciberseguridad |
 | [#95](editions/2026/12/2026-12-22.md) | 2026-12-22 | [OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Withou...](https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/) | 🛡️ Ciberseguridad |
 | [#94](editions/2026/12/2026-12-21.md) | 2026-12-21 | [Cómo SelectQuote convirtió el cumplimiento normativo en u...](https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control) | 🛡️ Ciberseguridad |
 | [#93](editions/2026/12/2026-12-20.md) | 2026-12-20 | [Mitel detalla ocho vulnerabilidades explotadas de MiColla...](https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/) | 🛡️ Ciberseguridad |
@@ -104,9 +105,8 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 | [#84](editions/2026/12/2026-12-10.md) | 2026-12-10 | [Expertos en ciberseguridad y demócratas acusan a las auto...](https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/) | 🛡️ Ciberseguridad |
 | [#83](editions/2026/12/2026-12-09.md) | 2026-12-09 | [NemesIIS hace honor a su nombre: los hackers están escane...](https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/) | 🛡️ Ciberseguridad |
 | [#82](editions/2026/12/2026-12-08.md) | 2026-12-08 | [Ready, Set, Remediate! Lessons From the Outlook Outage &a...](https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast) | 🛡️ Ciberseguridad |
-| [#81](editions/2026/12/2026-12-07.md) | 2026-12-07 | [Las revisiones de accesos son una farsa de cumplimiento n...](https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk) | 🛡️ Ciberseguridad |
 
-*... y 80 ediciones más en la carpeta `/editions`.*
+*... y 81 ediciones más en la carpeta `/editions`.*
 
 ---
 
