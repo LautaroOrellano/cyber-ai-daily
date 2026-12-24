@@ -1602,5 +1602,22 @@
       "https://www.theverge.com/features/1055139/no-human-in-the-loop",
       "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
     ]
+  },
+  {
+    "edition": 97,
+    "date": "2026-12-24",
+    "rel_path": "editions/2026/12/2026-12-24.md",
+    "title_en": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+    "title_es": "A medida que la IA detecta más fallos, las aseguradoras debaten el riesgo de filtración",
+    "category": "cyber",
+    "source": "Dark Reading",
+    "lead_link": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+    "story_links": [
+      "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+      "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+      "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/"
+    ]
   }
 ]

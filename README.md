@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Daily Chronicles of Artificial Intelligence, Hacks & Cybersecurity*
 
-> **📅 Today's Edition: Issue #96** — *Wednesday, December 23, 2026*
+> **📅 Today's Edition: Issue #97** — *Thursday, December 24, 2026*
 >
 > 🌐 **Language:** **English (Default)** &nbsp;|&nbsp; [🇪🇸 Leer en Español (README.es.md)](README.es.md)
 
-![Edition](https://img.shields.io/badge/Edition-Issue_%2396-black?style=for-the-badge)
+![Edition](https://img.shields.io/badge/Edition-Issue_%2397-black?style=for-the-badge)
 ![Language](https://img.shields.io/badge/Language-EN_%7C_ES-blue?style=for-the-badge)
 ![Stories](https://img.shields.io/badge/Stories-5_Daily-2088FF?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,135 +17,131 @@ Welcome to **The CyberAI Gazette**, an automated daily newspaper. Every day, a *
 
 ## 📢 LEAD STORY OF THE DAY
 
-### 📌 [AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe](https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/)
-> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** SecurityWeek
+### 📌 [As AI Finds More Flaws, Insurers Debate the Breach Risk](https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk)
+> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** Dark Reading
 
-- 📌 **What happened?**: More than 130 organizations in the aerospace and defense sectors in the US and Europe were targeted in an AI-assisted campaign, Hunt.io reports.
+- 📌 **What happened?**: The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.
 
-- 🔍 **Key details**: Between October and November, the cybersecurity firm identified four servers containing roughly 30,000 files that exposed the entire operation. It involved agents executing most of the workflows, and a human seeding the target lists and setting the scope.
-
-- 💡 **Context & Impact**: The attackers used four nodes with distinct operational roles, including a Hermes pipeline, the Artex framework (the largest of the four), a server for probing AI assistants, and a node for intelligence aggregation.
+- 🔍 **Key details**: Read the full original coverage in the link below.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Una campaña asistida por IA se dirige a empresas aeroespaciales y de defensa de EE. UU. y Europa*
+> **Título en español:** *A medida que la IA detecta más fallos, las aseguradoras debaten el riesgo de filtración*
 
-- 📌 **¿Qué sucedió?**: Más de 130 organizaciones de los sectores aeroespacial y de defensa de Estados Unidos y Europa fueron objeto de una campaña asistida por IA, según informa Hunt.io.
+- 📌 **¿Qué sucedió?**: El consenso es claro: la inteligencia artificial ha aumentado el número de vulnerabilidades notificadas. Pero si eso dará lugar a más brechas de seguridad es algo que está por ver.
 
-- 🔍 **Detalles clave**: Entre octubre y noviembre, la empresa de ciberseguridad identificó cuatro servidores que contenían aproximadamente 30 000 archivos que ponían al descubierto toda la operación. Implicaba que los agentes ejecutaran la mayoría de los flujos de trabajo y que una persona creara las listas de objetivos y definiera el alcance.
-
-- 💡 **Impacto y contexto**: Los atacantes utilizaron cuatro nodos con distintas funciones operativas, entre ellos un «pipeline» Hermes, el «framework» Artex (el mayor de los cuatro), un servidor para sondear a los asistentes de IA y un nodo para la agregación de inteligencia.
+- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
 
 </details>
 
-👉 **[Read full article on SecurityWeek ↗](https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/)**
+👉 **[Read full article on Dark Reading ↗](https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk)**
 
 ---
 
 ## 📰 TOP HIGHLIGHTS (4 Stories)
 
-### 🔹 Column 2: [Meta is glasslighting me on smart glasses privacy](https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses)
+### 🔹 Column 2: [Meta employees knew AI answers might ‘drive traffic away from publishers’](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes)
 > **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** The Verge AI
 
-- 📌 **What happened?**: Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses — one that should’ve eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and...
+- 📌 **What happened?**: An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that “we’re benefitting from their content without sharing the benefits($$).”
 
-- 🔍 **Key details**: Given the ‘pervert glasses’ backlash, the obvious answer is embracing transparency. Meta seems to be choosing confusion.
+- 🔍 **Key details**: Meta employees knew AI answers might ‘drive traffic away from publishers’
 
-- 💡 **Context & Impact**: This was strange because I’ve been closely covering Meta’s AI glasses for years, and I’d never once heard Meta mention this.
-
-<details>
-<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
-<br>
-> **Título en español:** *Meta me está haciendo «glasslighting» con la privacidad de las gafas inteligentes*
-
-- 📌 **¿Qué sucedió?**: El mes pasado, recibí un extraño correo electrónico de Meta. Un portavoz, Thomas Richards, se puso en contacto conmigo para decirme que la empresa llevaba años incluyendo una función de privacidad única en sus gafas inteligentes, una función que debería haber disipado los temores de los defensores de la privacidad y de los consumidores preocupados. Dijo que la función oculta automáticamente los rostros y
-
-- 🔍 **Detalles clave**: Dada la reacción negativa a las «gafas de pervertido», la respuesta obvia es apostar por la transparencia. Meta parece estar optando por la confusión.
-
-- 💡 **Impacto y contexto**: Me pareció extraño, porque llevo años siguiendo de cerca las gafas con IA de Meta y nunca había oído a Meta mencionar esto.
-
-</details>
-
-🔗 **[Read full article on The Verge AI ↗](https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses)**
-
----
-
-### 🔹 Column 3: [DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers](https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html)
-> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** The Hacker News
-
-- 📌 **What happened?**: A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated.
-
-- 🔍 **Key details**: An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or stolen keys. All four affected projects, Unbound among them, shipped fixes on July 22.
-
-- 💡 **Context & Impact**: The three resolvers set the Authenticated Data (AD) flag on the forged answers in tests by Palo Alto Networks' Unit 42 and researchers at Purdue University, the University of Texas at Dallas and the University of California, Irvine.
+- 💡 **Context & Impact**: An unredacted filing from Entrepreneur magazine’s lawsuit reveals Meta knew the risk it posed to websites.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Una vulnerabilidad de DNSSEC permite a los atacantes engañar a los principales resolutores DNS para que autentiquen respuestas falsificadas*
+> **Título en español:** *Los empleados de Meta sabían que las respuestas de la IA podrían «desviar el tráfico de los editores»*
 
-- 📌 **¿Qué sucedió?**: Un fallo en la validación de DNSSEC permitió que tres resolutores DNS muy utilizados, BIND, Knot Resolver y PowerDNS Recursor, devolvieran direcciones falsificadas para nombres inexistentes y marcaran las respuestas como autenticadas.
+- 📌 **¿Qué sucedió?**: Un documento no redactado de la demanda por derechos de autor entre la revista Entrepreneur y Meta cita directamente a empleados de Meta hablando sobre el riesgo que sus modelos de IA suponían para los sitios web en los que se estaban entrenando. Uno de ellos admitió que «nos estamos beneficiando de su contenido sin compartir los beneficios ($$).»
 
-- 🔍 **Detalles clave**: Un atacante solo necesitaba un dominio propio firmado con DNSSEC para hacer que un resolutor vulnerable proporcionara respuestas falsificadas para nombres inexistentes en la zona principal superior, sin necesidad de interceptar el tráfico ni de robar claves. Los cuatro proyectos afectados, entre ellos Unbound, publicaron parches el 22 de julio.
+- 🔍 **Detalles clave**: Los empleados de Meta sabían que las respuestas de la IA podrían «desviar el tráfico de los editores»
 
-- 💡 **Impacto y contexto**: Los tres resolutores activaron el indicador de datos autenticados (AD) en las respuestas falsificadas en las pruebas realizadas por Unit 42 de Palo Alto Networks y por investigadores de la Universidad de Purdue, la Universidad de Texas en Dallas y la Universidad de California en Irvine.
+- 💡 **Impacto y contexto**: Un documento no expurgado de la demanda de la revista «Entrepreneur» revela que Meta sabía el riesgo que suponía para los sitios web.
 
 </details>
 
-🔗 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html)**
+🔗 **[Read full article on The Verge AI ↗](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes)**
 
 ---
 
-### 🔹 Column 4: [No human in the loop](https://www.theverge.com/features/1055139/no-human-in-the-loop)
+### 🔹 Column 3: [CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days](https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/)
+> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** SecurityWeek
+
+- 📌 **What happened?**: Threat actors have been exploiting two vulnerabilities in Quantum CatDV as zero-days, and the US cybersecurity agency CISA is asking for their immediate patching.
+
+- 🔍 **Key details**: A media asset management (MAM) backend, Quantum CatDV Server (formerly Square Box CatDV) provides content discovery, organization, and workflow automation.
+
+- 💡 **Context & Impact**: Tracked as CVE-2026-156441 (CVSS score of 9.1) and CVE-2026-156442 (CVSS score of 7.7), the two security defects impact CatDV before version 10.8.1 and have been exploited in the wild as zero-days.
+
+<details>
+<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
+<br>
+> **Título en español:** *La CISA ordena correcciones urgentes para dos vulnerabilidades de día cero de Quantum CatDV*
+
+- 📌 **¿Qué sucedió?**: Los actores de amenazas han estado explotando dos vulnerabilidades de Quantum CatDV como vulnerabilidades de día cero, y la agencia de ciberseguridad estadounidense CISA pide que se apliquen parches de inmediato.
+
+- 🔍 **Detalles clave**: Quantum CatDV Server (anteriormente Square Box CatDV), un «backend» de gestión de activos multimedia (MAM), permite descubrir contenidos, organizarlos y automatizar los flujos de trabajo.
+
+- 💡 **Impacto y contexto**: Los dos defectos de seguridad, identificados como CVE-2026-156441 (puntuación CVSS de 9,1) y CVE-2026-156442 (puntuación CVSS de 7,7), afectan a CatDV en versiones anteriores a la 10.8.1 y se han explotado en entornos reales como vulnerabilidades de día cero.
+
+</details>
+
+🔗 **[Read full article on SecurityWeek ↗](https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/)**
+
+---
+
+### 🔹 Column 4: [The night sky is not your server farm](https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky)
 > **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** The Verge AI
 
-- 📌 **What happened?**: Timeback is “the single best product I’ve ever built, in four decades, by far.” — Joe Liemandt, August 2025 interview with Colossus
+- 📌 **What happened?**: Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what’s the solution?
 
-- 🔍 **Key details**: Alpha School promises to supercharge kids’ education. It’s sending some into a ‘doom loop.’
+- 🔍 **Key details**: Tech companies want to dodge NIMBY backlash by launching giant data centers into orbit. Scientists warn we’re trading local problems for a global catastrophe.
 
-- 💡 **Context & Impact**: Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by any conventional definition, as tuition typically runs between $40,000 and $75,000 annually. You arrive at your local...
+- 💡 **Context & Impact**: Tech companies want to dodge NIMBY backlash by launching giant data centers into orbit. Scientists warn we’re trading local problems for a global catastrophe.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *No Human in the Loop*
+> **Título en español:** *El cielo nocturno no es tu granja de servidores*
 
-- 📌 **¿Qué sucedió?**: Timeback es «de lejos el mejor producto que he creado en cuatro décadas». — Joe Liemandt, entrevista con Colossus en agosto de 2025
+- 📌 **¿Qué sucedió?**: Todo el mundo odia los centros de datos. O al menos todo el mundo odia tener centros de datos cerca. Pero, al parecer, todos queremos cada vez más potencia de computación, así que ¿cuál es la solución?
 
-- 🔍 **Detalles clave**: Alpha School promete potenciar al máximo la educación de los niños. Está llevando a algunos a un «círculo vicioso».
+- 🔍 **Detalles clave**: Las empresas tecnológicas quieren evitar las reacciones adversas del «no en mi patio trasero» (NIMBY) lanzando centros de datos gigantes a órbita. Los científicos advierten de que estamos cambiando problemas locales por una catástrofe global.
 
-- 💡 **Impacto y contexto**: Imagina que eres un alumno de primaria recién matriculado en el Colegio Alpha, un colegio supuestamente tan avanzado que, según afirma su propietario, deja obsoleto el actual modelo de educación primaria y secundaria. Es probable que tu familia sea adinerada según cualquier definición convencional, ya que la matrícula suele oscilar entre 40 000 y 75 000 $ al año. Llegas a tu centro local
+- 💡 **Impacto y contexto**: Las empresas tecnológicas quieren evitar las reacciones adversas del «no en mi patio trasero» (NIMBY) lanzando centros de datos gigantes a órbita. Los científicos advierten que estamos cambiando problemas locales por una catástrofe global.
 
 </details>
 
-🔗 **[Read full article on The Verge AI ↗](https://www.theverge.com/features/1055139/no-human-in-the-loop)**
+🔗 **[Read full article on The Verge AI ↗](https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky)**
 
 ---
 
-### 🔹 Column 5: [548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability](https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html)
-> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** The Hacker News
+### 🔹 Column 5: [Three Movable Type Vulnerabilities Exploited in Attacks](https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/)
+> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** SecurityWeek
 
-- 📌 **What happened?**: The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined.
+- 📌 **What happened?**: The US Cybersecurity and Infrastructure Security Agency (CISA) has added two Movable Type flaws to its Known Exploited Vulnerabilities (KEV) catalog, calling for their immediate patching.
 
-- 🔍 **Key details**: Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires.
+- 🔍 **Key details**: Movable Type is a content management system (CMS) and publishing platform developed by Six Apart. The flaws added to CISA KEV are CVE-2026-125615 (CVSS score of 9.3) and CVE-2026-144980 (CVSS score of 8.7).
 
-- 💡 **Context & Impact**: The fix is already in the stable kernels released late last week, but Debian's security kernels do not yet include it.
+- 💡 **Context & Impact**: CVE-2026-125615 is an OS command injection flaw disclosed on December 1. It can be exploited by remote, unauthenticated attackers by sending crafted requests in the installation wizard.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *548 CVE del kernel de Linux aparecen en un solo día, encabezados por una vulnerabilidad de lectura de la memoria del kernel local de 14 años de antigüedad*
+> **Título en español:** *Tres vulnerabilidades de Movable Type explotadas en ataques*
 
-- 📌 **¿Qué sucedió?**: El proyecto del núcleo de Linux anunció ayer 548 CVE en un solo día, un 71 % más que en las dos semanas anteriores juntas.
+- 📌 **¿Qué sucedió?**: La Agencia de Ciberseguridad y Seguridad de las Infraestructuras de EE. UU. (CISA) ha añadido dos vulnerabilidades de Movable Type a su catálogo de vulnerabilidades explotadas conocidas (KEV), y ha pedido que se apliquen parches de inmediato.
 
-- 🔍 **Detalles clave**: Entre ellos se encuentra un fallo de 14 años de antigüedad en el controlador de red TUN que permite a un usuario local sin privilegios leer la memoria del núcleo en sistemas que permiten a dicho usuario crear los espacios de nombres y los dispositivos de red virtuales que requiere el ataque.
+- 🔍 **Detalles clave**: Movable Type es un sistema de gestión de contenidos (CMS) y una plataforma de publicación desarrollada por Six Apart. Las vulnerabilidades añadidas al KEV de la CISA son CVE-2026-125615 (puntuación CVSS de 9,3) y CVE-2026-144980 (puntuación CVSS de 8,7).
 
-- 💡 **Impacto y contexto**: El parche ya está incluido en los kernels estables publicados a finales de la semana pasada, pero los kernels de seguridad de Debian aún no lo incorporan.
+- 💡 **Impacto y contexto**: CVE-2026-125615 es una vulnerabilidad de inyección de comandos del sistema operativo que se dio a conocer el 1 de diciembre. Pueden explotarla atacantes remotos no autenticados enviando solicitudes especialmente diseñadas en el asistente de instalación.
 
 </details>
 
-🔗 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html)**
+🔗 **[Read full article on SecurityWeek ↗](https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/)**
 
 ---
 
@@ -155,6 +151,7 @@ All previous editions are permanently preserved. Browse them here:
 
 | Issue | Date | Lead Headline | Topic |
 | :---: | :---: | :--- | :---: |
+| [#97](editions/2026/12/2026-12-24.md) | 2026-12-24 | [As AI Finds More Flaws, Insurers Debate the Breach Risk](https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk) | 🛡️ Cybersecurity |
 | [#96](editions/2026/12/2026-12-23.md) | 2026-12-23 | [AI-Assisted Campaign Targets Aerospace and Defense Firms in US...](https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/) | 🛡️ Cybersecurity |
 | [#95](editions/2026/12/2026-12-22.md) | 2026-12-22 | [OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Sou...](https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/) | 🛡️ Cybersecurity |
 | [#94](editions/2026/12/2026-12-21.md) | 2026-12-21 | [How SelectQuote Turned Compliance Into Better Access Control](https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control) | 🛡️ Cybersecurity |
@@ -169,9 +166,8 @@ All previous editions are permanently preserved. Browse them here:
 | [#85](editions/2026/12/2026-12-11.md) | 2026-12-11 | [Trump memo directs agencies to improve security with AI ‘where...](https://fedscoop.com/trump-memo-agency-ai-security-threats-si/) | 🛡️ Cybersecurity |
 | [#84](editions/2026/12/2026-12-10.md) | 2026-12-10 | [Cyber experts, Democrats accuse feds of being asleep at the wh...](https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/) | 🛡️ Cybersecurity |
 | [#83](editions/2026/12/2026-12-09.md) | 2026-12-09 | [NemesIIS is living up to its name: Hackers are scanning server...](https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/) | 🛡️ Cybersecurity |
-| [#82](editions/2026/12/2026-12-08.md) | 2026-12-08 | [Ready, Set, Remediate! Lessons From the Outlook Outage &amp; B...](https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast) | 🛡️ Cybersecurity |
 
-*... and 81 more archived editions in `/editions` directory.*
+*... and 82 more archived editions in `/editions` directory.*
 
 ---
 
