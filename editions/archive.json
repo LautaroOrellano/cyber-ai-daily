@@ -1619,5 +1619,22 @@
       "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
       "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/"
     ]
+  },
+  {
+    "edition": 98,
+    "date": "2026-12-25",
+    "rel_path": "editions/2026/12/2026-12-25.md",
+    "title_en": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+    "title_es": "Otras noticias: RSA Quantum Research, empresas energéticas polacas hackeadas, vulnerabilidad de SMB de Windows sin parchear",
+    "category": "cyber",
+    "source": "SecurityWeek",
+    "lead_link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+    "story_links": [
+      "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+      "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+    ]
   }
 ]

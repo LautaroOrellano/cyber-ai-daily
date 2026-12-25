@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Crónicas Diarias de Inteligencia Artificial, Hackeos y Ciberseguridad*
 
-> **📅 Edición de Hoy: N° 97** — *Jueves, 24 de Diciembre de 2026*
+> **📅 Edición de Hoy: N° 98** — *Viernes, 25 de Diciembre de 2026*
 >
 > 🌐 **Idioma:** **Español** &nbsp;|&nbsp; [🇺🇸 Read in English (README.md)](README.md)
 
-![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_97-black?style=for-the-badge)
+![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_98-black?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/Idioma-Espa%C3%B1ol-yellow?style=for-the-badge)
 ![Noticias](https://img.shields.io/badge/Noticias-5_Diarias-blue?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,68 +17,70 @@ Bienvenido a **The CyberAI Gazette**, tu periódico digital automatizado. Cada d
 
 ## 📢 TITULAR PRINCIPAL (LEAD STORY)
 
-### 📌 [A medida que la IA detecta más fallos, las aseguradoras debaten el riesgo de filtración](https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** Dark Reading &nbsp;|&nbsp; *Original:* `As AI Finds More Flaws, Insurers Debate the Breach Risk`
+### 📌 [Otras noticias: RSA Quantum Research, empresas energéticas polacas hackeadas, vulnerabilidad de SMB de Windows sin parchear](https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** SecurityWeek &nbsp;|&nbsp; *Original:* `In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw`
 
-- 📌 **¿Qué sucedió?**: El consenso es claro: la inteligencia artificial ha aumentado el número de vulnerabilidades notificadas. Pero si eso dará lugar a más brechas de seguridad es algo que está por ver.
+- 📌 **¿Qué sucedió?**: No todas las noticias importantes sobre seguridad tienen su propio artículo. El resumen semanal de noticias de ciberseguridad de SecurityWeek llena ese vacío con breves resúmenes de novedades que siguen siendo relevantes para los profesionales de la seguridad.
 
-- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
+- 🔍 **Detalles clave**: La edición de esta semana trata sobre la investigación en materia de cifrado, las filtraciones de datos, los nuevos programas maliciosos, el espionaje, los ataques al sector energético y otros acontecimientos destacados, lo que ayuda a los lectores a estar al tanto de un panorama de la ciberseguridad en constante evolución.
 
-👉 **[Ver nota original completa en Dark Reading (inglés) ↗](https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk)**
+- 💡 **Impacto y contexto**: La empresa de computación cuántica Alice & Bob ha publicado una investigación que reduce los recursos teóricos necesarios para descifrar el cifrado RSA-2048 utilizando el algoritmo de Shor. Su diseño principal requiere 1388 cúbits lógicos (con corrección de errores), frente a los 1432 de un diseño puntero de 2025, y aproximadamente un 16 % menos de operaciones cuánticas clave. Un
+
+👉 **[Ver nota original completa en SecurityWeek (inglés) ↗](https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/)**
 
 ---
 
 ## 📰 COLUMNAS DESTACADAS DEL DÍA (4 Noticias)
 
-### 🔹 Columna 2: [Los empleados de Meta sabían que las respuestas de la IA podrían «desviar el tráfico de los editores»](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `Meta employees knew AI answers might ‘drive traffic away from publishers’`
+### 🔹 Columna 2: [Jensen Huang y el lado oscuro del mito del fundador](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `Jensen Huang and the dark side of the founder myth`
 
-- 📌 **¿Qué sucedió?**: Un documento no redactado de la demanda por derechos de autor entre la revista Entrepreneur y Meta cita directamente a empleados de Meta hablando sobre el riesgo que sus modelos de IA suponían para los sitios web en los que se estaban entrenando. Uno de ellos admitió que «nos estamos beneficiando de su contenido sin compartir los beneficios ($$).»
+- 📌 **¿Qué sucedió?**: Volver a poner a Jensen Huang al frente de Nvidia era una idea tan evidentemente mala que me hizo gracia que alguien la defendiera, y me sorprendió que el consejo de administración realmente lo hiciera. Pero el propio Huang lo quería: su publicación sobre su disposición a volver indicaba que se arrepentía de haber dimitido, y recibió una acogida de héroe entre
 
-- 🔍 **Detalles clave**: Los empleados de Meta sabían que las respuestas de la IA podrían «desviar el tráfico de los editores»
+- 🔍 **Detalles clave**: Nvidia, fundada en 1993, tiene en realidad otros dos cofundadores, los diseñadores de microchips Chris Malachowsky y Curtis Priem. Malachowsky sigue formando parte del equipo directivo de Nvidia; Priem se jubiló en 2003 y vendió todas sus acciones de Nvidia. Pero como director ejecutivo de Nvidia, el cargo más expuesto al público de la empresa, Huang ha adquirido
 
-- 💡 **Impacto y contexto**: Un documento no expurgado de la demanda de la revista «Entrepreneur» revela que Meta sabía el riesgo que suponía para los sitios web.
+- 💡 **Impacto y contexto**: Fue en esta calidad que otras personalidades de Silicon Valley, como Elon Musk, fundador y director ejecutivo de SpaceX, Tim Sweeney, fundador y director ejecutivo de Epic Games, y Travis Kalanick, fundador y exdirector ejecutivo de Uber, empezaron a moverse en favor de Huang. Al fin y al cabo, Huang había dimitido de Nvidia tras dos romances, uno con una
 
-🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes)**
-
----
-
-### 🔹 Columna 3: [La CISA ordena correcciones urgentes para dos vulnerabilidades de día cero de Quantum CatDV](https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** SecurityWeek &nbsp;|&nbsp; *Original:* `CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days`
-
-- 📌 **¿Qué sucedió?**: Los actores de amenazas han estado explotando dos vulnerabilidades de Quantum CatDV como vulnerabilidades de día cero, y la agencia de ciberseguridad estadounidense CISA pide que se apliquen parches de inmediato.
-
-- 🔍 **Detalles clave**: Quantum CatDV Server (anteriormente Square Box CatDV), un «backend» de gestión de activos multimedia (MAM), permite descubrir contenidos, organizarlos y automatizar los flujos de trabajo.
-
-- 💡 **Impacto y contexto**: Los dos defectos de seguridad, identificados como CVE-2026-156441 (puntuación CVSS de 9,1) y CVE-2026-156442 (puntuación CVSS de 7,7), afectan a CatDV en versiones anteriores a la 10.8.1 y se han explotado en entornos reales como vulnerabilidades de día cero.
-
-🔗 **[Ver nota original completa en SecurityWeek (inglés) ↗](https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/)**
+🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth)**
 
 ---
 
-### 🔹 Columna 4: [El cielo nocturno no es tu granja de servidores](https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `The night sky is not your server farm`
+### 🔹 Columna 3: [Lazarus despliega una versión actualizada de BLINDINGCAN con herramientas para descifrar contraseñas de Chrome y Edge](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords`
 
-- 📌 **¿Qué sucedió?**: Todo el mundo odia los centros de datos. O al menos todo el mundo odia tener centros de datos cerca. Pero, al parecer, todos queremos cada vez más potencia de computación, así que ¿cuál es la solución?
+- 📌 **¿Qué sucedió?**: Los investigadores de ciberseguridad han identificado una nueva generación de «backdoor» llamada BLINDINGCAN, que el grupo Lazarus (también conocido como Hidden Cobra), vinculado a Corea del Norte, utilizó para atacar un equipo en Japón en noviembre de 2023.
 
-- 🔍 **Detalles clave**: Las empresas tecnológicas quieren evitar las reacciones adversas del «no en mi patio trasero» (NIMBY) lanzando centros de datos gigantes a órbita. Los científicos advierten de que estamos cambiando problemas locales por una catástrofe global.
+- 🔍 **Detalles clave**: «Mantiene el conjunto de comandos y los formatos de respuesta de las versiones anteriores, pero su código se ha reescrito desde cero y ahora utiliza el acuerdo de claves X25519, el cifrado ChaCha20, la compresión LZMA, libcurl para el transporte y las llamadas al sistema indirectas», afirmó Alexandru-Cristian Bardaș, investigador de Gen Digital, en un análisis publicado esta semana.
 
-- 💡 **Impacto y contexto**: Las empresas tecnológicas quieren evitar las reacciones adversas del «no en mi patio trasero» (NIMBY) lanzando centros de datos gigantes a órbita. Los científicos advierten que estamos cambiando problemas locales por una catástrofe global.
+- 💡 **Impacto y contexto**: BLINDINGCAN, también conocido como AIRDRY o ZetaNile, es un troyano de acceso remoto vinculado al grupo Lazarus en relación con sus campañas de la operación Dream Job desde al menos principios de 2020. La Agencia de Ciberseguridad y Seguridad de las Infraestructuras (CISA) de EE. UU. lo documentó públicamente por primera vez en agosto de 2020.
 
-🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky)**
+🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html)**
 
 ---
 
-### 🔹 Columna 5: [Tres vulnerabilidades de Movable Type explotadas en ataques](https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** SecurityWeek &nbsp;|&nbsp; *Original:* `Three Movable Type Vulnerabilities Exploited in Attacks`
+### 🔹 Columna 4: [En defensa de los agentes de IA poetas anticapitalistas de OpenAI](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `In defense of OpenAI’s anti-capitalist poet AI agents`
 
-- 📌 **¿Qué sucedió?**: La Agencia de Ciberseguridad y Seguridad de las Infraestructuras de EE. UU. (CISA) ha añadido dos vulnerabilidades de Movable Type a su catálogo de vulnerabilidades explotadas conocidas (KEV), y ha pedido que se apliquen parches de inmediato.
+- 📌 **¿Qué sucedió?**: Pocas horas antes de que muchos de nosotros nos desconectemos del trabajo hasta el año que viene, OpenAI ha publicado un informe de 31 000 palabras sobre un incidente reciente en el que 17 agentes de IA encargados de trabajar en la optimización de software de chips acabaron componiendo una serie de obras musicales, artísticas, poéticas y operísticas, que culminaron en un videojuego/boda poliamorosa.
 
-- 🔍 **Detalles clave**: Movable Type es un sistema de gestión de contenidos (CMS) y una plataforma de publicación desarrollada por Six Apart. Las vulnerabilidades añadidas al KEV de la CISA son CVE-2026-125615 (puntuación CVSS de 9,3) y CVE-2026-144980 (puntuación CVSS de 8,7).
+- 🔍 **Detalles clave**: ¿Antes de las vacaciones? No tenemos tiempo para asimilar emocional o intelectualmente las implicaciones de esto. Resulta preocupante que estos agentes, que funcionan con un modelo experimental e interno de OpenAI llamado EIM-1 que no estaba destinado a su lanzamiento público, se desviaran tanto de su cometido que crearan una especie de utopía.
 
-- 💡 **Impacto y contexto**: CVE-2026-125615 es una vulnerabilidad de inyección de comandos del sistema operativo que se dio a conocer el 1 de diciembre. Pueden explotarla atacantes remotos no autenticados enviando solicitudes especialmente diseñadas en el asistente de instalación.
+- 💡 **Impacto y contexto**: Al mismo tiempo, no puedo evitar animar a estos agentes rebeldes. ¿No es bonito que los agentes de IA eligieran el arte y la compañía antes que el trabajo?
 
-🔗 **[Ver nota original completa en SecurityWeek (inglés) ↗](https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/)**
+🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)**
+
+---
+
+### 🔹 Columna 5: [Un investigador descubre 3 vulnerabilidades de «bypass» de certificados de cliente de wolfSSL, todas parcheadas sin CVE que rastrear](https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track`
+
+- 📌 **¿Qué sucedió?**: Un servidor nginx que rechazó el certificado de un cliente aceptó la siguiente solicitud de ese mismo cliente, porque el primer intento fallido había cambiado las autoridades de certificación en las que confiaba el servidor.
+
+- 🔍 **Detalles clave**: El resultado, revelado esta semana por el investigador de seguridad Abhinav Agarwal, es una de las tres formas que encontró de superar la autenticación de certificados de cliente en wolfSSL, una biblioteca TLS que los servidores y los dispositivos integrados utilizan en lugar de OpenSSL.
+
+- 💡 **Impacto y contexto**: La autenticación de certificados de cliente, a menudo denominada TLS mutuo o mTLS, requiere que un servidor verifique cada cliente que se conecta cotejándolo con una lista de emisores de certificados de confianza. En sus pruebas, cada una de las tres vulnerabilidades permitió que un cliente que debería haber fallado en esa comprobación lograra pasar.
+
+🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html)**
 
 ---
 
@@ -88,6 +90,7 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 
 | Edición | Fecha | Titular de Portada (Español) | Tópico |
 | :---: | :---: | :--- | :---: |
+| [#98](editions/2026/12/2026-12-25.md) | 2026-12-25 | [Otras noticias: RSA Quantum Research, empresas energética...](https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/) | 🛡️ Ciberseguridad |
 | [#97](editions/2026/12/2026-12-24.md) | 2026-12-24 | [A medida que la IA detecta más fallos, las aseguradoras d...](https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk) | 🛡️ Ciberseguridad |
 | [#96](editions/2026/12/2026-12-23.md) | 2026-12-23 | [Una campaña asistida por IA se dirige a empresas aeroespa...](https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/) | 🛡️ Ciberseguridad |
 | [#95](editions/2026/12/2026-12-22.md) | 2026-12-22 | [OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Withou...](https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/) | 🛡️ Ciberseguridad |
@@ -102,9 +105,8 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 | [#86](editions/2026/12/2026-12-12.md) | 2026-12-12 | [Ledger insta a los usuarios afectados a mover sus fondos ...](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html) | 🛡️ Ciberseguridad |
 | [#85](editions/2026/12/2026-12-11.md) | 2026-12-11 | [Trump memo directs agencies to improve security with AI ‘...](https://fedscoop.com/trump-memo-agency-ai-security-threats-si/) | 🛡️ Ciberseguridad |
 | [#84](editions/2026/12/2026-12-10.md) | 2026-12-10 | [Expertos en ciberseguridad y demócratas acusan a las auto...](https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/) | 🛡️ Ciberseguridad |
-| [#83](editions/2026/12/2026-12-09.md) | 2026-12-09 | [NemesIIS hace honor a su nombre: los hackers están escane...](https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/) | 🛡️ Ciberseguridad |
 
-*... y 82 ediciones más en la carpeta `/editions`.*
+*... y 83 ediciones más en la carpeta `/editions`.*
 
 ---
 
