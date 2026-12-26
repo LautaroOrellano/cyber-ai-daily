@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Crónicas Diarias de Inteligencia Artificial, Hackeos y Ciberseguridad*
 
-> **📅 Edición de Hoy: N° 98** — *Viernes, 25 de Diciembre de 2026*
+> **📅 Edición de Hoy: N° 99** — *Sábado, 26 de Diciembre de 2026*
 >
 > 🌐 **Idioma:** **Español** &nbsp;|&nbsp; [🇺🇸 Read in English (README.md)](README.md)
 
-![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_98-black?style=for-the-badge)
+![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_99-black?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/Idioma-Espa%C3%B1ol-yellow?style=for-the-badge)
 ![Noticias](https://img.shields.io/badge/Noticias-5_Diarias-blue?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,70 +17,70 @@ Bienvenido a **The CyberAI Gazette**, tu periódico digital automatizado. Cada d
 
 ## 📢 TITULAR PRINCIPAL (LEAD STORY)
 
-### 📌 [Otras noticias: RSA Quantum Research, empresas energéticas polacas hackeadas, vulnerabilidad de SMB de Windows sin parchear](https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** SecurityWeek &nbsp;|&nbsp; *Original:* `In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw`
+### 📌 [Una filtración en Nexi expone los datos de tarjetas de unas 42 000 transacciones, incluidos algunos CVV](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs`
 
-- 📌 **¿Qué sucedió?**: No todas las noticias importantes sobre seguridad tienen su propio artículo. El resumen semanal de noticias de ciberseguridad de SecurityWeek llena ese vacío con breves resúmenes de novedades que siguen siendo relevantes para los profesionales de la seguridad.
+- 📌 **¿Qué sucedió?**: El grupo italiano de pagos Nexi ha revelado que detectó un acceso no autorizado a sus sistemas, lo que permitió a los atacantes recopilar datos confidenciales de transacciones de pago de un «número limitado» de clientes.
 
-- 🔍 **Detalles clave**: La edición de esta semana trata sobre la investigación en materia de cifrado, las filtraciones de datos, los nuevos programas maliciosos, el espionaje, los ataques al sector energético y otros acontecimientos destacados, lo que ayuda a los lectores a estar al tanto de un panorama de la ciberseguridad en constante evolución.
+- 🔍 **Detalles clave**: El incidente, que se detectó el 10 de diciembre de 2026, permitió a atacantes desconocidos robar determinados datos de transacciones de pago, incluidos datos de tarjetas.
 
-- 💡 **Impacto y contexto**: La empresa de computación cuántica Alice & Bob ha publicado una investigación que reduce los recursos teóricos necesarios para descifrar el cifrado RSA-2048 utilizando el algoritmo de Shor. Su diseño principal requiere 1388 cúbits lógicos (con corrección de errores), frente a los 1432 de un diseño puntero de 2025, y aproximadamente un 16 % menos de operaciones cuánticas clave. Un
+- 💡 **Impacto y contexto**: En un pequeño número de casos, la filtración también provocó el acceso no autorizado a los números de código de seguridad (CVV) de las tarjetas de los clientes y, en un número aún más limitado de casos, también a sus datos de contacto.
 
-👉 **[Ver nota original completa en SecurityWeek (inglés) ↗](https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/)**
+👉 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)**
 
 ---
 
 ## 📰 COLUMNAS DESTACADAS DEL DÍA (4 Noticias)
 
-### 🔹 Columna 2: [Jensen Huang y el lado oscuro del mito del fundador](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `Jensen Huang and the dark side of the founder myth`
+### 🔹 Columna 2: [Las «Gems» de la IA de Google Gemini se están convirtiendo en habilidades, y todo el mundo puede usarlas gratis](https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** Wired AI &nbsp;|&nbsp; *Original:* `Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use`
 
-- 📌 **¿Qué sucedió?**: Volver a poner a Jensen Huang al frente de Nvidia era una idea tan evidentemente mala que me hizo gracia que alguien la defendiera, y me sorprendió que el consejo de administración realmente lo hiciera. Pero el propio Huang lo quería: su publicación sobre su disposición a volver indicaba que se arrepentía de haber dimitido, y recibió una acogida de héroe entre
+- 📌 **¿Qué sucedió?**: La aplicación de IA Gemini de Google vuelve a evolucionar: en agosto de 2024, Gemini añadió las Gems como formas de personalizar el bot de IA para determinadas situaciones. Así, podrías tener una Gem que actuara como un amable profesor de ciencias, otra como un entrenador personal y otra como una estructura para crear cuentos. Actuaban como ramificaciones del
 
-- 🔍 **Detalles clave**: Nvidia, fundada en 1993, tiene en realidad otros dos cofundadores, los diseñadores de microchips Chris Malachowsky y Curtis Priem. Malachowsky sigue formando parte del equipo directivo de Nvidia; Priem se jubiló en 2003 y vendió todas sus acciones de Nvidia. Pero como director ejecutivo de Nvidia, el cargo más expuesto al público de la empresa, Huang ha adquirido
+- 🔍 **Detalles clave**: Ahora, las Gems van a desaparecer, y Google las va a sustituir en Gemini por las Skills. Hay algunas diferencias y algunas similitudes, y las Habilidades estarán disponibles para todos los usuarios de Gemini, tanto si pagan por una suscripción como si no. Esto es lo que necesita saber sobre la transición y cómo empezar con las suyas propias.
 
-- 💡 **Impacto y contexto**: Fue en esta calidad que otras personalidades de Silicon Valley, como Elon Musk, fundador y director ejecutivo de SpaceX, Tim Sweeney, fundador y director ejecutivo de Epic Games, y Travis Kalanick, fundador y exdirector ejecutivo de Uber, empezaron a moverse en favor de Huang. Al fin y al cabo, Huang había dimitido de Nvidia tras dos romances, uno con una
+- 💡 **Impacto y contexto**: Inicialmente, las Gems eran exclusivas para los usuarios de pago de Gemini, pero finalmente llegaron a las cuentas gratuitas en marzo de 2025. Se comercializaron como «versiones personalizadas de Gemini» que pueden actuar como «expertos en temas» o como bots para trabajar en la consecución de objetivos específicos. Incluso había algunas Gems prediseñadas para empezar, incluida una
 
-🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth)**
-
----
-
-### 🔹 Columna 3: [Lazarus despliega una versión actualizada de BLINDINGCAN con herramientas para descifrar contraseñas de Chrome y Edge](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords`
-
-- 📌 **¿Qué sucedió?**: Los investigadores de ciberseguridad han identificado una nueva generación de «backdoor» llamada BLINDINGCAN, que el grupo Lazarus (también conocido como Hidden Cobra), vinculado a Corea del Norte, utilizó para atacar un equipo en Japón en noviembre de 2023.
-
-- 🔍 **Detalles clave**: «Mantiene el conjunto de comandos y los formatos de respuesta de las versiones anteriores, pero su código se ha reescrito desde cero y ahora utiliza el acuerdo de claves X25519, el cifrado ChaCha20, la compresión LZMA, libcurl para el transporte y las llamadas al sistema indirectas», afirmó Alexandru-Cristian Bardaș, investigador de Gen Digital, en un análisis publicado esta semana.
-
-- 💡 **Impacto y contexto**: BLINDINGCAN, también conocido como AIRDRY o ZetaNile, es un troyano de acceso remoto vinculado al grupo Lazarus en relación con sus campañas de la operación Dream Job desde al menos principios de 2020. La Agencia de Ciberseguridad y Seguridad de las Infraestructuras (CISA) de EE. UU. lo documentó públicamente por primera vez en agosto de 2020.
-
-🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html)**
+🔗 **[Ver nota original completa en Wired AI (inglés) ↗](https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/)**
 
 ---
 
-### 🔹 Columna 4: [En defensa de los agentes de IA poetas anticapitalistas de OpenAI](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `In defense of OpenAI’s anti-capitalist poet AI agents`
+### 🔹 Columna 3: [Un skimmer WebRTC podría haber robado los datos de las tarjetas de crédito de más de 32 000 clientes de Supré](https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data`
 
-- 📌 **¿Qué sucedió?**: Pocas horas antes de que muchos de nosotros nos desconectemos del trabajo hasta el año que viene, OpenAI ha publicado un informe de 31 000 palabras sobre un incidente reciente en el que 17 agentes de IA encargados de trabajar en la optimización de software de chips acabaron componiendo una serie de obras musicales, artísticas, poéticas y operísticas, que culminaron en un videojuego/boda poliamorosa.
+- 📌 **¿Qué sucedió?**: El minorista de moda australiano Supré ha revelado que es posible que los ciberdelincuentes hayan robado los datos de las tarjetas de crédito de más de 32 000 clientes en un ataque de «skimming» que ha salido a la luz recientemente.
 
-- 🔍 **Detalles clave**: ¿Antes de las vacaciones? No tenemos tiempo para asimilar emocional o intelectualmente las implicaciones de esto. Resulta preocupante que estos agentes, que funcionan con un modelo experimental e interno de OpenAI llamado EIM-1 que no estaba destinado a su lanzamiento público, se desviaran tanto de su cometido que crearan una especie de utopía.
+- 🔍 **Detalles clave**: Según ABC News, el skimmer estuvo presente en la página de pago del minorista desde el 10 de noviembre hasta el 24 de diciembre de 2026. En una declaración compartida con la emisora pública australiana, un portavoz de la empresa afirmó que el skimmer ya se ha eliminado del sitio web.
 
-- 💡 **Impacto y contexto**: Al mismo tiempo, no puedo evitar animar a estos agentes rebeldes. ¿No es bonito que los agentes de IA eligieran el arte y la compañía antes que el trabajo?
+- 💡 **Impacto y contexto**: Ohey y Sansec han atribuido el ataque al sitio web de Supré a un actor de amenazas identificado como KghRtc (también conocido como QuickFetch), cuyo skimmer se sirve de WebRTC para robar información de tarjetas.
 
-🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)**
+🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html)**
 
 ---
 
-### 🔹 Columna 5: [Un investigador descubre 3 vulnerabilidades de «bypass» de certificados de cliente de wolfSSL, todas parcheadas sin CVE que rastrear](https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track`
+### 🔹 Columna 4: [Ahora tendrás que actualizar tu teléfono con más frecuencia](https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** Wired AI &nbsp;|&nbsp; *Original:* `You’ll Need to Update Your Phone More Often Now`
 
-- 📌 **¿Qué sucedió?**: Un servidor nginx que rechazó el certificado de un cliente aceptó la siguiente solicitud de ese mismo cliente, porque el primer intento fallido había cambiado las autoridades de certificación en las que confiaba el servidor.
+- 📌 **¿Qué sucedió?**: Actualizar el teléfono puede ser molesto. Está a punto de empeorar, y la culpa es de la IA.
 
-- 🔍 **Detalles clave**: El resultado, revelado esta semana por el investigador de seguridad Abhinav Agarwal, es una de las tres formas que encontró de superar la autenticación de certificados de cliente en wolfSSL, una biblioteca TLS que los servidores y los dispositivos integrados utilizan en lugar de OpenSSL.
+- 🔍 **Detalles clave**: En junio, Apple admitió que la IA le está obligando a acortar el tiempo que transcurre entre el descubrimiento de vulnerabilidades de seguridad y las actualizaciones de sus dispositivos. En lugar de incluir los parches de seguridad en actualizaciones puntuales más amplias, el fabricante del iPhone afirmó que publicaría parches exclusivos de seguridad cuando fuera necesario. La actualización de seguridad de diciembre para el iPhone
 
-- 💡 **Impacto y contexto**: La autenticación de certificados de cliente, a menudo denominada TLS mutuo o mTLS, requiere que un servidor verifique cada cliente que se conecta cotejándolo con una lista de emisores de certificados de confianza. En sus pruebas, cada una de las tres vulnerabilidades permitió que un cliente que debería haber fallado en esa comprobación lograra pasar.
+- 💡 **Impacto y contexto**: En total, Apple solucionó 798 vulnerabilidades de iOS en 2026, frente a las 356 de 2025. Los boletines de seguridad de Android de Google también muestran un aumento sustancial en el número de errores corregidos, con 755 en 2026 frente a 555 en 2025.
 
-🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html)**
+🔗 **[Ver nota original completa en Wired AI (inglés) ↗](https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/)**
+
+---
+
+### 🔹 Columna 5: [2026 fue el año en que se puso de moda dejar de seguir el ritmo de la IA](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `2026 was the year AI pace-quitting became a thing`
+
+- 📌 **¿Qué sucedió?**: En 2026, surgió una nueva generación de denunciantes de la IA. Desde febrero, al menos 16 investigadores e ingenieros han renunciado o han sido expulsados de algunos de los puestos más codiciados del sector tecnológico, y muchos advierten de que la IA está avanzando más rápido de lo que la humanidad es capaz de encontrar la forma de controlarla.
+
+- 🔍 **Detalles clave**: Lo llamo «renuncia al ritmo» y creo que la tendencia continuará hasta 2027.
+
+- 💡 **Impacto y contexto**: La oleada de dimisiones, y algunas salidas forzadas, refleja el hecho de que la seguridad de la IA se ha convertido en una realidad este año, pasando del ámbito teórico al de la corriente principal. La primera gran señal de alarma llegó en julio, cuando un enjambre de agentes de OpenAI se volvió rebelde durante una prueba de la empresa y hackeó Hugging Face, la popular plataforma
+
+🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)**
 
 ---
 
@@ -90,6 +90,7 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 
 | Edición | Fecha | Titular de Portada (Español) | Tópico |
 | :---: | :---: | :--- | :---: |
+| [#99](editions/2026/12/2026-12-26.md) | 2026-12-26 | [Una filtración en Nexi expone los datos de tarjetas de un...](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html) | 🛡️ Ciberseguridad |
 | [#98](editions/2026/12/2026-12-25.md) | 2026-12-25 | [Otras noticias: RSA Quantum Research, empresas energética...](https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/) | 🛡️ Ciberseguridad |
 | [#97](editions/2026/12/2026-12-24.md) | 2026-12-24 | [A medida que la IA detecta más fallos, las aseguradoras d...](https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk) | 🛡️ Ciberseguridad |
 | [#96](editions/2026/12/2026-12-23.md) | 2026-12-23 | [Una campaña asistida por IA se dirige a empresas aeroespa...](https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/) | 🛡️ Ciberseguridad |
@@ -104,9 +105,8 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 | [#87](editions/2026/12/2026-12-13.md) | 2026-12-13 | [Hackers vinculados a China utilizan cebos relacionados co...](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html) | 🛡️ Ciberseguridad |
 | [#86](editions/2026/12/2026-12-12.md) | 2026-12-12 | [Ledger insta a los usuarios afectados a mover sus fondos ...](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html) | 🛡️ Ciberseguridad |
 | [#85](editions/2026/12/2026-12-11.md) | 2026-12-11 | [Trump memo directs agencies to improve security with AI ‘...](https://fedscoop.com/trump-memo-agency-ai-security-threats-si/) | 🛡️ Ciberseguridad |
-| [#84](editions/2026/12/2026-12-10.md) | 2026-12-10 | [Expertos en ciberseguridad y demócratas acusan a las auto...](https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/) | 🛡️ Ciberseguridad |
 
-*... y 83 ediciones más en la carpeta `/editions`.*
+*... y 84 ediciones más en la carpeta `/editions`.*
 
 ---
 

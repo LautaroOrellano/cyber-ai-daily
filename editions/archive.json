@@ -1636,5 +1636,22 @@
       "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
     ]
+  },
+  {
+    "edition": 99,
+    "date": "2026-12-26",
+    "rel_path": "editions/2026/12/2026-12-26.md",
+    "title_en": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+    "title_es": "Una filtración en Nexi expone los datos de tarjetas de unas 42 000 transacciones, incluidos algunos CVV",
+    "category": "cyber",
+    "source": "The Hacker News",
+    "lead_link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "story_links": [
+      "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    ]
   }
 ]
