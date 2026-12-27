@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Daily Chronicles of Artificial Intelligence, Hacks & Cybersecurity*
 
-> **📅 Today's Edition: Issue #99** — *Saturday, December 26, 2026*
+> **📅 Today's Edition: Issue #100** — *Sunday, December 27, 2026*
 >
 > 🌐 **Language:** **English (Default)** &nbsp;|&nbsp; [🇪🇸 Leer en Español (README.es.md)](README.es.md)
 
-![Edition](https://img.shields.io/badge/Edition-Issue_%2399-black?style=for-the-badge)
+![Edition](https://img.shields.io/badge/Edition-Issue_%23100-black?style=for-the-badge)
 ![Language](https://img.shields.io/badge/Language-EN_%7C_ES-blue?style=for-the-badge)
 ![Stories](https://img.shields.io/badge/Stories-5_Daily-2088FF?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,135 +17,135 @@ Welcome to **The CyberAI Gazette**, an automated daily newspaper. Every day, a *
 
 ## 📢 LEAD STORY OF THE DAY
 
-### 📌 [Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)
+### 📌 [INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)
 > **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** The Hacker News
 
-- 📌 **What happened?**: Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a "limited number" of customers.
+- 📌 **What happened?**: A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.
 
-- 🔍 **Key details**: The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details.
+- 🔍 **Key details**: The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance scams, online sextortion, investment fraud, money laundering associated with illegal online gambling, Business Email...
 
-- 💡 **Context & Impact**: In a small number of cases, the breach also led to unauthorized access to customers' Card Verification Value (CVV) numbers, and, in an even limited number of instances, their contact details as well.
+- 💡 **Context & Impact**: Coordinated by INTERPOL, authorities blocked approximately 163,000 bank accounts and froze 50 virtual asset wallets. The seized assets include about $132 million in government-backed currency, $8 million in virtual assets, and $2 million in physical assets such as properties and cars.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Una filtración en Nexi expone los datos de tarjetas de unas 42 000 transacciones, incluidos algunos CVV*
+> **Título en español:** *Una operación contra el ciberfraude dirigida por la INTERPOL incauta 142 millones de dólares e identifica a 5760 sospechosos*
 
-- 📌 **¿Qué sucedió?**: El grupo italiano de pagos Nexi ha revelado que detectó un acceso no autorizado a sus sistemas, lo que permitió a los atacantes recopilar datos confidenciales de transacciones de pago de un «número limitado» de clientes.
+- 📌 **¿Qué sucedió?**: Una operación policial internacional ha permitido identificar a 5760 sospechosos e incautar activos por valor de unos 142 millones de dólares como parte de los esfuerzos en curso para combatir la delincuencia financiera cibernética.
 
-- 🔍 **Detalles clave**: El incidente, que se detectó el 10 de diciembre de 2026, permitió a atacantes desconocidos robar determinados datos de transacciones de pago, incluidos datos de tarjetas.
+- 🔍 **Detalles clave**: El operativo, denominado Operación HAECHI-VII, se prolongó durante cinco meses, entre julio y noviembre de 2023, y se centró en diversos tipos de fraude financiero cibernético, como el «voice phishing», las estafas sentimentales, la sextorsión en línea, el fraude en inversiones, el blanqueo de capitales relacionado con el juego en línea ilegal, el «business email compromise»
 
-- 💡 **Impacto y contexto**: En un pequeño número de casos, la filtración también provocó el acceso no autorizado a los números de código de seguridad (CVV) de las tarjetas de los clientes y, en un número aún más limitado de casos, también a sus datos de contacto.
+- 💡 **Impacto y contexto**: Bajo la coordinación de INTERPOL, las autoridades bloquearon aproximadamente 163 000 cuentas bancarias e inmovilizaron 50 monederos de activos virtuales. Los activos incautados incluyen unos 132 millones de dólares en divisas respaldadas por el Estado, 8 millones de dólares en activos virtuales y 2 millones de dólares en activos físicos, como inmuebles y vehículos.
 
 </details>
 
-👉 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)**
+👉 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)**
 
 ---
 
 ## 📰 TOP HIGHLIGHTS (4 Stories)
 
-### 🔹 Column 2: [Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use](https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/)
+### 🔹 Column 2: [Vibe Printing Is the Future of Manufacturing](https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/)
 > **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** Wired AI
 
-- 📌 **What happened?**: Google's Gemini AI app is evolving again: Back in August 2024, Gemini added Gems as ways to customize the AI bot for certain scenarios. So, you might have one Gem to act as a kindly science professor, another as a fitness coach, and another as a framework for creating storybooks. They acted like offshoots of the main...
+- 📌 **What happened?**: It was a week before Halloween and Andrew Imm had an idea. He wanted to treat his kid’s kindergarten class to something other than candy, but rather than ordering a batch of cheap toys off Amazon, Imm turned to the burgeoning factory in his own home. Like a growing number of modern makers, he used an AI agent and a 3D...
 
-- 🔍 **Key details**: Now, Gems are going away, and Google is replacing them inside Gemini with Skills. There are some differences, and some similarities, and Skills will be available to every Gemini user—whether you're paying for a subscription or not. Here's what you need to know about the transition, and how to get started with your own...
+- 🔍 **Key details**: “It’s common for me to come up with an idea, queue up a prompt on my phone, approve a design, and come back to a full object on the printer later that day with almost zero involvement,” Imm says.
 
-- 💡 **Context & Impact**: Gems were initially exclusive to paying Gemini users, but eventually made their way to free accounts in March 2025. They were marketed as “custom versions of Gemini” that can act as “an expert on topics” or as bots to work towards specific goals. There were even some premade Gems to get you started, including a...
+- 💡 **Context & Impact**: President Donald Trump promised to orchestrate an American manufacturing renaissance. This likely isn’t what he meant. But nearly two years into his second term, that vision has largely failed to materialize. His tariffs have made the equipment and raw materials needed by domestic factories more expensive, while the...
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Las «Gems» de la IA de Google Gemini se están convirtiendo en habilidades, y todo el mundo puede usarlas gratis*
+> **Título en español:** *La impresión vibratoria es el futuro de la fabricación*
 
-- 📌 **¿Qué sucedió?**: La aplicación de IA Gemini de Google vuelve a evolucionar: en agosto de 2024, Gemini añadió las Gems como formas de personalizar el bot de IA para determinadas situaciones. Así, podrías tener una Gem que actuara como un amable profesor de ciencias, otra como un entrenador personal y otra como una estructura para crear cuentos. Actuaban como ramificaciones del
+- 📌 **¿Qué sucedió?**: Faltaba una semana para Halloween y a Andrew Imm se le ocurrió una idea. Quería obsequiar a la clase de guardería de su hijo con algo distinto a los caramelos, pero en lugar de pedir un lote de juguetes baratos en Amazon, Imm recurrió a la floreciente fábrica de su propia casa. Al igual que un número cada vez mayor de creadores modernos, utilizó un agente de IA y una impresora 3D
 
-- 🔍 **Detalles clave**: Ahora, las Gems van a desaparecer, y Google las va a sustituir en Gemini por las Skills. Hay algunas diferencias y algunas similitudes, y las Habilidades estarán disponibles para todos los usuarios de Gemini, tanto si pagan por una suscripción como si no. Esto es lo que necesita saber sobre la transición y cómo empezar con las suyas propias.
+- 🔍 **Detalles clave**: «Es habitual que se me ocurra una idea, prepare una indicación en mi teléfono, apruebe un diseño y, más tarde ese mismo día, vuelva a encontrar un objeto completo en la impresora, con una participación casi nula por mi parte», afirma Imm.
 
-- 💡 **Impacto y contexto**: Inicialmente, las Gems eran exclusivas para los usuarios de pago de Gemini, pero finalmente llegaron a las cuentas gratuitas en marzo de 2025. Se comercializaron como «versiones personalizadas de Gemini» que pueden actuar como «expertos en temas» o como bots para trabajar en la consecución de objetivos específicos. Incluso había algunas Gems prediseñadas para empezar, incluida una
+- 💡 **Impacto y contexto**: El presidente Donald Trump prometió orquestar un renacimiento de la industria manufacturera estadounidense. Probablemente no se refería a esto. Pero, casi dos años después de comenzar su segundo mandato, esa visión no se ha materializado en gran medida. Sus aranceles han encarecido los equipos y las materias primas que necesitan las fábricas nacionales, mientras que
 
 </details>
 
-🔗 **[Read full article on Wired AI ↗](https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/)**
+🔗 **[Read full article on Wired AI ↗](https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/)**
 
 ---
 
-### 🔹 Column 3: [WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data](https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html)
+### 🔹 Column 3: [Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html)
 > **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** The Hacker News
 
-- 📌 **What happened?**: Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.
+- 📌 **What happened?**: Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.
 
-- 🔍 **Key details**: According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a spokesperson for the company said the skimmer has since been removed from the site.
+- 🔍 **Key details**: "The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall," Censys researchers Andrew Northern and Mark Ellzey said. "From December 22, 2026, the firewall served the operator's working directory, web shell payloads, and callback listeners."
 
-- 💡 **Context & Impact**: The compromise of Supré's website has been attributed by Ohey and Sansec to a threat actor tracked as KghRtc (aka QuickFetch), with the skimmer leveraging WebRTC to steal card information.
+- 💡 **Context & Impact**: More than 351,000 websites are said to have been scanned in a single operation targeting the Drag and Drop Multiple File Upload for Contact Form 7 plugin for WordPress, followed by 54,029 websites for Forminator and 24,995 websites for File Manager.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Un skimmer WebRTC podría haber robado los datos de las tarjetas de crédito de más de 32 000 clientes de Supré*
+> **Título en español:** *Un atacante abusa del cortafuegos de una universidad en una campaña de WordPress que escaneó más de 351 000 sitios web*
 
-- 📌 **¿Qué sucedió?**: El minorista de moda australiano Supré ha revelado que es posible que los ciberdelincuentes hayan robado los datos de las tarjetas de crédito de más de 32 000 clientes en un ataque de «skimming» que ha salido a la luz recientemente.
+- 📌 **¿Qué sucedió?**: Unos investigadores de ciberseguridad han revelado detalles de una campaña a gran escala en la que un actor de amenazas utilizó un cortafuegos perteneciente a la red de una universidad indonesia como infraestructura de ataque para atacar sitios web de WordPress.
 
-- 🔍 **Detalles clave**: Según ABC News, el skimmer estuvo presente en la página de pago del minorista desde el 10 de noviembre hasta el 24 de diciembre de 2026. En una declaración compartida con la emisora pública australiana, un portavoz de la empresa afirmó que el skimmer ya se ha eliminado del sitio web.
+- 🔍 **Detalles clave**: «Las direcciones 103.69.197[.]43 y 103.69.197[.]44 pertenecen a una red universitaria indonesia y son un cortafuegos OPNsense basado en FreeBSD», afirmaron los investigadores de Censys Andrew Northern y Mark Ellzey. «Desde el 22 de diciembre de 2026, el cortafuegos ha estado sirviendo el directorio de trabajo del operador, las cargas útiles de la «web shell» y los «listeners» de «callback»».
 
-- 💡 **Impacto y contexto**: Ohey y Sansec han atribuido el ataque al sitio web de Supré a un actor de amenazas identificado como KghRtc (también conocido como QuickFetch), cuyo skimmer se sirve de WebRTC para robar información de tarjetas.
+- 💡 **Impacto y contexto**: Se dice que se han analizado más de 351 000 sitios web en una sola operación dirigida al plugin Drag and Drop Multiple File Upload for Contact Form 7 para WordPress, seguidos de 54 029 sitios web para Forminator y 24 995 sitios web para File Manager.
 
 </details>
 
-🔗 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html)**
+🔗 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html)**
 
 ---
 
-### 🔹 Column 4: [You’ll Need to Update Your Phone More Often Now](https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/)
+### 🔹 Column 4: [It’s Official. I’m a Widget Guy Now](https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/)
 > **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** Wired AI
 
-- 📌 **What happened?**: Updating your phone can be annoying. It’s about to get worse—and you have AI to blame.
+- 📌 **What happened?**: I enjoy customizing my smartphone, from notifications to wallpapers, but I’ve never really latched onto widgets before. Most widgets felt superfluous, saving me only a tap or two.
 
-- 🔍 **Key details**: In June, Apple admitted AI is forcing it to shorten the time between the discovery of security vulnerabilities and updates for your devices. Instead of security fixes being bundled into wider point updates, the iPhone maker said it would release security-only patches when required. The December iPhone security upgrade...
+- 🔍 **Key details**: After spending a week using personalized widgets I vibe-coded with Anthropic’s Claude, I’ve been converted. It’s true. I’m a widget guy now. Even though Claude’s current build process is slow and a bit cumbersome, the personalized experiences are making my phone’s home screen feel like a fresh, interactive canvas.
 
-- 💡 **Context & Impact**: In total, Apple addressed 798 iOS vulnerabilities in 2026, compared to 356 in 2025. Google's Android Security Bulletins also show a substantial increase in the number of bugs being squashed, at 755 in 2026 compared with 555 in 2025.
+- 💡 **Context & Impact**: Anthropic launched a new Claude capability earlier in December, building on its vibe-coding feature, called Artifacts, and uses those code-generating capabilities to build custom widgets you can add to your home screen. The feature is in beta on iOS and Android and is accessible only to users of Claude’s paid plans,...
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Ahora tendrás que actualizar tu teléfono con más frecuencia*
+> **Título en español:** *Es oficial. Ahora soy un tipo de los widgets.*
 
-- 📌 **¿Qué sucedió?**: Actualizar el teléfono puede ser molesto. Está a punto de empeorar, y la culpa es de la IA.
+- 📌 **¿Qué sucedió?**: Me gusta personalizar mi teléfono, desde las notificaciones hasta los fondos de pantalla, pero nunca me había interesado mucho por los widgets. La mayoría de los widgets me parecían superfluos, ya que solo me ahorraban uno o dos toques.
 
-- 🔍 **Detalles clave**: En junio, Apple admitió que la IA le está obligando a acortar el tiempo que transcurre entre el descubrimiento de vulnerabilidades de seguridad y las actualizaciones de sus dispositivos. En lugar de incluir los parches de seguridad en actualizaciones puntuales más amplias, el fabricante del iPhone afirmó que publicaría parches exclusivos de seguridad cuando fuera necesario. La actualización de seguridad de diciembre para el iPhone
+- 🔍 **Detalles clave**: Después de pasar una semana usando widgets personalizados que creé con Claude de Anthropic, me he convertido. Es cierto. Ahora soy un amante de los widgets. Aunque el proceso de creación actual de Claude es lento y un poco engorroso, las experiencias personalizadas hacen que la pantalla de inicio de mi teléfono parezca un lienzo nuevo e interactivo.
 
-- 💡 **Impacto y contexto**: En total, Apple solucionó 798 vulnerabilidades de iOS en 2026, frente a las 356 de 2025. Los boletines de seguridad de Android de Google también muestran un aumento sustancial en el número de errores corregidos, con 755 en 2026 frente a 555 en 2025.
+- 💡 **Impacto y contexto**: A principios de diciembre, Anthropic lanzó una nueva funcionalidad de Claude, basada en su función de codificación de «vibes», llamada Artifacts, y utiliza esas capacidades de generación de código para crear «widgets» personalizados que se pueden añadir a la pantalla de inicio. La función está en fase beta en iOS y Android y solo está disponible para los usuarios de los planes de pago de Claude.
 
 </details>
 
-🔗 **[Read full article on Wired AI ↗](https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/)**
+🔗 **[Read full article on Wired AI ↗](https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/)**
 
 ---
 
-### 🔹 Column 5: [2026 was the year AI pace-quitting became a thing](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)
+### 🔹 Column 5: [North Korean crypto hacks are reportedly powered by AI and social engineering](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)
 > **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** TechCrunch AI
 
-- 📌 **What happened?**: In 2026, a new breed of AI whistleblower emerged. Since February, at least 16 researchers and engineers have quit or been pushed out of some of the most sought-after jobs in tech, many warning that AI is advancing faster than humanity can figure out how to control it.
+- 📌 **What happened?**: Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had compromised the computers of at least five workers at the crypto exchange, according to a new report in The Wall Street Journal.
 
-- 🔍 **Key details**: I’m calling it “pace-quitting,” and I believe the trend will continue into 2027.
+- 🔍 **Key details**: The WSJ says it reviewed data from servers tied to a North Korean operation that the Federal Bureau of Investigation has dubbed “FaceStealer.” It seems the operation goes far beyond Binance employees — the data reportedly includes information stolen from more than 1,400 victims, and the FBI says FaceStealer has...
 
-- 💡 **Context & Impact**: The wave of resignations, and some forced departures, reflects the fact that AI safety got real this year, moving beyond the theoretical and into the mainstream. The first big wake-up call came in July, when a swarm of OpenAI agents went rogue during a company test and hacked into Hugging Face, the popular platform...
+- 💡 **Context & Impact**: The data reportedly reveals that the hackers used a variety of AI tools developed by American companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s, ChatGPT, and xAI’s Grok. But while AI is involved in “nearly every stage” of the hacks, the perpetrators also rely on classic social engineering.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *2026 fue el año en que se puso de moda dejar de seguir el ritmo de la IA*
+> **Título en español:** *Según se informa, los ataques informáticos a las criptomonedas por parte de Corea del Norte se basan en la IA y la ingeniería social.*
 
-- 📌 **¿Qué sucedió?**: En 2026, surgió una nueva generación de denunciantes de la IA. Desde febrero, al menos 16 investigadores e ingenieros han renunciado o han sido expulsados de algunos de los puestos más codiciados del sector tecnológico, y muchos advierten de que la IA está avanzando más rápido de lo que la humanidad es capaz de encontrar la forma de controlarla.
+- 📌 **¿Qué sucedió?**: Incluso antes de que un «hackeo» de 6300 millones de dólares llevara a Binance a pausar las retiradas de fondos durante varios días este otoño, los «hackers» norcoreanos habían comprometido los ordenadores de al menos cinco empleados de la plataforma de intercambio de criptomonedas, según un nuevo informe del «The Wall Street Journal».
 
-- 🔍 **Detalles clave**: Lo llamo «renuncia al ritmo» y creo que la tendencia continuará hasta 2027.
+- 🔍 **Detalles clave**: El WSJ afirma que ha revisado datos de servidores vinculados a una operación norcoreana a la que el FBI ha denominado «FaceStealer». Parece que la operación va mucho más allá de los empleados de Binance: según se informa, los datos incluyen información robada a más de 1400 víctimas, y el FBI afirma que FaceStealer ha
 
-- 💡 **Impacto y contexto**: La oleada de dimisiones, y algunas salidas forzadas, refleja el hecho de que la seguridad de la IA se ha convertido en una realidad este año, pasando del ámbito teórico al de la corriente principal. La primera gran señal de alarma llegó en julio, cuando un enjambre de agentes de OpenAI se volvió rebelde durante una prueba de la empresa y hackeó Hugging Face, la popular plataforma
+- 💡 **Impacto y contexto**: Según se informa, los datos revelan que los hackers utilizaron diversas herramientas de IA desarrolladas por empresas estadounidenses, como Gemini de Google, Claude de Anthropic, ChatGPT de OpenAI y Grok de xAI. Pero aunque la IA interviene en «casi todas las fases» de los ataques informáticos, los autores también recurren a la ingeniería social clásica.
 
 </details>
 
-🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)**
+🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)**
 
 ---
 
@@ -155,6 +155,7 @@ All previous editions are permanently preserved. Browse them here:
 
 | Issue | Date | Lead Headline | Topic |
 | :---: | :---: | :--- | :---: |
+| [#100](editions/2026/12/2026-12-27.md) | 2026-12-27 | [INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identi...](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html) | 🛡️ Cybersecurity |
 | [#99](editions/2026/12/2026-12-26.md) | 2026-12-26 | [Nexi Breach Exposes Card Data From About 42,000 Transactions, ...](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html) | 🛡️ Cybersecurity |
 | [#98](editions/2026/12/2026-12-25.md) | 2026-12-25 | [In Other News: RSA Quantum Research, Polish Energy Firms Hacke...](https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/) | 🛡️ Cybersecurity |
 | [#97](editions/2026/12/2026-12-24.md) | 2026-12-24 | [As AI Finds More Flaws, Insurers Debate the Breach Risk](https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk) | 🛡️ Cybersecurity |
@@ -169,9 +170,8 @@ All previous editions are permanently preserved. Browse them here:
 | [#88](editions/2026/12/2026-12-15.md) | 2026-12-15 | [House Rules tees up full vote on NDAA, FISA renewal](https://cyberscoop.com/house-rules-committee-advances-ndaa-fisa-section-702-reauthorization/) | 🛡️ Cybersecurity |
 | [#87](editions/2026/12/2026-12-13.md) | 2026-12-13 | [China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phi...](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html) | 🛡️ Cybersecurity |
 | [#86](editions/2026/12/2026-12-12.md) | 2026-12-12 | [Ledger Urges Affected Users to Move Funds as Signing Flaw Risk...](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html) | 🛡️ Cybersecurity |
-| [#85](editions/2026/12/2026-12-11.md) | 2026-12-11 | [Trump memo directs agencies to improve security with AI ‘where...](https://fedscoop.com/trump-memo-agency-ai-security-threats-si/) | 🛡️ Cybersecurity |
 
-*... and 84 more archived editions in `/editions` directory.*
+*... and 85 more archived editions in `/editions` directory.*
 
 ---
 
