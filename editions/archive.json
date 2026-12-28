@@ -1670,5 +1670,22 @@
       "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
       "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
     ]
+  },
+  {
+    "edition": 101,
+    "date": "2026-12-28",
+    "rel_path": "editions/2026/12/2026-12-28.md",
+    "title_en": "Google is putting crypto-cracking guardrails on Gemini",
+    "title_es": "Google está poniendo barreras de seguridad contra el «criptocracking» en Gemini",
+    "category": "cyber",
+    "source": "CyberScoop",
+    "lead_link": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/",
+    "story_links": [
+      "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/",
+      "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+    ]
   }
 ]

@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Crónicas Diarias de Inteligencia Artificial, Hackeos y Ciberseguridad*
 
-> **📅 Edición de Hoy: N° 100** — *Domingo, 27 de Diciembre de 2026*
+> **📅 Edición de Hoy: N° 101** — *Lunes, 28 de Diciembre de 2026*
 >
 > 🌐 **Idioma:** **Español** &nbsp;|&nbsp; [🇺🇸 Read in English (README.md)](README.md)
 
-![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_100-black?style=for-the-badge)
+![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_101-black?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/Idioma-Espa%C3%B1ol-yellow?style=for-the-badge)
 ![Noticias](https://img.shields.io/badge/Noticias-5_Diarias-blue?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,70 +17,70 @@ Bienvenido a **The CyberAI Gazette**, tu periódico digital automatizado. Cada d
 
 ## 📢 TITULAR PRINCIPAL (LEAD STORY)
 
-### 📌 [Una operación contra el ciberfraude dirigida por la INTERPOL incauta 142 millones de dólares e identifica a 5760 sospechosos](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects`
+### 📌 [Google está poniendo barreras de seguridad contra el «criptocracking» en Gemini](https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** CyberScoop &nbsp;|&nbsp; *Original:* `Google is putting crypto-cracking guardrails on Gemini`
 
-- 📌 **¿Qué sucedió?**: Una operación policial internacional ha permitido identificar a 5760 sospechosos e incautar activos por valor de unos 142 millones de dólares como parte de los esfuerzos en curso para combatir la delincuencia financiera cibernética.
+- 📌 **¿Qué sucedió?**: Google ha anunciado que ha empezado a implementar medidas de seguridad en sus últimos modelos de inteligencia artificial Gemini que impedirán su uso para vulnerar o debilitar los protocolos de cifrado más utilizados.
 
-- 🔍 **Detalles clave**: El operativo, denominado Operación HAECHI-VII, se prolongó durante cinco meses, entre julio y noviembre de 2023, y se centró en diversos tipos de fraude financiero cibernético, como el «voice phishing», las estafas sentimentales, la sextorsión en línea, el fraude en inversiones, el blanqueo de capitales relacionado con el juego en línea ilegal, el «business email compromise»
+- 🔍 **Detalles clave**: El anuncio, publicado el domingo, aborda los intentos de descifrar esquemas criptográficos muy utilizados, debilitar los supuestos de dificultad en los que se basa la criptografía y reducir las diferencias entre las clases de complejidad computacional de formas que afectan a la criptografía. Los supuestos de dificultad son los problemas matemáticos cuya dificultad
 
-- 💡 **Impacto y contexto**: Bajo la coordinación de INTERPOL, las autoridades bloquearon aproximadamente 163 000 cuentas bancarias e inmovilizaron 50 monederos de activos virtuales. Los activos incautados incluyen unos 132 millones de dólares en divisas respaldadas por el Estado, 8 millones de dólares en activos virtuales y 2 millones de dólares en activos físicos, como inmuebles y vehículos.
+- 💡 **Impacto y contexto**: Las medidas de protección se aplican a los modelos más recientes de Google, Carbon y Neon.
 
-👉 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)**
+👉 **[Ver nota original completa en CyberScoop (inglés) ↗](https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/)**
 
 ---
 
 ## 📰 COLUMNAS DESTACADAS DEL DÍA (4 Noticias)
 
-### 🔹 Columna 2: [La impresión vibratoria es el futuro de la fabricación](https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** Wired AI &nbsp;|&nbsp; *Original:* `Vibe Printing Is the Future of Manufacturing`
+### 🔹 Columna 2: [Trump se niega a firmar un proyecto de ley más estricto sobre el control de las exportaciones de IA, pero permitirá que se convierta en ley](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `Trump refuses to sign tougher AI export control bill — but will let it become law`
 
-- 📌 **¿Qué sucedió?**: Faltaba una semana para Halloween y a Andrew Imm se le ocurrió una idea. Quería obsequiar a la clase de guardería de su hijo con algo distinto a los caramelos, pero en lugar de pedir un lote de juguetes baratos en Amazon, Imm recurrió a la floreciente fábrica de su propia casa. Al igual que un número cada vez mayor de creadores modernos, utilizó un agente de IA y una impresora 3D
+- 📌 **¿Qué sucedió?**: El presidente Donald Trump afirma que no firmará un proyecto de ley de control de las exportaciones que limite el acceso de China a los chips avanzados de IA, pero permitirá que se convierta en ley, tal y como informó anteriormente CNBC. En una publicación en Truth Social el domingo, Trump escribe que la nueva legislación es «equivocada» y que «perjudicará gravemente nuestra relación con China».
 
-- 🔍 **Detalles clave**: «Es habitual que se me ocurra una idea, prepare una indicación en mi teléfono, apruebe un diseño y, más tarde ese mismo día, vuelva a encontrar un objeto completo en la impresora, con una participación casi nula por mi parte», afirma Imm.
+- 🔍 **Detalles clave**: Trump se niega a firmar un proyecto de ley más estricto sobre el control de las exportaciones de IA, pero permitirá que se convierta en ley
 
-- 💡 **Impacto y contexto**: El presidente Donald Trump prometió orquestar un renacimiento de la industria manufacturera estadounidense. Probablemente no se refería a esto. Pero, casi dos años después de comenzar su segundo mandato, esa visión no se ha materializado en gran medida. Sus aranceles han encarecido los equipos y las materias primas que necesitan las fábricas nacionales, mientras que
+- 💡 **Impacto y contexto**: La semana pasada, el Congreso aprobó por unanimidad la Ley de Modernización de los Controles de las Exportaciones de 2026, impulsada por la creciente preocupación por el contrabando de chips de IA y por la relación del director ejecutivo de Nvidia, Jensen Huang, con una presunta espía china. Consiste en un conjunto de normas que prohíben la venta de los chips Blackwell más avanzados de Nvidia a China y exigen que
 
-🔗 **[Ver nota original completa en Wired AI (inglés) ↗](https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/)**
-
----
-
-### 🔹 Columna 3: [Un atacante abusa del cortafuegos de una universidad en una campaña de WordPress que escaneó más de 351 000 sitios web](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites`
-
-- 📌 **¿Qué sucedió?**: Unos investigadores de ciberseguridad han revelado detalles de una campaña a gran escala en la que un actor de amenazas utilizó un cortafuegos perteneciente a la red de una universidad indonesia como infraestructura de ataque para atacar sitios web de WordPress.
-
-- 🔍 **Detalles clave**: «Las direcciones 103.69.197[.]43 y 103.69.197[.]44 pertenecen a una red universitaria indonesia y son un cortafuegos OPNsense basado en FreeBSD», afirmaron los investigadores de Censys Andrew Northern y Mark Ellzey. «Desde el 22 de diciembre de 2026, el cortafuegos ha estado sirviendo el directorio de trabajo del operador, las cargas útiles de la «web shell» y los «listeners» de «callback»».
-
-- 💡 **Impacto y contexto**: Se dice que se han analizado más de 351 000 sitios web en una sola operación dirigida al plugin Drag and Drop Multiple File Upload for Contact Form 7 para WordPress, seguidos de 54 029 sitios web para Forminator y 24 995 sitios web para File Manager.
-
-🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html)**
+🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act)**
 
 ---
 
-### 🔹 Columna 4: [Es oficial. Ahora soy un tipo de los widgets.](https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** Wired AI &nbsp;|&nbsp; *Original:* `It’s Official. I’m a Widget Guy Now`
+### 🔹 Columna 3: [El atacante de React2Shell roba la clave maestra de LiteLLM y crea una clave virtual con un presupuesto de 1 millón de dólares](https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget`
 
-- 📌 **¿Qué sucedió?**: Me gusta personalizar mi teléfono, desde las notificaciones hasta los fondos de pantalla, pero nunca me había interesado mucho por los widgets. La mayoría de los widgets me parecían superfluos, ya que solo me ahorraban uno o dos toques.
+- 📌 **¿Qué sucedió?**: Investigadores de ciberseguridad han revelado detalles de una campaña de ciberseguridad en la que se ha observado a un agente de amenazas desconocido intentando atacar la infraestructura de inteligencia artificial (IA) con el objetivo de robar credenciales y comprometer cuentas en la nube.
 
-- 🔍 **Detalles clave**: Después de pasar una semana usando widgets personalizados que creé con Claude de Anthropic, me he convertido. Es cierto. Ahora soy un amante de los widgets. Aunque el proceso de creación actual de Claude es lento y un poco engorroso, las experiencias personalizadas hacen que la pantalla de inicio de mi teléfono parezca un lienzo nuevo e interactivo.
+- 🔍 **Detalles clave**: La actividad, descrita por la división de ciberseguridad de Broadcom, tuvo lugar entre el 10 y el 16 de octubre de 2026. Consistió en una única dirección IP («192.255.229[.]92») que envió 267 solicitudes a un honeypot de pasarela de IA conectado a Internet para atacar implementaciones de proxy LiteLLM e interfaces de llamada a herramientas del Protocolo de Contexto de Modelo (MCP).
 
-- 💡 **Impacto y contexto**: A principios de diciembre, Anthropic lanzó una nueva funcionalidad de Claude, basada en su función de codificación de «vibes», llamada Artifacts, y utiliza esas capacidades de generación de código para crear «widgets» personalizados que se pueden añadir a la pantalla de inicio. La función está en fase beta en iOS y Android y solo está disponible para los usuarios de los planes de pago de Claude.
+- 💡 **Impacto y contexto**: «Un atacante intentó llevar a cabo una inyección de código del Protocolo de Contexto de Modelo (MCP), una inyección SQL y un robo de metadatos en la nube dirigidos a los proxies de LiteLLM, pero finalmente no logró sus objetivos», afirmó la investigadora de seguridad Priti More.
 
-🔗 **[Ver nota original completa en Wired AI (inglés) ↗](https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/)**
+🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html)**
 
 ---
 
-### 🔹 Columna 5: [Según se informa, los ataques informáticos a las criptomonedas por parte de Corea del Norte se basan en la IA y la ingeniería social.](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `North Korean crypto hacks are reportedly powered by AI and social engineering`
+### 🔹 Columna 4: [Estoy dispuesto a dejar mi bandeja de entrada en manos de la IA](https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `I’m ready to hand my inbox over to AI`
 
-- 📌 **¿Qué sucedió?**: Incluso antes de que un «hackeo» de 6300 millones de dólares llevara a Binance a pausar las retiradas de fondos durante varios días este otoño, los «hackers» norcoreanos habían comprometido los ordenadores de al menos cinco empleados de la plataforma de intercambio de criptomonedas, según un nuevo informe del «The Wall Street Journal».
+- 📌 **¿Qué sucedió?**: Este verano, me di cuenta de que los agentes de IA que estaba probando estaban marcando un par de correos electrónicos interesantes. Eran cosas que habrían pasado desapercibidas si los agentes no me las hubieran señalado. «Vaya», pensé. «Qué bien». No soy el único: Joanna Stern le dio acceso a su bandeja de entrada al agente Dot de ChatGPT y
 
-- 🔍 **Detalles clave**: El WSJ afirma que ha revisado datos de servidores vinculados a una operación norcoreana a la que el FBI ha denominado «FaceStealer». Parece que la operación va mucho más allá de los empleados de Binance: según se informa, los datos incluyen información robada a más de 1400 víctimas, y el FBI afirma que FaceStealer ha
+- 🔍 **Detalles clave**: Los agentes son útiles, aunque que un ordenador analice una interfaz diseñada para los ojos humanos parece un sistema frágil. Además, por no mencionar que es una especie de pesadilla en cuanto a la privacidad. ¿Por qué no hacer que la IA se encargue de todo? Justo a tiempo, la bandeja de entrada con IA de Gmail empezó a aparecer como una opción tanto en mi correo electrónico personal como en el del trabajo. Resultó ser
 
-- 💡 **Impacto y contexto**: Según se informa, los datos revelan que los hackers utilizaron diversas herramientas de IA desarrolladas por empresas estadounidenses, como Gemini de Google, Claude de Anthropic, ChatGPT de OpenAI y Grok de xAI. Pero aunque la IA interviene en «casi todas las fases» de los ataques informáticos, los autores también recurren a la ingeniería social clásica.
+- 💡 **Impacto y contexto**: Desde hace al menos un año, Gemini se ofrece insistentemente a responder por mí a las preguntas sobre mi bandeja de entrada. Pero la Bandeja de entrada con IA lleva la idea mucho más allá: filtra toda la basura para que ni siquiera la veas. En su lugar, obtienes una sencilla lista de tareas pendientes con enlaces a los correos electrónicos pertinentes por si quieres leerlos tú mismo. Puedes
 
-🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)**
+🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents)**
+
+---
+
+### 🔹 Columna 5: [Los hackers publican 9 versiones de AdalFlow en PyPI con un «stealer» capaz de sobrevivir a la desinstalación](https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation`
+
+- 📌 **¿Qué sucedió?**: Según los hallazgos de StepSecurity, unos actores de amenazas desconocidos lograron introducir nueve versiones maliciosas de una biblioteca de Python llamada adalflow en un lapso de dos horas para colar un programa de robo de credenciales.
+
+- 🔍 **Detalles clave**: El incidente, que tuvo lugar el 24 de diciembre de 2026, afectó a las versiones 1.1.5 a 1.1.13, que contenían una puerta trasera que ejecutaba un programa para robar credenciales dirigido a claves API de inteligencia artificial (IA), credenciales de la nube, claves SSH y otros secretos de desarrolladores al importarlos. La última versión limpia es la 1.1.4.
+
+- 💡 **Impacto y contexto**: En el momento de redactar este artículo, todo el paquete de Python se ha puesto en cuarentena en el Python Package Index (PyPI), lo que impide que aparezca en los resultados de búsqueda del registro.
+
+🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html)**
 
 ---
 
@@ -90,6 +90,7 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 
 | Edición | Fecha | Titular de Portada (Español) | Tópico |
 | :---: | :---: | :--- | :---: |
+| [#101](editions/2026/12/2026-12-28.md) | 2026-12-28 | [Google está poniendo barreras de seguridad contra el «cri...](https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/) | 🛡️ Ciberseguridad |
 | [#100](editions/2026/12/2026-12-27.md) | 2026-12-27 | [Una operación contra el ciberfraude dirigida por la INTER...](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html) | 🛡️ Ciberseguridad |
 | [#99](editions/2026/12/2026-12-26.md) | 2026-12-26 | [Una filtración en Nexi expone los datos de tarjetas de un...](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html) | 🛡️ Ciberseguridad |
 | [#98](editions/2026/12/2026-12-25.md) | 2026-12-25 | [Otras noticias: RSA Quantum Research, empresas energética...](https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/) | 🛡️ Ciberseguridad |
@@ -104,9 +105,8 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 | [#89](editions/2026/12/2026-12-16.md) | 2026-12-16 | [Alemania envía alertas de seguridad a los dispositivos An...](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html) | 🛡️ Ciberseguridad |
 | [#88](editions/2026/12/2026-12-15.md) | 2026-12-15 | [El Comité de Reglas de la Cámara de Representantes prepar...](https://cyberscoop.com/house-rules-committee-advances-ndaa-fisa-section-702-reauthorization/) | 🛡️ Ciberseguridad |
 | [#87](editions/2026/12/2026-12-13.md) | 2026-12-13 | [Hackers vinculados a China utilizan cebos relacionados co...](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html) | 🛡️ Ciberseguridad |
-| [#86](editions/2026/12/2026-12-12.md) | 2026-12-12 | [Ledger insta a los usuarios afectados a mover sus fondos ...](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html) | 🛡️ Ciberseguridad |
 
-*... y 85 ediciones más en la carpeta `/editions`.*
+*... y 86 ediciones más en la carpeta `/editions`.*
 
 ---
 
