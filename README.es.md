@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Crónicas Diarias de Inteligencia Artificial, Hackeos y Ciberseguridad*
 
-> **📅 Edición de Hoy: N° 101** — *Lunes, 28 de Diciembre de 2026*
+> **📅 Edición de Hoy: N° 102** — *Martes, 29 de Diciembre de 2026*
 >
 > 🌐 **Idioma:** **Español** &nbsp;|&nbsp; [🇺🇸 Read in English (README.md)](README.md)
 
-![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_101-black?style=for-the-badge)
+![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_102-black?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/Idioma-Espa%C3%B1ol-yellow?style=for-the-badge)
 ![Noticias](https://img.shields.io/badge/Noticias-5_Diarias-blue?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,70 +17,66 @@ Bienvenido a **The CyberAI Gazette**, tu periódico digital automatizado. Cada d
 
 ## 📢 TITULAR PRINCIPAL (LEAD STORY)
 
-### 📌 [Google está poniendo barreras de seguridad contra el «criptocracking» en Gemini](https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** CyberScoop &nbsp;|&nbsp; *Original:* `Google is putting crypto-cracking guardrails on Gemini`
+### 📌 [3 AI Adoption Risks That Can Be Corrected — If You Act Now](https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** Dark Reading &nbsp;|&nbsp; *Original:* `3 AI Adoption Risks That Can Be Corrected — If You Act Now`
 
-- 📌 **¿Qué sucedió?**: Google ha anunciado que ha empezado a implementar medidas de seguridad en sus últimos modelos de inteligencia artificial Gemini que impedirán su uso para vulnerar o debilitar los protocolos de cifrado más utilizados.
+- 📌 **¿Qué sucedió?**: Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.
 
-- 🔍 **Detalles clave**: El anuncio, publicado el domingo, aborda los intentos de descifrar esquemas criptográficos muy utilizados, debilitar los supuestos de dificultad en los que se basa la criptografía y reducir las diferencias entre las clases de complejidad computacional de formas que afectan a la criptografía. Los supuestos de dificultad son los problemas matemáticos cuya dificultad
+- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
 
-- 💡 **Impacto y contexto**: Las medidas de protección se aplican a los modelos más recientes de Google, Carbon y Neon.
-
-👉 **[Ver nota original completa en CyberScoop (inglés) ↗](https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/)**
+👉 **[Ver nota original completa en Dark Reading (inglés) ↗](https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now)**
 
 ---
 
 ## 📰 COLUMNAS DESTACADAS DEL DÍA (4 Noticias)
 
-### 🔹 Columna 2: [Trump se niega a firmar un proyecto de ley más estricto sobre el control de las exportaciones de IA, pero permitirá que se convierta en ley](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `Trump refuses to sign tougher AI export control bill — but will let it become law`
+### 🔹 Columna 2: [PlayStation has been training AI on your personal data for months](https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `PlayStation has been training AI on your personal data for months`
 
-- 📌 **¿Qué sucedió?**: El presidente Donald Trump afirma que no firmará un proyecto de ley de control de las exportaciones que limite el acceso de China a los chips avanzados de IA, pero permitirá que se convierta en ley, tal y como informó anteriormente CNBC. En una publicación en Truth Social el domingo, Trump escribe que la nueva legislación es «equivocada» y que «perjudicará gravemente nuestra relación con China».
+- 📌 **¿Qué sucedió?**: PlayStation has been training AI on your personal data for months
 
-- 🔍 **Detalles clave**: Trump se niega a firmar un proyecto de ley más estricto sobre el control de las exportaciones de IA, pero permitirá que se convierta en ley
+- 🔍 **Detalles clave**: The policy update took effect in September and doesn’t give gamers a clear way to opt out.
 
-- 💡 **Impacto y contexto**: La semana pasada, el Congreso aprobó por unanimidad la Ley de Modernización de los Controles de las Exportaciones de 2026, impulsada por la creciente preocupación por el contrabando de chips de IA y por la relación del director ejecutivo de Nvidia, Jensen Huang, con una presunta espía china. Consiste en un conjunto de normas que prohíben la venta de los chips Blackwell más avanzados de Nvidia a China y exigen que
+- 💡 **Impacto y contexto**: Here’s the full notification that was emailed out to PlayStation users:
 
-🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act)**
-
----
-
-### 🔹 Columna 3: [El atacante de React2Shell roba la clave maestra de LiteLLM y crea una clave virtual con un presupuesto de 1 millón de dólares](https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget`
-
-- 📌 **¿Qué sucedió?**: Investigadores de ciberseguridad han revelado detalles de una campaña de ciberseguridad en la que se ha observado a un agente de amenazas desconocido intentando atacar la infraestructura de inteligencia artificial (IA) con el objetivo de robar credenciales y comprometer cuentas en la nube.
-
-- 🔍 **Detalles clave**: La actividad, descrita por la división de ciberseguridad de Broadcom, tuvo lugar entre el 10 y el 16 de octubre de 2026. Consistió en una única dirección IP («192.255.229[.]92») que envió 267 solicitudes a un honeypot de pasarela de IA conectado a Internet para atacar implementaciones de proxy LiteLLM e interfaces de llamada a herramientas del Protocolo de Contexto de Modelo (MCP).
-
-- 💡 **Impacto y contexto**: «Un atacante intentó llevar a cabo una inyección de código del Protocolo de Contexto de Modelo (MCP), una inyección SQL y un robo de metadatos en la nube dirigidos a los proxies de LiteLLM, pero finalmente no logró sus objetivos», afirmó la investigadora de seguridad Priti More.
-
-🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html)**
+🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training)**
 
 ---
 
-### 🔹 Columna 4: [Estoy dispuesto a dejar mi bandeja de entrada en manos de la IA](https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `I’m ready to hand my inbox over to AI`
+### 🔹 Columna 3: [Panic, Prepare &amp; Nothing Happens: The Paradox of Crisis Prevention](https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** Dark Reading &nbsp;|&nbsp; *Original:* `Panic, Prepare &amp; Nothing Happens: The Paradox of Crisis Prevention`
 
-- 📌 **¿Qué sucedió?**: Este verano, me di cuenta de que los agentes de IA que estaba probando estaban marcando un par de correos electrónicos interesantes. Eran cosas que habrían pasado desapercibidas si los agentes no me las hubieran señalado. «Vaya», pensé. «Qué bien». No soy el único: Joanna Stern le dio acceso a su bandeja de entrada al agente Dot de ChatGPT y
+- 📌 **¿Qué sucedió?**: Y2K’s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same discipline.
 
-- 🔍 **Detalles clave**: Los agentes son útiles, aunque que un ordenador analice una interfaz diseñada para los ojos humanos parece un sistema frágil. Además, por no mencionar que es una especie de pesadilla en cuanto a la privacidad. ¿Por qué no hacer que la IA se encargue de todo? Justo a tiempo, la bandeja de entrada con IA de Gmail empezó a aparecer como una opción tanto en mi correo electrónico personal como en el del trabajo. Resultó ser
+- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
 
-- 💡 **Impacto y contexto**: Desde hace al menos un año, Gemini se ofrece insistentemente a responder por mí a las preguntas sobre mi bandeja de entrada. Pero la Bandeja de entrada con IA lleva la idea mucho más allá: filtra toda la basura para que ni siquiera la veas. En su lugar, obtienes una sencilla lista de tareas pendientes con enlaces a los correos electrónicos pertinentes por si quieres leerlos tú mismo. Puedes
-
-🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents)**
+🔗 **[Ver nota original completa en Dark Reading (inglés) ↗](https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention)**
 
 ---
 
-### 🔹 Columna 5: [Los hackers publican 9 versiones de AdalFlow en PyPI con un «stealer» capaz de sobrevivir a la desinstalación](https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation`
+### 🔹 Columna 4: [Claude’s office suite is a logical step toward workplace slopification](https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `Claude’s office suite is a logical step toward workplace slopification`
 
-- 📌 **¿Qué sucedió?**: Según los hallazgos de StepSecurity, unos actores de amenazas desconocidos lograron introducir nueve versiones maliciosas de una biblioteca de Python llamada adalflow en un lapso de dos horas para colar un programa de robo de credenciales.
+- 📌 **¿Qué sucedió?**: Claude’s office suite is a logical step toward workplace slopification
 
-- 🔍 **Detalles clave**: El incidente, que tuvo lugar el 24 de diciembre de 2026, afectó a las versiones 1.1.5 a 1.1.13, que contenían una puerta trasera que ejecutaba un programa para robar credenciales dirigido a claves API de inteligencia artificial (IA), credenciales de la nube, claves SSH y otros secretos de desarrolladores al importarlos. La última versión limpia es la 1.1.4.
+- 🔍 **Detalles clave**: If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude’s office suite over the past week: Putting office tools right inside the chatbot charts a
 
-- 💡 **Impacto y contexto**: En el momento de redactar este artículo, todo el paquete de Python se ha puesto en cuarentena en el Python Package Index (PyPI), lo que impide que aparezca en los resultados de búsqueda del registro.
+- 💡 **Impacto y contexto**: The AI office looks innocent enough. On Claude’s library tab, you’ll find a familiar set of tools: docs, sheets, and slides included. But Microsoft Office (Claude’s Version) is a little more malleable than the enterprise software we’re used to. You can open a new doc and start typing yourself, or you can give Claude
 
-🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html)**
+🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop)**
+
+---
+
+### 🔹 Columna 5: [CISO Conversations: James Blake, CISO of CISOs](https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** SecurityWeek &nbsp;|&nbsp; *Original:* `CISO Conversations: James Blake, CISO of CISOs`
+
+- 📌 **¿Qué sucedió?**: James Blake is a British – one could say ‘very British’ – cybersecurity expert.
+
+- 🔍 **Detalles clave**: His full title is VP, global cyber resiliency strategy, consulting & response services at Cohesity; but CISOs and the CISO role is woven into the fabric of his work.
+
+- 💡 **Impacto y contexto**: Cohesity has many thousands of customers. It specializes in AI-powered data management, cyber resilience, and data security, and provides a platform that consolidates multiple data functions into a single operational layer. One of these functions is cyber resilience and ransomware defense.
+
+🔗 **[Ver nota original completa en SecurityWeek (inglés) ↗](https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/)**
 
 ---
 
@@ -90,6 +86,7 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 
 | Edición | Fecha | Titular de Portada (Español) | Tópico |
 | :---: | :---: | :--- | :---: |
+| [#102](editions/2026/12/2026-12-29.md) | 2026-12-29 | [3 AI Adoption Risks That Can Be Corrected — If You Act Now](https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now) | 🛡️ Ciberseguridad |
 | [#101](editions/2026/12/2026-12-28.md) | 2026-12-28 | [Google está poniendo barreras de seguridad contra el «cri...](https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/) | 🛡️ Ciberseguridad |
 | [#100](editions/2026/12/2026-12-27.md) | 2026-12-27 | [Una operación contra el ciberfraude dirigida por la INTER...](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html) | 🛡️ Ciberseguridad |
 | [#99](editions/2026/12/2026-12-26.md) | 2026-12-26 | [Una filtración en Nexi expone los datos de tarjetas de un...](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html) | 🛡️ Ciberseguridad |
@@ -104,9 +101,8 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 | [#90](editions/2026/12/2026-12-17.md) | 2026-12-17 | [Los hackers abusan de las CDN de jsDelivr y Lowe's para d...](https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html) | 🛡️ Ciberseguridad |
 | [#89](editions/2026/12/2026-12-16.md) | 2026-12-16 | [Alemania envía alertas de seguridad a los dispositivos An...](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html) | 🛡️ Ciberseguridad |
 | [#88](editions/2026/12/2026-12-15.md) | 2026-12-15 | [El Comité de Reglas de la Cámara de Representantes prepar...](https://cyberscoop.com/house-rules-committee-advances-ndaa-fisa-section-702-reauthorization/) | 🛡️ Ciberseguridad |
-| [#87](editions/2026/12/2026-12-13.md) | 2026-12-13 | [Hackers vinculados a China utilizan cebos relacionados co...](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html) | 🛡️ Ciberseguridad |
 
-*... y 86 ediciones más en la carpeta `/editions`.*
+*... y 87 ediciones más en la carpeta `/editions`.*
 
 ---
 

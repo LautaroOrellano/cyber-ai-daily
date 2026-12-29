@@ -1687,5 +1687,22 @@
       "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
       "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
     ]
+  },
+  {
+    "edition": 102,
+    "date": "2026-12-29",
+    "rel_path": "editions/2026/12/2026-12-29.md",
+    "title_en": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+    "title_es": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+    "category": "cyber",
+    "source": "Dark Reading",
+    "lead_link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+    "story_links": [
+      "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+      "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
+      "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/"
+    ]
   }
 ]
