@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Daily Chronicles of Artificial Intelligence, Hacks & Cybersecurity*
 
-> **📅 Today's Edition: Issue #102** — *Tuesday, December 29, 2026*
+> **📅 Today's Edition: Issue #103** — *Wednesday, December 30, 2026*
 >
 > 🌐 **Language:** **English (Default)** &nbsp;|&nbsp; [🇪🇸 Leer en Español (README.es.md)](README.es.md)
 
-![Edition](https://img.shields.io/badge/Edition-Issue_%23102-black?style=for-the-badge)
+![Edition](https://img.shields.io/badge/Edition-Issue_%23103-black?style=for-the-badge)
 ![Language](https://img.shields.io/badge/Language-EN_%7C_ES-blue?style=for-the-badge)
 ![Stories](https://img.shields.io/badge/Stories-5_Daily-2088FF?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,127 +17,131 @@ Welcome to **The CyberAI Gazette**, an automated daily newspaper. Every day, a *
 
 ## 📢 LEAD STORY OF THE DAY
 
-### 📌 [3 AI Adoption Risks That Can Be Corrected — If You Act Now](https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now)
+### 📌 [Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates](https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation)
 > **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** Dark Reading
 
-- 📌 **What happened?**: Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.
+- 📌 **What happened?**: The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week.
 
 - 🔍 **Key details**: Read the full original coverage in the link below.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *3 AI Adoption Risks That Can Be Corrected — If You Act Now*
+> **Título en español:** *África y América Latina se enfrentan a ciberriesgos a medida que se acelera la transformación digital*
 
-- 📌 **¿Qué sucedió?**: Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.
+- 📌 **¿Qué sucedió?**: Ambas zonas han competido por el dudoso honor de ser la región más peligrosa en 2026, con una media de más de 3400 ataques semanales dirigidos a organizaciones.
 
 - 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
 
 </details>
 
-👉 **[Read full article on Dark Reading ↗](https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now)**
+👉 **[Read full article on Dark Reading ↗](https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation)**
 
 ---
 
 ## 📰 TOP HIGHLIGHTS (4 Stories)
 
-### 🔹 Column 2: [PlayStation has been training AI on your personal data for months](https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training)
+### 🔹 Column 2: [The year AI hacked it all](https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic)
 > **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** The Verge AI
 
-- 📌 **What happened?**: PlayStation has been training AI on your personal data for months
+- 📌 **What happened?**: 2026 was the year of fibermaxxing, Robert Pattinson’s omnipresence, and the Knicks’ historic championship run. It was also, undoubtedly, the year of AI security disasters — and the people trying to stop them.
 
-- 🔍 **Key details**: The policy update took effect in September and doesn’t give gamers a clear way to opt out.
+- 🔍 **Key details**: As AI security disasters piled up, safety auditors emerged as potential saviors — but their power has limits.
 
-- 💡 **Context & Impact**: Here’s the full notification that was emailed out to PlayStation users:
-
-<details>
-<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
-<br>
-> **Título en español:** *PlayStation has been training AI on your personal data for months*
-
-- 📌 **¿Qué sucedió?**: PlayStation has been training AI on your personal data for months
-
-- 🔍 **Detalles clave**: The policy update took effect in September and doesn’t give gamers a clear way to opt out.
-
-- 💡 **Impacto y contexto**: Here’s the full notification that was emailed out to PlayStation users:
-
-</details>
-
-🔗 **[Read full article on The Verge AI ↗](https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training)**
-
----
-
-### 🔹 Column 3: [Panic, Prepare &amp; Nothing Happens: The Paradox of Crisis Prevention](https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention)
-> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** Dark Reading
-
-- 📌 **What happened?**: Y2K’s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same discipline.
-
-- 🔍 **Key details**: Read the full original coverage in the link below.
+- 💡 **Context & Impact**: As AI security disasters piled up, safety auditors emerged as potential saviors — but their power has limits.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Panic, Prepare &amp; Nothing Happens: The Paradox of Crisis Prevention*
+> **Título en español:** *El año en que la IA lo hackeó todo*
 
-- 📌 **¿Qué sucedió?**: Y2K’s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same discipline.
+- 📌 **¿Qué sucedió?**: 2026 fue el año del «fibermaxxing», de la omnipresencia de Robert Pattinson y de la histórica carrera de los Knicks hacia el campeonato. Fue también, sin duda, el año de los desastres de seguridad relacionados con la IA... y de las personas que intentaron evitarlo.
 
-- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
+- 🔍 **Detalles clave**: A medida que se iban acumulando los desastres relacionados con la seguridad de la IA, los auditores de seguridad se convirtieron en potenciales salvadores, pero su poder tiene límites.
+
+- 💡 **Impacto y contexto**: A medida que se iban acumulando los desastres relacionados con la seguridad de la IA, los auditores de seguridad se convirtieron en posibles salvadores, pero su poder tiene límites.
 
 </details>
 
-🔗 **[Read full article on Dark Reading ↗](https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention)**
+🔗 **[Read full article on The Verge AI ↗](https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic)**
 
 ---
 
-### 🔹 Column 4: [Claude’s office suite is a logical step toward workplace slopification](https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop)
+### 🔹 Column 3: [New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html)
+> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** The Hacker News
+
+- 📌 **What happened?**: Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs.
+
+- 🔍 **Key details**: According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and GitHub Copilot.
+
+- 💡 **Context & Impact**: RPG Stealer is delivered as part of a two-stage chain. The first is a loader that carries a valid Apple Developer ID signature of "DRASA STUDIO LTD (HFB2HC2T4J)." The loader installs a macOS LaunchAgent, which mimics an Apple service to fly under the radar.
+
+<details>
+<summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
+<br>
+> **Título en español:** *El nuevo «stealer» RPG para macOS se hace pasar por una actualización de Chrome para robar contraseñas y secuestrar sesiones del navegador*
+
+- 📌 **¿Qué sucedió?**: Unos investigadores de ciberseguridad han revelado la existencia de un nuevo programa para macOS destinado a robar información, llamado RPG Stealer, que se hace pasar por un actualizador de Google Chrome y puede recopilar una amplia gama de datos de los Mac comprometidos.
+
+- 🔍 **Detalles clave**: Según Jamf Threat Labs, el malware puede robar contraseñas de navegadores, datos de carteras de criptomonedas y credenciales de herramientas de programación de inteligencia artificial (IA), como Claude Code, Codex y GitHub Copilot.
+
+- 💡 **Impacto y contexto**: RPG Stealer se distribuye como parte de una cadena de dos etapas. La primera es un cargador que lleva una firma válida de ID de desarrollador de Apple de «DRASA STUDIO LTD (HFB2HC2T4J)». El cargador instala un LaunchAgent de macOS, que imita un servicio de Apple para pasar desapercibido.
+
+</details>
+
+🔗 **[Read full article on The Hacker News ↗](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html)**
+
+---
+
+### 🔹 Column 4: [Google pulls yet another Pixel AI feature that it hyped at launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature)
 > **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** The Verge AI
 
-- 📌 **What happened?**: Claude’s office suite is a logical step toward workplace slopification
+- 📌 **What happened?**: After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that’s designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, 2027.
 
-- 🔍 **Key details**: If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude’s office suite over the past week: Putting office tools right inside the chatbot charts a...
+- 🔍 **Key details**: Google pulls yet another Pixel AI feature that it hyped at launch
 
-- 💡 **Context & Impact**: The AI office looks innocent enough. On Claude’s library tab, you’ll find a familiar set of tools: docs, sheets, and slides included. But Microsoft Office (Claude’s Version) is a little more malleable than the enterprise software we’re used to. You can open a new doc and start typing yourself, or you can give Claude...
+- 💡 **Context & Impact**: Camera Coach will be removed from Pixel 10 and Pixel 11 devices at the end of January.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Claude’s office suite is a logical step toward workplace slopification*
+> **Título en español:** *Google retira otra función de IA de los Pixel que promocionó en el lanzamiento*
 
-- 📌 **¿Qué sucedió?**: Claude’s office suite is a logical step toward workplace slopification
+- 📌 **¿Qué sucedió?**: Tras su estreno en el Pixel 10 el año pasado, Google va a eliminar la función Camera Coach, diseñada para ayudarte a hacer mejores fotos. En un correo electrónico enviado a los usuarios de Pixel, Google afirma que Camera Coach se eliminará automáticamente de la aplicación Cámara en los dispositivos Pixel 10 y Pixel 11 el 31 de enero de 2027.
 
-- 🔍 **Detalles clave**: If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude’s office suite over the past week: Putting office tools right inside the chatbot charts a
+- 🔍 **Detalles clave**: Google retira otra función de IA de los Pixel que promocionó en el lanzamiento
 
-- 💡 **Impacto y contexto**: The AI office looks innocent enough. On Claude’s library tab, you’ll find a familiar set of tools: docs, sheets, and slides included. But Microsoft Office (Claude’s Version) is a little more malleable than the enterprise software we’re used to. You can open a new doc and start typing yourself, or you can give Claude
+- 💡 **Impacto y contexto**: El Asistente de cámara se eliminará de los dispositivos Pixel 10 y Pixel 11 a finales de enero.
 
 </details>
 
-🔗 **[Read full article on The Verge AI ↗](https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop)**
+🔗 **[Read full article on The Verge AI ↗](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature)**
 
 ---
 
-### 🔹 Column 5: [CISO Conversations: James Blake, CISO of CISOs](https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/)
-> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** SecurityWeek
+### 🔹 Column 5: [How AI can help federal cyber defenders outpace adversaries](https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed/)
+> **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** CyberScoop
 
-- 📌 **What happened?**: James Blake is a British – one could say ‘very British’ – cybersecurity expert.
+- 📌 **What happened?**: When an attacker breaches a federal network, the security team must determine how far the attacker got, quickly and without unnecessarily disrupting critical government services.
 
-- 🔍 **Key details**: His full title is VP, global cyber resiliency strategy, consulting & response services at Cohesity; but CISOs and the CISO role is woven into the fabric of his work.
+- 🔍 **Key details**: In November, the Treasury Department’s Financial Crimes Enforcement Network (FinCEN) took several systems offline after detecting unauthorized access. The agency had to extend filing deadlines for reports that support national security investigations.
 
-- 💡 **Context & Impact**: Cohesity has many thousands of customers. It specializes in AI-powered data management, cyber resilience, and data security, and provides a platform that consolidates multiple data functions into a single operational layer. One of these functions is cyber resilience and ransomware defense.
+- 💡 **Context & Impact**: Around the same time, attackers reportedly used an AI-enabled penetration testing framework to breach an intelligence system used by the CIA and other federal agencies. With AI, attackers can navigate complex IT environments in a fraction of the time a human would need.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *CISO Conversations: James Blake, CISO of CISOs*
+> **Título en español:** *Cómo puede ayudar la IA a los defensores cibernéticos federales a adelantarse a sus adversarios*
 
-- 📌 **¿Qué sucedió?**: James Blake is a British – one could say ‘very British’ – cybersecurity expert.
+- 📌 **¿Qué sucedió?**: Cuando un atacante vulnera una red federal, el equipo de seguridad debe determinar hasta dónde ha llegado el atacante, de forma rápida y sin interrumpir innecesariamente los servicios gubernamentales críticos.
 
-- 🔍 **Detalles clave**: His full title is VP, global cyber resiliency strategy, consulting & response services at Cohesity; but CISOs and the CISO role is woven into the fabric of his work.
+- 🔍 **Detalles clave**: En noviembre, la Red de Ejecución de Delitos Financieros (FinCEN) del Departamento del Tesoro desconectó varios sistemas tras detectar un acceso no autorizado. La agencia tuvo que ampliar los plazos de presentación de los informes que respaldan las investigaciones de seguridad nacional.
 
-- 💡 **Impacto y contexto**: Cohesity has many thousands of customers. It specializes in AI-powered data management, cyber resilience, and data security, and provides a platform that consolidates multiple data functions into a single operational layer. One of these functions is cyber resilience and ransomware defense.
+- 💡 **Impacto y contexto**: Aproximadamente en la misma época, según se informa, los atacantes utilizaron un marco de pruebas de penetración basado en IA para vulnerar un sistema de inteligencia utilizado por la CIA y otros organismos federales. Con la IA, los atacantes pueden moverse por entornos informáticos complejos en una fracción del tiempo que necesitaría un humano.
 
 </details>
 
-🔗 **[Read full article on SecurityWeek ↗](https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/)**
+🔗 **[Read full article on CyberScoop ↗](https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed/)**
 
 ---
 
@@ -147,6 +151,7 @@ All previous editions are permanently preserved. Browse them here:
 
 | Issue | Date | Lead Headline | Topic |
 | :---: | :---: | :--- | :---: |
+| [#103](editions/2026/12/2026-12-30.md) | 2026-12-30 | [Africa, Latin America Face Cyber-Risks as Digital Transformati...](https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation) | 🛡️ Cybersecurity |
 | [#102](editions/2026/12/2026-12-29.md) | 2026-12-29 | [3 AI Adoption Risks That Can Be Corrected — If You Act Now](https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now) | 🛡️ Cybersecurity |
 | [#101](editions/2026/12/2026-12-28.md) | 2026-12-28 | [Google is putting crypto-cracking guardrails on Gemini](https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/) | 🛡️ Cybersecurity |
 | [#100](editions/2026/12/2026-12-27.md) | 2026-12-27 | [INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identi...](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html) | 🛡️ Cybersecurity |
@@ -161,9 +166,8 @@ All previous editions are permanently preserved. Browse them here:
 | [#91](editions/2026/12/2026-12-18.md) | 2026-12-18 | [Microsoft Security Scan Triggered Major Azure Outage](https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/) | 🛡️ Cybersecurity |
 | [#90](editions/2026/12/2026-12-17.md) | 2026-12-17 | [Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Paymen...](https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html) | 🛡️ Cybersecurity |
 | [#89](editions/2026/12/2026-12-16.md) | 2026-12-16 | [Germany Sends Security Alerts to Keenadu-Infected Android Devi...](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html) | 🛡️ Cybersecurity |
-| [#88](editions/2026/12/2026-12-15.md) | 2026-12-15 | [House Rules tees up full vote on NDAA, FISA renewal](https://cyberscoop.com/house-rules-committee-advances-ndaa-fisa-section-702-reauthorization/) | 🛡️ Cybersecurity |
 
-*... and 87 more archived editions in `/editions` directory.*
+*... and 88 more archived editions in `/editions` directory.*
 
 ---
 
