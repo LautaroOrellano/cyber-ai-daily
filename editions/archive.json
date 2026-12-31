@@ -1721,5 +1721,22 @@
       "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
       "https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed/"
     ]
+  },
+  {
+    "edition": 104,
+    "date": "2026-12-31",
+    "rel_path": "editions/2026/12/2026-12-31.md",
+    "title_en": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+    "title_es": "Su sistema de «quote-to-cash» es el peor lugar para aprender sobre la seguridad de la IA agente",
+    "category": "cyber",
+    "source": "Dark Reading",
+    "lead_link": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+    "story_links": [
+      "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+      "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+      "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+      "https://cyberscoop.com/how-to-prioritize-vulnerability-patching-same-day-exploitation-2027/"
+    ]
   }
 ]

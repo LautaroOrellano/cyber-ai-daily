@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Crónicas Diarias de Inteligencia Artificial, Hackeos y Ciberseguridad*
 
-> **📅 Edición de Hoy: N° 103** — *Miércoles, 30 de Diciembre de 2026*
+> **📅 Edición de Hoy: N° 104** — *Jueves, 31 de Diciembre de 2026*
 >
 > 🌐 **Idioma:** **Español** &nbsp;|&nbsp; [🇺🇸 Read in English (README.md)](README.md)
 
-![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_103-black?style=for-the-badge)
+![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_104-black?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/Idioma-Espa%C3%B1ol-yellow?style=for-the-badge)
 ![Noticias](https://img.shields.io/badge/Noticias-5_Diarias-blue?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,68 +17,66 @@ Bienvenido a **The CyberAI Gazette**, tu periódico digital automatizado. Cada d
 
 ## 📢 TITULAR PRINCIPAL (LEAD STORY)
 
-### 📌 [África y América Latina se enfrentan a ciberriesgos a medida que se acelera la transformación digital](https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** Dark Reading &nbsp;|&nbsp; *Original:* `Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates`
+### 📌 [Su sistema de «quote-to-cash» es el peor lugar para aprender sobre la seguridad de la IA agente](https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** Dark Reading &nbsp;|&nbsp; *Original:* `Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security`
 
-- 📌 **¿Qué sucedió?**: Ambas zonas han competido por el dudoso honor de ser la región más peligrosa en 2026, con una media de más de 3400 ataques semanales dirigidos a organizaciones.
+- 📌 **¿Qué sucedió?**: No hay descripción disponible.
 
 - 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
 
-👉 **[Ver nota original completa en Dark Reading (inglés) ↗](https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation)**
+👉 **[Ver nota original completa en Dark Reading (inglés) ↗](https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security)**
 
 ---
 
 ## 📰 COLUMNAS DESTACADAS DEL DÍA (4 Noticias)
 
-### 🔹 Columna 2: [El año en que la IA lo hackeó todo](https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `The year AI hacked it all`
+### 🔹 Columna 2: [La mayor demostración de poder de 2026](https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `2026’s biggest power play`
 
-- 📌 **¿Qué sucedió?**: 2026 fue el año del «fibermaxxing», de la omnipresencia de Robert Pattinson y de la histórica carrera de los Knicks hacia el campeonato. Fue también, sin duda, el año de los desastres de seguridad relacionados con la IA... y de las personas que intentaron evitarlo.
+- 📌 **¿Qué sucedió?**: A principios de año, se preveía que el nuevo centro de datos de IA de Meta en la Luisiana rural consumiera anualmente el triple de electricidad que la ciudad de Nueva Orleans. La empresa de servicios públicos local Entergy tenía previsto construir tres nuevas centrales de gas para satisfacer las demandas energéticas del proyecto, valorado en 27 000 millones de dólares. Estos planes eran más que
 
-- 🔍 **Detalles clave**: A medida que se iban acumulando los desastres relacionados con la seguridad de la IA, los auditores de seguridad se convirtieron en potenciales salvadores, pero su poder tiene límites.
+- 🔍 **Detalles clave**: Las empresas tecnológicas ejercen un enorme poder sobre los sistemas energéticos del país.
 
-- 💡 **Impacto y contexto**: A medida que se iban acumulando los desastres relacionados con la seguridad de la IA, los auditores de seguridad se convirtieron en posibles salvadores, pero su poder tiene límites.
+- 💡 **Impacto y contexto**: «Estamos muy nerviosos», comentó un residente de la zona a The Verge en febrero. «No podemos ni imaginar los cambios que se avecinan».
 
-🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic)**
-
----
-
-### 🔹 Columna 3: [El nuevo «stealer» RPG para macOS se hace pasar por una actualización de Chrome para robar contraseñas y secuestrar sesiones del navegador](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions`
-
-- 📌 **¿Qué sucedió?**: Unos investigadores de ciberseguridad han revelado la existencia de un nuevo programa para macOS destinado a robar información, llamado RPG Stealer, que se hace pasar por un actualizador de Google Chrome y puede recopilar una amplia gama de datos de los Mac comprometidos.
-
-- 🔍 **Detalles clave**: Según Jamf Threat Labs, el malware puede robar contraseñas de navegadores, datos de carteras de criptomonedas y credenciales de herramientas de programación de inteligencia artificial (IA), como Claude Code, Codex y GitHub Copilot.
-
-- 💡 **Impacto y contexto**: RPG Stealer se distribuye como parte de una cadena de dos etapas. La primera es un cargador que lleva una firma válida de ID de desarrollador de Apple de «DRASA STUDIO LTD (HFB2HC2T4J)». El cargador instala un LaunchAgent de macOS, que imita un servicio de Apple para pasar desapercibido.
-
-🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html)**
+🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids)**
 
 ---
 
-### 🔹 Columna 4: [Google retira otra función de IA de los Pixel que promocionó en el lanzamiento](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `Google pulls yet another Pixel AI feature that it hyped at launch`
+### 🔹 Columna 3: [Las buenas noticias: los aspectos positivos de la ciberseguridad en 2026](https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** Dark Reading &nbsp;|&nbsp; *Original:* `The Good News: Cybersecurity's Bright Spots in 2026`
 
-- 📌 **¿Qué sucedió?**: Tras su estreno en el Pixel 10 el año pasado, Google va a eliminar la función Camera Coach, diseñada para ayudarte a hacer mejores fotos. En un correo electrónico enviado a los usuarios de Pixel, Google afirma que Camera Coach se eliminará automáticamente de la aplicación Cámara en los dispositivos Pixel 10 y Pixel 11 el 31 de enero de 2027.
+- 📌 **¿Qué sucedió?**: Los líderes del sector destacan las ventajas de los parches basados en la IA, la colaboración a escala comunitaria y un mayor debate sobre la seguridad pública como aspectos positivos en un año complicado.
 
-- 🔍 **Detalles clave**: Google retira otra función de IA de los Pixel que promocionó en el lanzamiento
+- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
 
-- 💡 **Impacto y contexto**: El Asistente de cámara se eliminará de los dispositivos Pixel 10 y Pixel 11 a finales de enero.
-
-🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature)**
+🔗 **[Ver nota original completa en Dark Reading (inglés) ↗](https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026)**
 
 ---
 
-### 🔹 Columna 5: [Cómo puede ayudar la IA a los defensores cibernéticos federales a adelantarse a sus adversarios](https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed/)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** CyberScoop &nbsp;|&nbsp; *Original:* `How AI can help federal cyber defenders outpace adversaries`
+### 🔹 Columna 4: [Cuestionario de noticias de 2026 de WIRED: de patos robóticos a mapaches virales](https://www.wired.com/story/expired-tired-wired-2026-news-quiz/)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** Wired AI &nbsp;|&nbsp; *Original:* `WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons`
 
-- 📌 **¿Qué sucedió?**: Cuando un atacante vulnera una red federal, el equipo de seguridad debe determinar hasta dónde ha llegado el atacante, de forma rápida y sin interrumpir innecesariamente los servicios gubernamentales críticos.
+- 📌 **¿Qué sucedió?**: 2026 fue un año marcado por el caos. Ya fuera por los numerosos agentes de IA que se dedicaron a cometer actos de «piratería informática» o por la dimisión del director ejecutivo de una importante empresa tecnológica en medio de acusaciones de múltiples relaciones extramatrimoniales (para ser reincorporado días después), parecía que en 2026 podía pasar cualquier cosa, tanto desesperante como esperanzadora.
 
-- 🔍 **Detalles clave**: En noviembre, la Red de Ejecución de Delitos Financieros (FinCEN) del Departamento del Tesoro desconectó varios sistemas tras detectar un acceso no autorizado. La agencia tuvo que ampliar los plazos de presentación de los informes que respaldan las investigaciones de seguridad nacional.
+- 🔍 **Detalles clave**: Un mapache de forma inusual se ganó el corazón de millones de personas en internet, así como de los canales de Slack de WIRED, con su figura rechoncha. Y después de años de bombo y platillo en torno a los robots de aspecto humano, fue una máquina mucho más pequeña y más mona la que también nos robó el corazón mientras se tambaleaba por el suelo.
 
-- 💡 **Impacto y contexto**: Aproximadamente en la misma época, según se informa, los atacantes utilizaron un marco de pruebas de penetración basado en IA para vulnerar un sistema de inteligencia utilizado por la CIA y otros organismos federales. Con la IA, los atacantes pueden moverse por entornos informáticos complejos en una fracción del tiempo que necesitaría un humano.
+- 💡 **Impacto y contexto**: Hemos incluido enlaces debajo del cuestionario para seguir leyendo, y hay un solucionario al final de esta página.
 
-🔗 **[Ver nota original completa en CyberScoop (inglés) ↗](https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed/)**
+🔗 **[Ver nota original completa en Wired AI (inglés) ↗](https://www.wired.com/story/expired-tired-wired-2026-news-quiz/)**
+
+---
+
+### 🔹 Columna 5: [Cómo decidir qué parchear en una era de vulnerabilidades que se explotan el mismo día](https://cyberscoop.com/how-to-prioritize-vulnerability-patching-same-day-exploitation-2027/)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** CyberScoop &nbsp;|&nbsp; *Original:* `How to decide what to patch in a same-day exploitation era`
+
+- 📌 **¿Qué sucedió?**: La reciente oleada de ataques provocada por la vulnerabilidad NemesIIS es un ejemplo perfecto del fenómeno «parche el martes, exploit el miércoles» sobre el que los expertos advirtieron a principios de este año. La expresión es una forma concisa de describir cómo la IA ha trastocado la forma en que las organizaciones protegen sus sistemas informáticos: ahora, la explotación
+
+- 🔍 **Detalles clave**: NemesIIS también puede ser un caso atípico por lo fácil que resultó para los equipos de defensa establecer prioridades. La vulnerabilidad era muy evidente, lo que hizo que miles de profesionales actuaran lo más rápido posible. La decisión más difícil puede ser qué parche aplicar a continuación: ¿cuál de los cientos de miles de vulnerabilidades de una lista que se ha duplicado en un año merece una
+
+- 💡 **Impacto y contexto**: El número de fallos detectados en 2026 sirve de base para este nuevo paradigma. La Base de Datos Nacional de Vulnerabilidades publicó 124 307 CVE válidos hasta el 22 de diciembre, casi 2,7 veces más que en el mismo periodo de 2025, según un recuento publicado por la empresa de ciberseguridad Stingrai. Gran parte del volumen llegó a través de procesos a escala de máquina.
+
+🔗 **[Ver nota original completa en CyberScoop (inglés) ↗](https://cyberscoop.com/how-to-prioritize-vulnerability-patching-same-day-exploitation-2027/)**
 
 ---
 
@@ -88,6 +86,7 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 
 | Edición | Fecha | Titular de Portada (Español) | Tópico |
 | :---: | :---: | :--- | :---: |
+| [#104](editions/2026/12/2026-12-31.md) | 2026-12-31 | [Su sistema de «quote-to-cash» es el peor lugar para apren...](https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security) | 🛡️ Ciberseguridad |
 | [#103](editions/2026/12/2026-12-30.md) | 2026-12-30 | [África y América Latina se enfrentan a ciberriesgos a med...](https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation) | 🛡️ Ciberseguridad |
 | [#102](editions/2026/12/2026-12-29.md) | 2026-12-29 | [3 AI Adoption Risks That Can Be Corrected — If You Act Now](https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now) | 🛡️ Ciberseguridad |
 | [#101](editions/2026/12/2026-12-28.md) | 2026-12-28 | [Google está poniendo barreras de seguridad contra el «cri...](https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/) | 🛡️ Ciberseguridad |
@@ -102,9 +101,8 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 | [#92](editions/2026/12/2026-12-19.md) | 2026-12-19 | [Un ruso encarcelado en EE. UU. por su papel en una oleada...](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/) | 🛡️ Ciberseguridad |
 | [#91](editions/2026/12/2026-12-18.md) | 2026-12-18 | [Microsoft Security Scan Triggered Major Azure Outage](https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/) | 🛡️ Ciberseguridad |
 | [#90](editions/2026/12/2026-12-17.md) | 2026-12-17 | [Los hackers abusan de las CDN de jsDelivr y Lowe's para d...](https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html) | 🛡️ Ciberseguridad |
-| [#89](editions/2026/12/2026-12-16.md) | 2026-12-16 | [Alemania envía alertas de seguridad a los dispositivos An...](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html) | 🛡️ Ciberseguridad |
 
-*... y 88 ediciones más en la carpeta `/editions`.*
+*... y 89 ediciones más en la carpeta `/editions`.*
 
 ---
 
