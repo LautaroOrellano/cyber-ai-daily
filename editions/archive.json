@@ -1738,5 +1738,22 @@
       "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
       "https://cyberscoop.com/how-to-prioritize-vulnerability-patching-same-day-exploitation-2027/"
     ]
+  },
+  {
+    "edition": 105,
+    "date": "2027-01-01",
+    "rel_path": "editions/2027/01/2027-01-01.md",
+    "title_en": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "title_es": "Pentesting autónomo impulsado por IA en 2027: por qué la prueba de «exploit» es mejor que el recuento de vulnerabilidades",
+    "category": "cyber",
+    "source": "The Hacker News",
+    "lead_link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "story_links": [
+      "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+    ]
   }
 ]

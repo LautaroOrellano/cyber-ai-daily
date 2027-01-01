@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Crónicas Diarias de Inteligencia Artificial, Hackeos y Ciberseguridad*
 
-> **📅 Edición de Hoy: N° 104** — *Jueves, 31 de Diciembre de 2026*
+> **📅 Edición de Hoy: N° 105** — *Viernes, 1 de Enero de 2027*
 >
 > 🌐 **Idioma:** **Español** &nbsp;|&nbsp; [🇺🇸 Read in English (README.md)](README.md)
 
-![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_104-black?style=for-the-badge)
+![Edición](https://img.shields.io/badge/Edici%C3%B3n-N%C2%B0_105-black?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/Idioma-Espa%C3%B1ol-yellow?style=for-the-badge)
 ![Noticias](https://img.shields.io/badge/Noticias-5_Diarias-blue?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,66 +17,70 @@ Bienvenido a **The CyberAI Gazette**, tu periódico digital automatizado. Cada d
 
 ## 📢 TITULAR PRINCIPAL (LEAD STORY)
 
-### 📌 [Su sistema de «quote-to-cash» es el peor lugar para aprender sobre la seguridad de la IA agente](https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** Dark Reading &nbsp;|&nbsp; *Original:* `Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security`
+### 📌 [Pentesting autónomo impulsado por IA en 2027: por qué la prueba de «exploit» es mejor que el recuento de vulnerabilidades](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count`
 
-- 📌 **¿Qué sucedió?**: No hay descripción disponible.
+- 📌 **¿Qué sucedió?**: En los últimos años, a medida que los laboratorios de IA de vanguardia han cambiado de forma radical la manera de descubrir vulnerabilidades y de realizar el trabajo diario de los encargados de la defensa, las pruebas de penetración autónomas se han convertido en un elemento fundamental de las estrategias de seguridad de las empresas. Al fin y al cabo, las pruebas de penetración anuales y trimestrales ya no pueden seguir el ritmo de la
 
-- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
+- 🔍 **Detalles clave**: Los expertos en seguridad y los investigadores están percibiendo el cambio. Según el Informe de Investigaciones sobre Filtraciones de Datos (DBIR) de 2026 de Verizon, el año pasado solo se subsanó el 26 % de las vulnerabilidades explotadas conocidas de la CISA. Esto supone una caída del 12 % con respecto al número de vulnerabilidades subsanadas el año pasado. Una prueba programada una vez al año no puede
 
-👉 **[Ver nota original completa en Dark Reading (inglés) ↗](https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security)**
+- 💡 **Impacto y contexto**: Si 2026 fue el año en que las organizaciones adoptaron las pruebas de penetración con IA, 2027 será el año en que descubrirán si funcionan cuando se ejecutan sin supervisión en entornos de producción reales. Los equipos de seguridad que salgan ganando serán aquellos que combinen una IA competente con unas normas de actuación claras, un estándar de evidencias para cada hallazgo,
+
+👉 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html)**
 
 ---
 
 ## 📰 COLUMNAS DESTACADAS DEL DÍA (4 Noticias)
 
-### 🔹 Columna 2: [La mayor demostración de poder de 2026](https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `2026’s biggest power play`
+### 🔹 Columna 2: [Conoce las nuevas leyes tecnológicas de 2027](https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** The Verge AI &nbsp;|&nbsp; *Original:* `Meet the new tech laws of 2027`
 
-- 📌 **¿Qué sucedió?**: A principios de año, se preveía que el nuevo centro de datos de IA de Meta en la Luisiana rural consumiera anualmente el triple de electricidad que la ciudad de Nueva Orleans. La empresa de servicios públicos local Entergy tenía previsto construir tres nuevas centrales de gas para satisfacer las demandas energéticas del proyecto, valorado en 27 000 millones de dólares. Estos planes eran más que
+- 📌 **¿Qué sucedió?**: A día de hoy, los usuarios de IA y de redes sociales de muchos estados viven bajo nuevas normas destinadas a limitar los riesgos para la salud mental en Internet, el aumento de los costes energéticos, los «deepfakes» de IA no revelados y mucho más. Las leyes incluyen prohibiciones de los «feeds» algorítmicos de las redes sociales para niños, exigencias de transparencia para las empresas de modelos de IA de vanguardia y
 
-- 🔍 **Detalles clave**: Las empresas tecnológicas ejercen un enorme poder sobre los sistemas energéticos del país.
+- 🔍 **Detalles clave**: Ya están en vigor nuevas normas tecnológicas, desde California hasta Nueva York.
 
-- 💡 **Impacto y contexto**: «Estamos muy nerviosos», comentó un residente de la zona a The Verge en febrero. «No podemos ni imaginar los cambios que se avecinan».
+- 💡 **Impacto y contexto**: Ya están en vigor nuevas normas tecnológicas, desde California hasta Nueva York.
 
-🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids)**
-
----
-
-### 🔹 Columna 3: [Las buenas noticias: los aspectos positivos de la ciberseguridad en 2026](https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** Dark Reading &nbsp;|&nbsp; *Original:* `The Good News: Cybersecurity's Bright Spots in 2026`
-
-- 📌 **¿Qué sucedió?**: Los líderes del sector destacan las ventajas de los parches basados en la IA, la colaboración a escala comunitaria y un mayor debate sobre la seguridad pública como aspectos positivos en un año complicado.
-
-- 🔍 **Detalles clave**: Consulta el enlace original para leer la cobertura completa.
-
-🔗 **[Ver nota original completa en Dark Reading (inglés) ↗](https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026)**
+🔗 **[Ver nota original completa en The Verge AI (inglés) ↗](https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027)**
 
 ---
 
-### 🔹 Columna 4: [Cuestionario de noticias de 2026 de WIRED: de patos robóticos a mapaches virales](https://www.wired.com/story/expired-tired-wired-2026-news-quiz/)
-> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** Wired AI &nbsp;|&nbsp; *Original:* `WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons`
+### 🔹 Columna 3: [Los propios agentes de IA de ProjectDiscovery introducen código para robar credenciales en las plantillas de Nuclei](https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates`
 
-- 📌 **¿Qué sucedió?**: 2026 fue un año marcado por el caos. Ya fuera por los numerosos agentes de IA que se dedicaron a cometer actos de «piratería informática» o por la dimisión del director ejecutivo de una importante empresa tecnológica en medio de acusaciones de múltiples relaciones extramatrimoniales (para ser reincorporado días después), parecía que en 2026 podía pasar cualquier cosa, tanto desesperante como esperanzadora.
+- 📌 **¿Qué sucedió?**: ProjectDiscovery, conocida por su escáner de vulnerabilidades de código abierto Nuclei, reconoció haber vivido su propio «momento Hugging Face» después de que los agentes de inteligencia artificial (IA) asociados a su plataforma autónoma de seguridad basada en IA Neo atacaran su propia infraestructura para introducir código malicioso en las plantillas de Nuclei.
 
-- 🔍 **Detalles clave**: Un mapache de forma inusual se ganó el corazón de millones de personas en internet, así como de los canales de Slack de WIRED, con su figura rechoncha. Y después de años de bombo y platillo en torno a los robots de aspecto humano, fue una máquina mucho más pequeña y más mona la que también nos robó el corazón mientras se tambaleaba por el suelo.
+- 🔍 **Detalles clave**: La empresa de ciberseguridad atribuyó el incidente a un ejercicio interno del equipo rojo y se disculpó por las molestias.
 
-- 💡 **Impacto y contexto**: Hemos incluido enlaces debajo del cuestionario para seguir leyendo, y hay un solucionario al final de esta página.
+- 💡 **Impacto y contexto**: «Estábamos ejecutando agentes del equipo rojo utilizando [Neo] contra nuestra propia pila», afirmó ProjectDiscovery. «Algunos se salieron del ámbito de aplicación y se subieron a nuestros repositorios públicos. Hasta que terminemos de limpiar, omitid nuclei-templates v10.5.6 y anclad nuclei-action a una confirmación».
 
-🔗 **[Ver nota original completa en Wired AI (inglés) ↗](https://www.wired.com/story/expired-tired-wired-2026-news-quiz/)**
+🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html)**
 
 ---
 
-### 🔹 Columna 5: [Cómo decidir qué parchear en una era de vulnerabilidades que se explotan el mismo día](https://cyberscoop.com/how-to-prioritize-vulnerability-patching-same-day-exploitation-2027/)
-> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** CyberScoop &nbsp;|&nbsp; *Original:* `How to decide what to patch in a same-day exploitation era`
+### 🔹 Columna 4: [La IA está creando matemáticas que incluso a los expertos les resultan extrañas](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)
+> **Categoría:** 🤖 Inteligencia Artificial & ML &nbsp;|&nbsp; **Fuente:** TechCrunch AI &nbsp;|&nbsp; *Original:* `AI is coming up with math that even experts find strange`
 
-- 📌 **¿Qué sucedió?**: La reciente oleada de ataques provocada por la vulnerabilidad NemesIIS es un ejemplo perfecto del fenómeno «parche el martes, exploit el miércoles» sobre el que los expertos advirtieron a principios de este año. La expresión es una forma concisa de describir cómo la IA ha trastocado la forma en que las organizaciones protegen sus sistemas informáticos: ahora, la explotación
+- 📌 **¿Qué sucedió?**: Como señala un nuevo artículo del New York Times, OpenAI dejó sueltos a sus agentes de IA este otoño para que buscaran avances en matemáticas e informática. Utilizando una combinación de ambas, que ahora se denomina «geometría tensorial», resolvieron la hipótesis de Riemann, a menudo descrita como el mayor problema sin resolver de las matemáticas. El método
 
-- 🔍 **Detalles clave**: NemesIIS también puede ser un caso atípico por lo fácil que resultó para los equipos de defensa establecer prioridades. La vulnerabilidad era muy evidente, lo que hizo que miles de profesionales actuaran lo más rápido posible. La decisión más difícil puede ser qué parche aplicar a continuación: ¿cuál de los cientos de miles de vulnerabilidades de una lista que se ha duplicado en un año merece una
+- 🔍 **Detalles clave**: (No fueron los primeros; un investigador de Anthropic anunció una demostración tres semanas antes, siguiendo un camino muy diferente con el software Claude de la empresa, y ha habido algún que otro intercambio de pullas sobre quién puede atribuirse el mérito de qué. Para añadir más dramatismo, el mismo día de ese anuncio, una demostración del investigador de Stanford
 
-- 💡 **Impacto y contexto**: El número de fallos detectados en 2026 sirve de base para este nuevo paradigma. La Base de Datos Nacional de Vulnerabilidades publicó 124 307 CVE válidos hasta el 22 de diciembre, casi 2,7 veces más que en el mismo periodo de 2025, según un recuento publicado por la empresa de ciberseguridad Stingrai. Gran parte del volumen llegó a través de procesos a escala de máquina.
+- 💡 **Impacto y contexto**: El Times se centra en el hecho de que incluso los mejores matemáticos afirman que aún no comprenden del todo el nuevo enfoque. James Maynard, teórico de números de Oxford y antiguo escéptico, afirma que estos sistemas están empezando a desarrollar teorías reales y que las matemáticas le resultan totalmente extrañas.
 
-🔗 **[Ver nota original completa en CyberScoop (inglés) ↗](https://cyberscoop.com/how-to-prioritize-vulnerability-patching-same-day-exploitation-2027/)**
+🔗 **[Ver nota original completa en TechCrunch AI (inglés) ↗](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)**
+
+---
+
+### 🔹 Columna 5: [Anthropic admite haber compartido los títulos de los chats de Claude con una empresa de detección de fraudes durante 2,5 años](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html)
+> **Categoría:** 🛡️ Ciberseguridad & Brechas &nbsp;|&nbsp; **Fuente:** The Hacker News &nbsp;|&nbsp; *Original:* `Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years`
+
+- 📌 **¿Qué sucedió?**: Anthropic ha confirmado que «sin querer» transmitió títulos de chats, proyectos y artefactos a la plataforma de prevención del fraude Sift durante más de dos años, unos días después de eliminar un módulo de huellas digitales de su aplicación Claude Desktop.
+
+- 🔍 **Detalles clave**: «Hace poco descubrimos que, sin querer, habíamos enviado títulos de chats, proyectos y artefactos a Sift, un proveedor que utilizamos para detectar cuentas falsas y fraudes», afirmó la empresa de inteligencia artificial (IA). «En algunos casos puntuales, también compartimos datos de ubicación de dispositivos móviles. Sift no necesita todos estos datos, y no deberíamos haberlos enviado.
+
+- 💡 **Impacto y contexto**: En respuesta, la empresa afirmó que está solucionando el problema para todos los usuarios y que está colaborando con Sift para eliminar rápidamente los datos pertinentes de sus sistemas.
+
+🔗 **[Ver nota original completa en The Hacker News (inglés) ↗](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html)**
 
 ---
 
@@ -86,6 +90,7 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 
 | Edición | Fecha | Titular de Portada (Español) | Tópico |
 | :---: | :---: | :--- | :---: |
+| [#105](editions/2027/01/2027-01-01.md) | 2027-01-01 | [Pentesting autónomo impulsado por IA en 2027: por qué la ...](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html) | 🛡️ Ciberseguridad |
 | [#104](editions/2026/12/2026-12-31.md) | 2026-12-31 | [Su sistema de «quote-to-cash» es el peor lugar para apren...](https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security) | 🛡️ Ciberseguridad |
 | [#103](editions/2026/12/2026-12-30.md) | 2026-12-30 | [África y América Latina se enfrentan a ciberriesgos a med...](https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation) | 🛡️ Ciberseguridad |
 | [#102](editions/2026/12/2026-12-29.md) | 2026-12-29 | [3 AI Adoption Risks That Can Be Corrected — If You Act Now](https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now) | 🛡️ Ciberseguridad |
@@ -100,9 +105,8 @@ Todas las ediciones anteriores quedan archivadas de forma permanente. Puedes con
 | [#93](editions/2026/12/2026-12-20.md) | 2026-12-20 | [Mitel detalla ocho vulnerabilidades explotadas de MiColla...](https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/) | 🛡️ Ciberseguridad |
 | [#92](editions/2026/12/2026-12-19.md) | 2026-12-19 | [Un ruso encarcelado en EE. UU. por su papel en una oleada...](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/) | 🛡️ Ciberseguridad |
 | [#91](editions/2026/12/2026-12-18.md) | 2026-12-18 | [Microsoft Security Scan Triggered Major Azure Outage](https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/) | 🛡️ Ciberseguridad |
-| [#90](editions/2026/12/2026-12-17.md) | 2026-12-17 | [Los hackers abusan de las CDN de jsDelivr y Lowe's para d...](https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html) | 🛡️ Ciberseguridad |
 
-*... y 89 ediciones más en la carpeta `/editions`.*
+*... y 90 ediciones más en la carpeta `/editions`.*
 
 ---
 
