@@ -1755,5 +1755,22 @@
       "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
       "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
     ]
+  },
+  {
+    "edition": 106,
+    "date": "2027-01-02",
+    "rel_path": "editions/2027/01/2027-01-02.md",
+    "title_en": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+    "title_es": "Alby confirma el robo de bitcoins de monederos en la nube y pide a los «hubs» autoalojados vinculados que se desconecten",
+    "category": "cyber",
+    "source": "The Hacker News",
+    "lead_link": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+    "story_links": [
+      "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+      "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+      "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html"
+    ]
   }
 ]

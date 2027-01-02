@@ -1,11 +1,11 @@
 # 🗞️ THE CYBER-AI GAZETTE
 ### *Daily Chronicles of Artificial Intelligence, Hacks & Cybersecurity*
 
-> **📅 Today's Edition: Issue #105** — *Friday, January 1, 2027*
+> **📅 Today's Edition: Issue #106** — *Saturday, January 2, 2027*
 >
 > 🌐 **Language:** **English (Default)** &nbsp;|&nbsp; [🇪🇸 Leer en Español (README.es.md)](README.es.md)
 
-![Edition](https://img.shields.io/badge/Edition-Issue_%23105-black?style=for-the-badge)
+![Edition](https://img.shields.io/badge/Edition-Issue_%23106-black?style=for-the-badge)
 ![Language](https://img.shields.io/badge/Language-EN_%7C_ES-blue?style=for-the-badge)
 ![Stories](https://img.shields.io/badge/Stories-5_Daily-2088FF?style=for-the-badge)
 ![Pipeline](https://img.shields.io/badge/Pipeline-GitHub_Actions-success?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -17,135 +17,135 @@ Welcome to **The CyberAI Gazette**, an automated daily newspaper. Every day, a *
 
 ## 📢 LEAD STORY OF THE DAY
 
-### 📌 [AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html)
+### 📌 [Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down](https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html)
 > **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** The Hacker News
 
-- 📌 **What happened?**: Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the...
+- 📌 **What happened?**: Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and "funds have been drained" from some customers of its Alby Cloud hosting service, it said today.
 
-- 🔍 **Key details**: Security experts and researchers are noticing the change. According to the 2026 Verizon Data Breach Investigations Report (DBIR), only 26% of CISA's Known Exploited Vulnerabilities were remediated last year. This is a 12% drop from the number of remediated vulnerabilities last year. A test scheduled once a year cannot...
+- 🔍 **Key details**: As a precaution, it also urged anyone who runs Alby Hub on their own hardware and has a linked Alby account to shut down the wallet for now. The company took its own services offline early today while it investigates.
 
-- 💡 **Context & Impact**: If 2026 was the year organizations adopted AI pentesting, 2027 is the year they find out whether it holds up when it runs unattended against live production environments. The security teams that come out ahead will be the ones that pair capable AI with clear rules of engagement, an evidence standard for every finding,...
+- 💡 **Context & Impact**: It has not said how the attackers got in, how many customers lost money, how much bitcoin was taken, or whether any wallet outside its cloud was hit. No date has been given for services to return.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Pentesting autónomo impulsado por IA en 2027: por qué la prueba de «exploit» es mejor que el recuento de vulnerabilidades*
+> **Título en español:** *Alby confirma el robo de bitcoins de monederos en la nube y pide a los «hubs» autoalojados vinculados que se desconecten*
 
-- 📌 **¿Qué sucedió?**: En los últimos años, a medida que los laboratorios de IA de vanguardia han cambiado de forma radical la manera de descubrir vulnerabilidades y de realizar el trabajo diario de los encargados de la defensa, las pruebas de penetración autónomas se han convertido en un elemento fundamental de las estrategias de seguridad de las empresas. Al fin y al cabo, las pruebas de penetración anuales y trimestrales ya no pueden seguir el ritmo de la
+- 📌 **¿Qué sucedió?**: Los atacantes han irrumpido en los sistemas de Alby, la empresa responsable de la cartera de Bitcoin Lightning de autocustodia Alby Hub, y «se han sustraído fondos» de algunos clientes de su servicio de alojamiento Alby Cloud, según ha informado hoy.
 
-- 🔍 **Detalles clave**: Los expertos en seguridad y los investigadores están percibiendo el cambio. Según el Informe de Investigaciones sobre Filtraciones de Datos (DBIR) de 2026 de Verizon, el año pasado solo se subsanó el 26 % de las vulnerabilidades explotadas conocidas de la CISA. Esto supone una caída del 12 % con respecto al número de vulnerabilidades subsanadas el año pasado. Una prueba programada una vez al año no puede
+- 🔍 **Detalles clave**: Como medida de precaución, también instó a todas las personas que ejecutan Alby Hub en su propio hardware y tienen una cuenta de Alby vinculada a desactivar el monedero por el momento. La empresa desconectó sus propios servicios a primera hora de hoy mientras investiga lo sucedido.
 
-- 💡 **Impacto y contexto**: Si 2026 fue el año en que las organizaciones adoptaron las pruebas de penetración con IA, 2027 será el año en que descubrirán si funcionan cuando se ejecutan sin supervisión en entornos de producción reales. Los equipos de seguridad que salgan ganando serán aquellos que combinen una IA competente con unas normas de actuación claras, un estándar de evidencias para cada hallazgo,
+- 💡 **Impacto y contexto**: No ha dicho cómo entraron los atacantes, cuántos clientes perdieron dinero, cuántos bitcoins se robaron ni si se vio afectada alguna cartera fuera de su nube. No se ha indicado ninguna fecha para la reanudación de los servicios.
 
 </details>
 
-👉 **[Read full article on The Hacker News ↗](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html)**
+👉 **[Read full article on The Hacker News ↗](https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html)**
 
 ---
 
 ## 📰 TOP HIGHLIGHTS (4 Stories)
 
-### 🔹 Column 2: [Meet the new tech laws of 2027](https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027)
+### 🔹 Column 2: [Plaud says a hacker may have accessed your private recordings and conversations](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder)
 > **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** The Verge AI
 
-- 📌 **What happened?**: As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and...
+- 📌 **What happened?**: Has someone ever recorded you with a Plaud AI voice recorder? It’s possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data.
 
-- 🔍 **Key details**: New tech rules are now in force, from California to New York.
+- 🔍 **Key details**: Plaud says a hacker may have accessed your private recordings and conversations
 
-- 💡 **Context & Impact**: New tech rules are now in force, from California to New York.
+- 💡 **Context & Impact**: Plaud is one of the most popular brands of standalone AI voice recorders and notetakers, one that may have recently crossed half a billion dollars in total sales. It sells AI pins and credit-card-shaped recording devices, as well as a new set of AI recording earbuds, and says it has over 3 million users worldwide.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Conoce las nuevas leyes tecnológicas de 2027*
+> **Título en español:** *Plaud dice que un hacker puede haber accedido a tus grabaciones y conversaciones privadas*
 
-- 📌 **¿Qué sucedió?**: A día de hoy, los usuarios de IA y de redes sociales de muchos estados viven bajo nuevas normas destinadas a limitar los riesgos para la salud mental en Internet, el aumento de los costes energéticos, los «deepfakes» de IA no revelados y mucho más. Las leyes incluyen prohibiciones de los «feeds» algorítmicos de las redes sociales para niños, exigencias de transparencia para las empresas de modelos de IA de vanguardia y
+- 📌 **¿Qué sucedió?**: ¿Alguna vez alguien te ha grabado con una grabadora de voz con IA de Plaud? Es posible que un hacker tenga ahora una grabación completa, una transcripción o un resumen generado por IA de lo que usted dijo. Plaud acaba de anunciar una filtración de datos, en la que un hacker accedió realmente a los datos.
 
-- 🔍 **Detalles clave**: Ya están en vigor nuevas normas tecnológicas, desde California hasta Nueva York.
+- 🔍 **Detalles clave**: Plaud informa de que un hacker podría haber accedido a tus grabaciones y conversaciones privadas.
 
-- 💡 **Impacto y contexto**: Ya están en vigor nuevas normas tecnológicas, desde California hasta Nueva York.
+- 💡 **Impacto y contexto**: Plaud es una de las marcas más populares de grabadoras de voz y tomadoras de notas independientes con IA, y es posible que recientemente haya superado los 500 millones de dólares en ventas totales. Vende «pins» de IA y dispositivos de grabación con forma de tarjeta de crédito, así como un nuevo conjunto de auriculares de grabación con IA, y afirma tener más de 3 millones de usuarios en todo el mundo.
 
 </details>
 
-🔗 **[Read full article on The Verge AI ↗](https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027)**
+🔗 **[Read full article on The Verge AI ↗](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder)**
 
 ---
 
-### 🔹 Column 3: [ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates](https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html)
+### 🔹 Column 3: [Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses](https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html)
 > **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** The Hacker News
 
-- 📌 **What happened?**: ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own "Hugging Face moment" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates.
+- 📌 **What happened?**: Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersecurity company CloudSEK said today.
 
-- 🔍 **Key details**: The cybersecurity company blamed the incident on an internal red team exercise and apologized for the noise.
+- 🔍 **Key details**: A message sent with a stolen credential lands in the customer's existing chat with that organization, under its real name and, on verified accounts, its badge.
 
-- 💡 **Context & Impact**: "We were running red team agents using [Neo] against our own stack," ProjectDiscovery said. "Some went out of scope and pushed to our public repos. Until we finish cleanup, skip nuclei-templates v10.5.6 and pin nuclei-action to a commit."
+- 💡 **Context & Impact**: The campaign did not break into WhatsApp itself, and personal accounts are not affected, according to the report.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Los propios agentes de IA de ProjectDiscovery introducen código para robar credenciales en las plantillas de Nuclei*
+> **Título en español:** *Los hackers se hacen con más de 23 900 tokens de WhatsApp Business para enviar mensajes a los clientes haciéndose pasar por empresas reales*
 
-- 📌 **¿Qué sucedió?**: ProjectDiscovery, conocida por su escáner de vulnerabilidades de código abierto Nuclei, reconoció haber vivido su propio «momento Hugging Face» después de que los agentes de inteligencia artificial (IA) asociados a su plataforma autónoma de seguridad basada en IA Neo atacaran su propia infraestructura para introducir código malicioso en las plantillas de Nuclei.
+- 📌 **¿Qué sucedió?**: Los atacantes podrían enviar mensajes de WhatsApp desde los números reales de bancos, tiendas y organismos gubernamentales, utilizando credenciales recopiladas en una campaña en curso contra los proveedores que envían mensajes para empresas, afirmó hoy la empresa de ciberseguridad CloudSEK.
 
-- 🔍 **Detalles clave**: La empresa de ciberseguridad atribuyó el incidente a un ejercicio interno del equipo rojo y se disculpó por las molestias.
+- 🔍 **Detalles clave**: Un mensaje enviado con credenciales robadas llega al chat que el cliente ya tiene con esa organización, con su nombre real y, en el caso de las cuentas verificadas, con su insignia.
 
-- 💡 **Impacto y contexto**: «Estábamos ejecutando agentes del equipo rojo utilizando [Neo] contra nuestra propia pila», afirmó ProjectDiscovery. «Algunos se salieron del ámbito de aplicación y se subieron a nuestros repositorios públicos. Hasta que terminemos de limpiar, omitid nuclei-templates v10.5.6 y anclad nuclei-action a una confirmación».
+- 💡 **Impacto y contexto**: Según el informe, la campaña no hackeó WhatsApp en sí, y las cuentas personales no se han visto afectadas.
 
 </details>
 
-🔗 **[Read full article on The Hacker News ↗](https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html)**
+🔗 **[Read full article on The Hacker News ↗](https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html)**
 
 ---
 
-### 🔹 Column 4: [AI is coming up with math that even experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)
+### 🔹 Column 4: [How to regain control of your feed if you’re sticking with social media](https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/)
 > **Category:** 🤖 Artificial Intelligence & ML &nbsp;|&nbsp; **Source:** TechCrunch AI
 
-- 📌 **What happened?**: As a new New York Times piece notes, OpenAI turned its AI agents loose this fall to go hunting for breakthroughs in math and computer science. Using a blend of the two that’s now being called “tensor geometry,” they cracked the Riemann hypothesis, often described as the biggest unsolved problem in math. The method...
+- 📌 **What happened?**: Quitting social media is easier said than done. But, if you’re tired of your feeds and aren’t ready to give up social media altogether, you can take steps to reclaim your feed across your favorite platforms.
 
-- 🔍 **Key details**: (They weren’t first; an Anthropic researcher announced a proof three weeks earlier, taking a very different route with the company’s Claude software, and there’s been some verbal sparring over who can take credit for what. Adding to the drama, on the same day as that announcement, a proof by Stanford researcher...
+- 🔍 **Key details**: For years, social media giants controlled what users saw in their feeds. While people could follow accounts, like posts or hide content they didn’t enjoy, recommendation algorithms controlled what was shown to them. Now, social platforms are handing over some of their power by allowing users to personalize their...
 
-- 💡 **Context & Impact**: What the Times leans into is the fact that even top mathematicians say they don’t yet fully understand the new approach. James Maynard, an Oxford number theorist and former skeptic, says these systems are starting to build real theories and that the math looks totally strange to him.
+- 💡 **Context & Impact**: Beyond traditional “Not Interested” buttons, apps like Threads, Instagram, Bluesky, and TikTok have introduced tools that let people train their own algorithms and influence what appears in their feeds.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *La IA está creando matemáticas que incluso a los expertos les resultan extrañas*
+> **Título en español:** *Cómo recuperar el control de tu «feed» si sigues usando las redes sociales*
 
-- 📌 **¿Qué sucedió?**: Como señala un nuevo artículo del New York Times, OpenAI dejó sueltos a sus agentes de IA este otoño para que buscaran avances en matemáticas e informática. Utilizando una combinación de ambas, que ahora se denomina «geometría tensorial», resolvieron la hipótesis de Riemann, a menudo descrita como el mayor problema sin resolver de las matemáticas. El método
+- 📌 **¿Qué sucedió?**: Dejar las redes sociales es más fácil decirlo que hacerlo. Pero, si estás harto de tus «feeds» y no estás preparado para renunciar por completo a las redes sociales, puedes tomar medidas para recuperar tu «feed» en tus plataformas favoritas.
 
-- 🔍 **Detalles clave**: (No fueron los primeros; un investigador de Anthropic anunció una demostración tres semanas antes, siguiendo un camino muy diferente con el software Claude de la empresa, y ha habido algún que otro intercambio de pullas sobre quién puede atribuirse el mérito de qué. Para añadir más dramatismo, el mismo día de ese anuncio, una demostración del investigador de Stanford
+- 🔍 **Detalles clave**: Durante años, los gigantes de las redes sociales controlaron lo que los usuarios veían en sus «feeds». Aunque la gente podía seguir cuentas, dar «Me gusta» a publicaciones u ocultar contenido que no les gustaba, los algoritmos de recomendación controlaban lo que se les mostraba. Ahora, las plataformas de redes sociales están cediendo parte de su poder al permitir que los usuarios personalicen sus
 
-- 💡 **Impacto y contexto**: El Times se centra en el hecho de que incluso los mejores matemáticos afirman que aún no comprenden del todo el nuevo enfoque. James Maynard, teórico de números de Oxford y antiguo escéptico, afirma que estos sistemas están empezando a desarrollar teorías reales y que las matemáticas le resultan totalmente extrañas.
+- 💡 **Impacto y contexto**: Más allá de los botones tradicionales de «No me interesa», aplicaciones como Threads, Instagram, Bluesky y TikTok han introducido herramientas que permiten a los usuarios entrenar sus propios algoritmos e influir en lo que aparece en sus «feeds».
 
 </details>
 
-🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)**
+🔗 **[Read full article on TechCrunch AI ↗](https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/)**
 
 ---
 
-### 🔹 Column 5: [Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html)
+### 🔹 Column 5: [Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software](https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html)
 > **Category:** 🛡️ Cybersecurity & Breaches &nbsp;|&nbsp; **Source:** The Hacker News
 
-- 📌 **What happened?**: Anthropic has confirmed that it "unintentionally" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app.
+- 📌 **What happened?**: AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise Linux distribution said yesterday.
 
-- 🔍 **Key details**: "We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud," the artificial intelligence (AI) company said. "In some limited cases, we also shared mobile location data. Sift doesn't need all this data, and we shouldn't have sent...
+- 🔍 **Key details**: Those users must set a new password before they can sign in to their central AlmaLinux account again.
 
-- 💡 **Context & Impact**: In response, the company said it's fixing the issue for all users, and is working with Sift to promptly delete the relevant data from their systems.
+- 💡 **Context & Impact**: None of the tracker's user accounts show signs of compromise, and the attackers do not appear to have moved beyond that server, according to the project. The reset still reaches each affected user's accounts.almalinux.org password, the credential for their account across the project's whole infrastructure.
 
 <details>
 <summary><b>🇪🇸 Ver resumen en español (Click to expand)</b></summary>
 <br>
-> **Título en español:** *Anthropic admite haber compartido los títulos de los chats de Claude con una empresa de detección de fraudes durante 2,5 años*
+> **Título en español:** *Unos hackers acceden al sistema de seguimiento de errores de AlmaLinux a través de una supuesta vulnerabilidad de día cero en el software MantisBT*
 
-- 📌 **¿Qué sucedió?**: Anthropic ha confirmado que «sin querer» transmitió títulos de chats, proyectos y artefactos a la plataforma de prevención del fraude Sift durante más de dos años, unos días después de eliminar un módulo de huellas digitales de su aplicación Claude Desktop.
+- 📌 **¿Qué sucedió?**: AlmaLinux ha restablecido las contraseñas de todas las cuentas que alguna vez han iniciado sesión en su sistema público de seguimiento de errores, después de que unos atacantes comprometieran el sitio aprovechando una vulnerabilidad en MantisBT, el software en el que se ejecuta el sistema de seguimiento, según informó ayer la distribución empresarial de Linux gestionada por la comunidad.
 
-- 🔍 **Detalles clave**: «Hace poco descubrimos que, sin querer, habíamos enviado títulos de chats, proyectos y artefactos a Sift, un proveedor que utilizamos para detectar cuentas falsas y fraudes», afirmó la empresa de inteligencia artificial (IA). «En algunos casos puntuales, también compartimos datos de ubicación de dispositivos móviles. Sift no necesita todos estos datos, y no deberíamos haberlos enviado.
+- 🔍 **Detalles clave**: Esos usuarios deben establecer una nueva contraseña antes de poder iniciar sesión de nuevo en su cuenta central de AlmaLinux.
 
-- 💡 **Impacto y contexto**: En respuesta, la empresa afirmó que está solucionando el problema para todos los usuarios y que está colaborando con Sift para eliminar rápidamente los datos pertinentes de sus sistemas.
+- 💡 **Impacto y contexto**: Según el proyecto, ninguna de las cuentas de usuario del rastreador muestra signos de haber sido comprometida, y los atacantes no parecen haber ido más allá de ese servidor. El restablecimiento sigue afectando a la contraseña de accounts.almalinux.org de cada usuario afectado, la credencial de su cuenta en toda la infraestructura del proyecto.
 
 </details>
 
-🔗 **[Read full article on The Hacker News ↗](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html)**
+🔗 **[Read full article on The Hacker News ↗](https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html)**
 
 ---
 
@@ -155,6 +155,7 @@ All previous editions are permanently preserved. Browse them here:
 
 | Issue | Date | Lead Headline | Topic |
 | :---: | :---: | :--- | :---: |
+| [#106](editions/2027/01/2027-01-02.md) | 2027-01-02 | [Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked S...](https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html) | 🛡️ Cybersecurity |
 | [#105](editions/2027/01/2027-01-01.md) | 2027-01-01 | [AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit...](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html) | 🛡️ Cybersecurity |
 | [#104](editions/2026/12/2026-12-31.md) | 2026-12-31 | [Your Quote-to-Cash System Is the Worst Place to Learn Agentic ...](https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security) | 🛡️ Cybersecurity |
 | [#103](editions/2026/12/2026-12-30.md) | 2026-12-30 | [Africa, Latin America Face Cyber-Risks as Digital Transformati...](https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation) | 🛡️ Cybersecurity |
@@ -169,9 +170,8 @@ All previous editions are permanently preserved. Browse them here:
 | [#94](editions/2026/12/2026-12-21.md) | 2026-12-21 | [How SelectQuote Turned Compliance Into Better Access Control](https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control) | 🛡️ Cybersecurity |
 | [#93](editions/2026/12/2026-12-20.md) | 2026-12-20 | [Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm](https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/) | 🛡️ Cybersecurity |
 | [#92](editions/2026/12/2026-12-19.md) | 2026-12-19 | [Russian Jailed in US for Role in ICS Hacking Spree](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/) | 🛡️ Cybersecurity |
-| [#91](editions/2026/12/2026-12-18.md) | 2026-12-18 | [Microsoft Security Scan Triggered Major Azure Outage](https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/) | 🛡️ Cybersecurity |
 
-*... and 90 more archived editions in `/editions` directory.*
+*... and 91 more archived editions in `/editions` directory.*
 
 ---
 
